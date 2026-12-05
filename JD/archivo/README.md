@@ -13,6 +13,12 @@ Copias de las versiones anteriores de los ensayos, además de su historia en git
 | `ParaisoPerdido_v4.tex` | 11ae312 | 2026-11-08 12:07 | nota de Pangram, impostores, «Además» |
 | `ParaisoPerdido_v5.tex` | d9b2584 | 2026-11-08 12:43 | retoques del autor: leve, armar/fabricar, nota de AlphaZero |
 
+## Dios no sabe simular el Universo (versión vigente: `../Universo2.tex`)
+
+| Archivo | Commit | Fecha | Qué era |
+|---|---|---|---|
+| `Universo2_original_2026-12-05.tex` | (sin commit previo) | 2026-12-05 | borrador original del autor, sin preámbulo, antes de la revisión; réplica a «Dios era de carbono» |
+
 ## Otros
 
 - `neutrinos_teoremas.tex` (+ pdf, docx): «Neutrinos, mentiras y detectores de IA», publicado; se guarda aquí.

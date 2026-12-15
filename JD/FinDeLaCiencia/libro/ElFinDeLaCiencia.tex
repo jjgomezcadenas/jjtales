@@ -1,0 +1,27 @@
+% !TEX TS-program = pdflatex
+\documentclass[11pt,a4paper,oneside]{book}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[spanish]{babel}
+\usepackage[a4paper,margin=2.8cm,top=2.5cm,bottom=2.5cm]{geometry}
+\usepackage{microtype}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={El fin de la ciencia},pdfauthor={Juan José Gómez Cadenas}}
+\setlength{\parindent}{1.25em}
+\setlength{\parskip}{0.35em}
+\raggedbottom
+\title{El fin de la ciencia}
+\author{Juan José Gómez Cadenas}
+\date{}
+
+\begin{document}
+\frontmatter
+\maketitle
+\tableofcontents
+\mainmatter
+\include{src/otro-mundo-feliz}
+\include{src/la-tragedia-de-los-commons}
+\include{src/la-genesis-de-una-oligarquia}
+\end{document}

@@ -1,0 +1,18 @@
+## El fin de la ciencia
+
+Leer también `FinDeLaCiencia/AGENTS.md`.
+
+- Se pueden leer e inspeccionar archivos sin permiso previo. Si se prevé que
+  la consulta llevará mucho tiempo, hablarlo antes con JJ.
+- Corregir al vuelo las erratas inequívocas del texto en revisión, sin pedir
+  permiso adicional. Indicar las correcciones. Las decisiones de estilo y las
+  dudas de contenido se consultan.
+- Pedir el OK explícito de JJ antes de iniciar una edición compleja, reorganizar
+  archivos o ejecutar un plan. Estar de acuerdo con una propuesta no autoriza
+  a ejecutarla.
+- Una vez alcanzado un acuerdo con JJ, se puede actualizar cualquier archivo
+  AGENTS.md pertinente para reflejarlo sin pedir permiso de nuevo. Consultar
+  antes si queda alguna cuestión de fondo por debatir.
+- Por ahora, preparar el libro en LaTeX y PDF y los artículos en LaTeX, PDF y Word.
+- Durante las revisiones sucesivas de un artículo, basta con comprobar que
+  compila. Al cerrar la versión final, revisar el PDF y generar y revisar el Word.

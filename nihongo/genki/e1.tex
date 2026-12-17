@@ -1,0 +1,35 @@
+% Compilar con: lualatex e1.tex
+\documentclass[12pt,a4paper]{article}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage[hiragino-pron]{luatexja-preset}  % Mincho/Gothic Hiragino del Mac
+\usepackage{parskip}
+\ltjsetparameter{jacharrange={-2}}  % comillas y signos ambiguos como japoneses
+\usepackage{xcolor}
+\definecolor{rojo}{RGB}{160,25,35}  % rojo oscuro para los títulos de bloque
+
+% \bloque{número}{título}{lectura en hiragana}{traducción}: abre un bloque (I, II, III…)
+\newcommand{\bloque}[4]{\subsection*{\color{rojo}\Large #1.\quad #2\quad #3\quad
+  {\normalsize\normalfont\color{black}(#4)}}}
+
+\begin{document}
+
+\section*{日本語}
+
+% Una frase por párrafo: deja una línea en blanco entre frases
+% (en japonés, un salto de línea simple no separa nada).
+
+\bloque{I}{自己紹介}{じこしょうかい}{presentación personal}
+
+メアリーさんはアメリカ人です。2年生です。じゅうきゅうさいです。
+
+武さんは日本人です。4年生です。にじゅうにさいです。
+
+ソラさんは韓国人です。3年生です。にじゅうさいです。
+
+ロバートさんはイギリス人です。よんねんせいです。にじゅうにさいです。
+
+山下先生は日本人です。よんじゅうななさいです。
+
+
+
+\end{document}

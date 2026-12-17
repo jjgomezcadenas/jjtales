@@ -4,14 +4,16 @@ WORD := $(patsubst articulos/%.tex,docx/%.docx,$(ART))
 PLAN := $(wildcard plan/*.tex)
 TEX := latexmk -pdf -interaction=nonstopmode -halt-on-error
 
-.PHONY: all libro articulos docx plan clean
-all: libro articulos docx plan
-libro: libro/ElFinDeLaCiencia.pdf
+.PHONY: all libro propuesta editorial articulos docx plan clean
+all: editorial articulos docx plan
+editorial: propuesta libro
+libro: libro/MundoFeliz.pdf
+propuesta: libro/ElFinDeLaCiencia-propuesta.pdf
 articulos: $(PDF)
 docx: $(WORD)
 plan: $(PLAN:.tex=.pdf)
 
-libro/ElFinDeLaCiencia.pdf: $(wildcard libro/src/*.tex)
+libro/MundoFeliz.pdf: $(wildcard libro/src/*.tex)
 
 %.pdf: %.tex
 	mkdir -p build/$(@D)/src

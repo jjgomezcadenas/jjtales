@@ -1,4 +1,20 @@
-# El fin de la ciencia
+# Un mundo feliz · Juan José Gómez Cadenas
+
+## Al retomar el proyecto
+
+- Leer el [README](README.md) para localizar cada edición y los antecedentes.
+  Revisar el estado de Git y el fichero en disco antes de editar. JJ trabaja
+  en TeXShop entre revisiones. Preservar sus cambios, incluidos los no registrados.
+- El maestro vigente es `libro/MundoFeliz.tex`. La propuesta es un documento
+  autónomo en `libro/ElFinDeLaCiencia-propuesta.tex`. Su índice es provisional.
+  Para ver qué capítulos se han escrito y su orden, consultar el maestro.
+- «Artículo» remite a `articulos/` y «capítulo» a `libro/src/`. Un título puede
+  aparecer en ambas ediciones. Si el contexto no aclara cuál se está revisando,
+  preguntar antes de modificarla. Evitar trasladar cambios entre ediciones.
+- Los acuerdos de este proyecto prevalecen sobre el protocolo general de JD.
+  Si cambia el título, la ubicación o el modo de compilar, mantener al día el
+  README y comprobar las referencias afectadas.
+
 
 ## Regla de oro y permisos de trabajo
 
@@ -25,14 +41,19 @@ comprobaciones necesarias. Para ampliarlo hace falta permiso explícito.
 - En una corrección mecánica limitarse a lo solicitado y enumerar los cambios.
   Para proponer una reformulación, mostrar el original, la alternativa y qué se
   pierde. Esperar el visto bueno antes de aplicarla. Guardar los borradores del
-  asistente en borradores/ salvo indicación expresa de JJ.
+  asistente en `borradores/` salvo indicación expresa de JJ. La propuesta
+  editorial ya tiene su propio fichero en `libro/`.
 - «En mi estilo» se refiere a la construcción de las frases, la concisión y la
   claridad. Nunca adoptar la voz de JJ ni narrar sus recuerdos en su nombre
   sin que lo pida expresamente, ni siquiera en borradores autorizados o cuando
   la anécdota figure en sus escritos.
 - En una propuesta editorial, exponer de forma factual qué se propone el libro,
   por qué importa ahora y cuál es su relevancia social. Los capítulos adjuntos
-  permiten al editor conocer la voz del autor.
+  permiten al editor conocer la voz del autor. Mantener breves las sinopsis
+  del índice. Distinguir las decisiones de JJ de las sugerencias del asistente.
+- En la parábola, el narrador mantiene la distancia y deja que el lector juzgue.
+  No explicar una ironía que el lector pueda deducir de los hechos. Antes de
+  proponer un cambio, identificar qué problema concreto resuelve.
 - Respetar ritmo, repeticiones deliberadas, ironía y registro. Evitar consejos
   genéricos de taller, bromas añadidas y familiaridad impostada. Nunca inventar
   recuerdos, vivencias ni opiniones del autor. Transcribir literalmente los
@@ -46,7 +67,7 @@ comprobaciones necesarias. Para ampliarlo hace falta permiso explícito.
 
 ## Ediciones independientes
 
-- Por ahora, preparar el libro en LaTeX y PDF y los artículos en LaTeX, PDF y Word.
+- Por ahora, preparar el libro y la propuesta en LaTeX y PDF y los artículos en LaTeX, PDF y Word.
 - Los artículos son autónomos. Nunca modificar uno publicado sin permiso
   explícito. El libro tiene su propio orden, títulos y texto. No inferir una
   correspondencia por número o nombre. Ningún script de copia ni sincronización.
@@ -55,8 +76,8 @@ comprobaciones necesarias. Para ampliarlo hace falta permiso explícito.
   delimitadores, versos, cursivas, comillas «» y rayas LaTeX. Consultar antes
   de introducir controles de paginación como \Needspace o \newpage.
 - Tras editar LaTeX, verificar la compilación de la obra afectada. Durante las
-  revisiones sucesivas de un artículo, basta con esa comprobación. Al cerrar
-  la versión final, revisar el PDF y generar y revisar el Word. Comprobar
+  revisiones sucesivas, basta con esa comprobación. Al cerrar la versión final,
+  revisar el PDF y, para los artículos, generar y revisar el Word. Comprobar
   títulos, autor, versos, citas, cursivas y notas al pie.
 - Conservar originales y cambios de JJ. No hacer commit ni push sin orden
   expresa. No intervenir en otros proyectos.

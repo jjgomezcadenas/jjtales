@@ -1,6 +1,10 @@
-## El fin de la ciencia
+## Un mundo feliz · Proyecto FinDeLaCiencia
 
-Leer también `FinDeLaCiencia/AGENTS.md`.
+Leer `FinDeLaCiencia/AGENTS.md` y `FinDeLaCiencia/README.md` antes de intervenir.
+El manuscrito y la propuesta editorial están en `FinDeLaCiencia/libro/`.
+Los textos de `FinDeLaCiencia/articulos/` evolucionan por separado. Las reglas de
+este proyecto prevalecen sobre las pautas generales de JD. Commit y push solo
+por encargo expreso de JJ.
 
 - Se pueden leer e inspeccionar archivos sin permiso previo. Si se prevé que
   la consulta llevará mucho tiempo, hablarlo antes con JJ.
@@ -13,6 +17,6 @@ Leer también `FinDeLaCiencia/AGENTS.md`.
 - Una vez alcanzado un acuerdo con JJ, se puede actualizar cualquier archivo
   AGENTS.md pertinente para reflejarlo sin pedir permiso de nuevo. Consultar
   antes si queda alguna cuestión de fondo por debatir.
-- Por ahora, preparar el libro en LaTeX y PDF y los artículos en LaTeX, PDF y Word.
+- Por ahora, preparar el libro y la propuesta en LaTeX y PDF y los artículos en LaTeX, PDF y Word.
 - Durante las revisiones sucesivas de un artículo, basta con comprobar que
   compila. Al cerrar la versión final, revisar el PDF y generar y revisar el Word.

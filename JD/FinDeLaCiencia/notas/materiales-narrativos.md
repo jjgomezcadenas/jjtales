@@ -126,7 +126,7 @@ Tampoco yo sé cómo se fabrica la mayor parte de los medicamentos que tomo. Si 
 
 Volver al verano del 83. Peter se pasó el verano enseñándole a un muchacho de veintitantos años lo que sabía de calorimetría. ¿Cuánto tardó el muchacho en llevarle la contraria por primera vez? Si se recuerda la ocasión, contarla.
 
-## Recetas para la revolución y regreso a Nerpio · capítulos 19 a 21 y epílogo
+## Otro mundo feliz · capítulos 19 a 21 y notas para el epílogo en reserva
 
 Volver al presente. Someter cada medida a la prueba del segundo laboratorio. Quién habría podido repetir el experimento, cuánto habría costado, quién habría pagado y quién habría tenido derecho a publicar. La respuesta merece tanto desarrollo como el diagnóstico.
 

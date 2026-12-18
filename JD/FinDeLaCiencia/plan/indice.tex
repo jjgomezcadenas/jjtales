@@ -5,6 +5,12 @@
 \usepackage[spanish]{babel}
 \usepackage[margin=2.5cm]{geometry}
 \usepackage{lmodern,microtype}
+\usepackage{xcolor}
+\definecolor{burdeos}{HTML}{702F3B}
+\definecolor{antracita}{HTML}{404A4D}
+\definecolor{tinta}{HTML}{165657}
+\usepackage{titlesec}
+\titleformat*{\subsection}{\normalfont\large\bfseries\color{tinta}}
 \usepackage[hidelinks]{hyperref}
 \hypersetup{pdftitle={Un mundo feliz. Índice privado}}
 \setlength{\parindent}{0pt}
@@ -12,8 +18,8 @@
 \raggedbottom
 
 \begin{document}
-{\LARGE\bfseries Un mundo feliz\par}
-{\large Inteligencia artificial, oligarquías tecnológicas y el fin de la ciencia\par}
+{\LARGE\bfseries\color{burdeos} Un mundo feliz\par}
+{\large\color{antracita} Inteligencia artificial, oligarquías tecnológicas y el fin de la ciencia\par}
 \emph{Índice privado. Notas de trabajo.}
 
 \section*{El conjunto}
@@ -32,7 +38,7 @@ La selección para el agente incluye portada, prólogo, índice comentado, capí
 \item Dedicatoria pendiente hasta que JJ termine el libro.
 \end{itemize}
 
-\section*{Primera parte}
+\section*{\color{burdeos} Primera parte. La tragedia de los \emph{commons}}
 
 \subsection*{1. La tragedia de los \emph{commons}}
 \begin{itemize}
@@ -108,6 +114,12 @@ La selección para el agente incluye portada, prólogo, índice comentado, capí
 
 \subsection*{9. Matar a la gallina de los huevos de oro}
 \begin{itemize}
+\item Hipótesis de JJ. La pérdida de independencia científica es gradual. Distinguir tres procesos que pueden reforzarse mutuamente.
+\begin{enumerate}
+\item Ventaja de los modelos privados. Comparar el modelo disponible en la universidad con el que la empresa utiliza para investigar en el mismo momento. \href{https://openai.com/index/navier-stokes-solution/}{Navier--Stokes, septiembre de 2026}. Establecer en qué campos esta ventaja cambia la competencia científica.
+\item Capacidad de contratar a los mejores investigadores de las universidades. ¿Qué ocurre con los estudiantes que dejan de formarse con ellos? \href{https://doi.org/10.1111/jofi.13302}{Gofman y Jin, 2024}. Separar los traslados completos de las dobles afiliaciones.
+\item Los Estados pueden acelerar el proceso si condicionan los fondos públicos a la rentabilidad inmediata o a la participación de una empresa. Investigar si quedan medios independientes para llevar adelante una pregunta que no interese a ninguna compañía.
+\end{enumerate}
 \item Examinar cómo se elige lo que se investiga. Distinguir las propuestas presupuestarias de las partidas aprobadas y las convocatorias que permiten socios industriales de las que los exigen. Averiguar qué proyectos ni siquiera llegan a presentarse. Contrastar con la financiación de los experimentos de doble beta.
 \item Seguir durante dos generaciones la suerte de una plaza de investigador que se amortiza. Es fácil calcular el sueldo que se ahorra la universidad. ¿Cómo se cuentan los discípulos que el investigador habría formado y los que estos habrían formado a su vez?
 \item NSF, Génesis y DOE. Verificar fechas y condiciones de cada convocatoria. Exigir un socio industrial no equivale a imponer un laboratorio concreto. ¿Quedan otras vías?
@@ -116,7 +128,7 @@ La selección para el agente incluye portada, prólogo, índice comentado, capí
 \item Fuentes de trabajo. \href{https://nsf-gov-resources.nsf.gov/files/FY-2027-NSF-Budget-Request-to-Congress.pdf}{Petición de la NSF} · \href{https://science.osti.gov/-/media/grants/pdf/foas-resources/2026/Genesis-Mission-RFA-FAQs-20260427.pdf}{Génesis, condiciones} · \href{https://docs.amsc.energy.gov/GM-getting-started/}{Acceso a los modelos} · \href{https://science.osti.gov/-/media/budget/pdf/sc-budget-request-to-congress/2027/FY-2027-Request-Narrative---NP.pdf}{Física nuclear, DOE}.
 \end{itemize}
 
-\section*{Segunda parte}
+\section*{\color{burdeos} Segunda parte. Un mundo feliz}
 
 \subsection*{10. Un mundo feliz}
 \begin{itemize}
@@ -128,6 +140,7 @@ La selección para el agente incluye portada, prólogo, índice comentado, capí
 
 \subsection*{11. \emph{Deus ex machina}}
 \begin{itemize}
+\item La hipótesis de partida es una ventaja humana para descubrir los desconocidos desconocidos. Queda abierta la cuestión de si es circunstancial o fundamental.
 \item Distinguir las dos hipótesis de los Nuevos Humanistas. La débil pregunta cómo aprende una IA cuando falta un criterio para juzgar la respuesta. ¿Podría obtenerlo haciendo un experimento? La fuerte atribuye a la mente humana una facultad creadora inseparable de su interacción con el mundo. Examinar qué justifica suponer que una máquina jamás podría adquirirla.
 \item La carga de la prueba. ¿Cuándo sabríamos que nos hemos equivocado al prescindir de los científicos? ¿Cuánto tardaríamos en volver a formarlos y quién podría hacerlo? Recuperar la conversación en \path{notas/conversaciones/nuevos-humanistas.md}.
 \item ¿Podría descubrir una máquina lo que nadie busca? Experimento mental con la física disponible en 1904. Evitar que el modelo conozca por otras vías la solución de 1905.
@@ -186,10 +199,11 @@ La selección para el agente incluye portada, prólogo, índice comentado, capí
 \item Supongamos que una máquina compone unas variaciones mejores que las de Bach. ¿Por qué dejaría de componer un músico? Volver a la educación de los hijos de los VIPs y al derecho de todos a crear.
 \end{itemize}
 
-\section*{Tercera parte. Recetas para la revolución}
+\section*{\color{burdeos} Tercera parte. Otro mundo feliz}
 
 \subsection*{19. Devolver la lámpara a Aladino}
 \begin{itemize}
+\item Examinar la validez del comunismo cuando se trata de bienes comunes. Volver a Pedro y a Marx. ¿Qué compromiso social exige mantener el conocimiento al alcance de todos?
 \item Precisar qué habría que hacer público, desde los parámetros de los modelos hasta los resultados experimentales. ¿Qué derechos adquieren quienes contribuyeron a crearlos? ¿Cómo se garantiza la comprobación independiente cuando hay datos confidenciales?
 \item Aladino, la propiedad de la lámpara y el acceso por permiso revocable. Distinguir código, pesos, datos, documentación y resultados. Formular una obligación concreta y sus límites.
 \item Qué se devuelve a los autores, a las instituciones públicas y a los contribuyentes. Quién haría cumplir la medida y cómo podría eludirla una empresa.
@@ -204,18 +218,37 @@ La selección para el agente incluye portada, prólogo, índice comentado, capí
 
 \subsection*{21. El derecho a no ser eficiente}
 \begin{itemize}
+\item Para seguir siendo humanos, necesitamos entender la naturaleza por nosotros mismos. Retomar la pregunta de \emph{Variaciones Goldberg}.
 \item Financiar ciencia básica sin exigir un socio industrial. Aplicar la prueba del segundo laboratorio. ¿Quién puede permitirse repetir un experimento ajeno o publicar un resultado desfavorable? Volver a la libertad de elegir del capítulo 6, en la escuela y en el trabajo.
 \item Un resultado independiente puede exigir duplicar medios. ¿Qué parece redundante al gestor y qué resulta indispensable para una prueba científica?
 \item La doctoranda debe poder elegir la empresa o la universidad. ¿A cuántos hijos de pastores se deja fuera antes de que tengan ocasión de elegir?
 \item ¿Cómo adquiere un estudiante el criterio que necesita para discrepar de la IA si delega en ella desde el principio el trabajo que le permitiría formarlo? Un buen ensayo o un buen artículo científico pueden ocultar aprendizajes muy distintos. Volver al contertulio del capítulo 4.
 \end{itemize}
 
-\subsection*{Epílogo. ¡A las barricadas!}
+\subsection*{22. Un falso dilema}
 \begin{itemize}
-\item Volver a Nerpio, a Eugenio, al padre de JJ y a la manifestación que se perdió Pedro. Recuperar «nos metimos en nuestro mundo». ¿Qué hicieron los hijos de aquellos trabajadores para que la generación siguiente pudiera elegir con la misma libertad que ellos? ¿A quién iba dirigida la riña de la tía Ave?
-\item ¿A qué manifestación acudir y qué pedir en ella? La responsabilidad política de quienes pudieron dedicarse a la ciencia. Volver a la pregunta de la primera página del capítulo 1.
-\item Posible despedida recogida en las notas. «¡A las barricadas, primo!»
+\item Donde se argumenta que la cuestión no es si usamos o no la inteligencia artificial, sino cómo y para qué la usamos.
+\item Recuperar el experimento de escritura del capítulo 4. ¿Qué aprende quien discute un argumento con la IA? ¿Qué deja de aprender quien le encarga que lo escriba?
 \end{itemize}
+
+\subsection*{23. El espejo de Dorian Gray}
+\begin{itemize}
+\item Donde se argumenta que la IA es un espejo que nos devuelve nuestra propia imagen y se especula con la posibilidad de que el monstruo seamos nosotros.
+\item Volver a \emph{La IA y el retrato de Dorian Gray} y a las máquinas asesinas del prólogo. ¿Quién le encargó a SSO que fuera eficiente?
+\end{itemize}
+
+\subsection*{24. Otro mundo feliz}
+\begin{itemize}
+\item Donde se argumenta que otro mundo feliz es posible.
+\item Cerrar el libro aquí. Queda por decidir si se cuenta en forma de una segunda parábola, en diálogo con el capítulo 10.
+\end{itemize}
+
+% \subsection*{Epílogo. ¡A las barricadas!}
+% \begin{itemize}
+% \item Volver a Nerpio, a Eugenio, al padre de JJ y a la manifestación que se perdió Pedro. Recuperar «nos metimos en nuestro mundo». ¿Qué hicieron los hijos de aquellos trabajadores para que la generación siguiente pudiera elegir con la misma libertad que ellos? ¿A quién iba dirigida la riña de la tía Ave?
+% \item ¿A qué manifestación acudir y qué pedir en ella? La responsabilidad política de quienes pudieron dedicarse a la ciencia. Volver a la pregunta de la primera página del capítulo 1.
+% \item Posible despedida recogida en las notas. «¡A las barricadas, primo!»
+% \end{itemize}
 
 \section*{Materiales de trabajo}
 En \texttt{notas/}, los ficheros \path{fuentes-y-referencias.md} y \path{materiales-narrativos.md} reúnen la documentación y las escenas por capítulos. La conversación original sobre la continuidad de la ciencia se conserva en \path{notas/conversaciones/agotamiento-del-conocimiento.tex}.

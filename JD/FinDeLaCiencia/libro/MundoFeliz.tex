@@ -7,15 +7,26 @@
 \usepackage[a4paper,margin=2.8cm,top=2.5cm,bottom=2.5cm]{geometry}
 \usepackage{microtype}
 \usepackage{xurl}
+\usepackage{xcolor}
+\definecolor{burdeos}{HTML}{702F3B}
+\definecolor{antracita}{HTML}{404A4D}
+\definecolor{tinta}{HTML}{165657}
+\usepackage{titlesec}
+\titleformat{\part}[display]
+  {\centering\normalfont\bfseries\color{burdeos}}
+  {\huge\partname\ \thepart}{20pt}{\Huge}
+\titleformat{\chapter}[display]
+  {\normalfont\bfseries\color{tinta}}
+  {\huge\chaptername\ \thechapter}{20pt}{\Huge}
 \usepackage[hidelinks]{hyperref}
 \hypersetup{pdftitle={Un mundo feliz. Inteligencia artificial, oligarquías tecnológicas y el fin de la ciencia},pdfauthor={Juan José Gómez Cadenas}}
 \setlength{\parindent}{1.25em}
 \setlength{\parskip}{0.35em}
 \raggedbottom
-\title{\Huge Un mundo feliz\\
-{\LARGE Inteligencia artificial, oligarquías tecnológicas y el fin de la ciencia}}
-\author{Juan José Gómez Cadenas}
-\date{Selección de capítulos}
+\title{\Huge\textcolor{burdeos}{Un mundo feliz}\\
+{\LARGE\color{tinta} Inteligencia artificial, oligarquías tecnológicas y el fin de la ciencia}}
+\author{\Large\textcolor{antracita}{Juan José Gómez Cadenas}}
+\date{}
 
 \begin{document}
 \spanishucroman
@@ -26,17 +37,19 @@
 \setlength{\bigskipamount}{10.5pt}
 \include{indice-comentado}
 \mainmatter
-\part[Primera parte]{}
+\part{La tragedia de los \emph{commons}}
 \input{src/la-tragedia-de-los-commons}
 \input{src/la-genesis-de-una-oligarquia}
 
-\part[Segunda parte]{}
+\part{Un mundo feliz}
 % El plan reserva los capítulos 3 a 9 para la primera parte.
 \setcounter{chapter}{9}
 \input{src/otro-mundo-feliz}
 
 \chapter*{El autor}
 
-\textbf{Juan José Gómez Cadenas} (Cartagena, 1960) es un científico que lleva cuatro décadas dedicado a la investigación básica y más de tres utilizando intensivamente y contribuyendo al desarrollo de las herramientas que hoy en día se agrupan bajo el nombre de IA. Profesor Ikerbasque en el Donostia International Physics Center, dirige el experimento NEXT, que explora la posibilidad de que el neutrino sea su propia antipartícula. Ha sido investigador de plantilla del CERN y profesor en las universidades de Harvard, Massachusetts y Ginebra. Compartió el premio Breakthrough de Física Fundamental de 2016 como miembro de las colaboraciones K2K y T2K y ha ganado dos prestigiosos premios de investigación (Advanced Grant 2013, Synergy Grant 2020) del Consejo Europeo de Investigación (ERC). Ha publicado dos libros de divulgación científica, \emph{El ecologista nuclear} y \emph{Virus. La guerra de los mil millones de años} (con Juan Botas), y cinco novelas de ficción científica, entre ellas \emph{Materia extraña}, \emph{Spartana} y \emph{Nación Neandertal}, todas con Espasa. Dirige la sección de ciencia de la revista \emph{Jot Down}, en la que escribe regularmente sobre ciencia básica, literatura e inteligencia artificial.
+\textbf{Juan José Gómez Cadenas}\footnote{Perfil en Ikerbasque\enspace\url{https://www.ikerbasque.net/en/juan-jose-gomez-cadenas}\\biografía en Wikipedia\enspace\url{https://es.wikipedia.org/wiki/Juan_Jos\%C3\%A9_G\%C3\%B3mez_Cadenas}} (Cartagena, 1960) es un científico que lleva cuatro décadas dedicado a la investigación básica y más de tres utilizando intensivamente y contribuyendo al desarrollo de las herramientas que hoy en día se agrupan bajo el nombre de IA. Profesor Ikerbasque en el Donostia International Physics Center, dirige el experimento NEXT\footnote{\url{https://next-experiment.org/}}, que explora la posibilidad de que el neutrino sea su propia antipartícula. Ha sido investigador de plantilla del CERN y profesor en las universidades de Harvard, Massachusetts y Ginebra. Compartió el premio Breakthrough de Física Fundamental de 2016 como miembro de las colaboraciones K2K y T2K y ha ganado dos prestigiosos premios de investigación (Advanced Grant 2013, Synergy Grant 2020) del Consejo Europeo de Investigación (ERC). Ha publicado dos libros de divulgación científica, \emph{El ecologista nuclear} y \emph{Virus. La guerra de los mil millones de años} (con Juan Botas), y cinco novelas de ficción científica, entre ellas \emph{Materia extraña}, \emph{Spartana} y \emph{Nación Neandertal}, todas con Espasa. Dirige la sección de ciencia de la revista \emph{Jot Down}, en la que escribe regularmente sobre ciencia básica, literatura e inteligencia artificial\footnote{«La IA y el retrato de Dorian Gray»\enspace\url{https://www.jotdown.es/2026/09/la-ia-y-el-retrato-de-dorian-gray/}\\
+«Borges en su biblioteca»\enspace\url{https://www.jotdown.es/2026/11/borges-biblioteca-escritura-ia/}\\
+«Dios no sabe simular el Universo»\enspace\url{https://www.jotdown.es/2026/12/dios-no-sabe-simular-el-universo/}}.
 
 \end{document}

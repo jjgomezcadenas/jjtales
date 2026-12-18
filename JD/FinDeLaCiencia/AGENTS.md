@@ -9,7 +9,9 @@
   `libro/MundoFeliz.tex` indica qué textos se compilan y en qué orden.
   Es el único maestro del libro y sirve también para el agente. Incluye portada,
   prólogo, índice público comentado, capítulos 1, 2 y 10 y biografía al final.
-  El salto de numeración es intencional. Comprobar con «make libro».
+  El salto de numeración es intencional. `libro/src/otro-mundo-feliz.tex`
+  contiene el capítulo 10, «Un mundo feliz». No reutilizar ese fichero
+  para el 24, «Otro mundo feliz». Consultar en el README el estado de revisión.
 - Conservar la propuesta anterior en libro/ElFinDeLaCiencia-propuesta.tex
   por si la solicita el agente.
 - «Artículo» remite a `articulos/` y «capítulo» a `libro/src/`. Un título puede
@@ -30,9 +32,12 @@
 - Conservar las fuentes y transcripciones en notas/. El índice privado puede
   remitir a ellas. Nunca incluirlo en el documento destinado al agente.
 - El índice público (libro/indice-comentado.tex) contiene títulos y sinopsis
-  breves. No trasladar a él las anotaciones privadas. Compilar por separado
-  con libro/indice-publico.tex. Al cambiar títulos u orden por acuerdo con JJ,
+  breves. No trasladar a él las anotaciones privadas. Tras editarlo, compilar
+  con `make libro libro/indice-publico.pdf`. Al cambiar títulos u orden por acuerdo con JJ,
   comprobar la correspondencia entre los dos índices y las notas.
+- Las sinopsis deben permitir entender qué se discute en cada capítulo.
+  Dejar que la ironía aparezca donde la sugieran el título o los hechos.
+  El prólogo figura solo con su título.
 
 ## Regla de oro y permisos de trabajo
 
@@ -69,13 +74,19 @@ comprobaciones necesarias. Para ampliarlo hace falta permiso explícito.
   por qué importa ahora y cuál es su relevancia social. Los capítulos adjuntos
   permiten al editor conocer la voz del autor. Mantener breves las sinopsis
   del índice. Distinguir las decisiones de JJ de las sugerencias del asistente.
-- En la parábola, el narrador mantiene la distancia y deja que el lector juzgue.
+- En la parábola, la posición del narrador es deliberadamente ambigua.
+  Respetar tanto la distancia del relato como los juicios «lo más grave»
+  y «También es grave». Dejar abierta su afinidad con los Nuevos Humanistas.
   No explicar una ironía que el lector pueda deducir de los hechos. Antes de
   proponer un cambio, identificar qué problema concreto resuelve.
 - Respetar ritmo, repeticiones deliberadas, ironía y registro. Evitar consejos
   genéricos de taller, bromas añadidas y familiaridad impostada. Nunca inventar
   recuerdos, vivencias ni opiniones del autor. Transcribir literalmente los
   intercambios que JJ pida conservar verbatim.
+- Valorar las observaciones de otros lectores contrastándolas con el pasaje
+  actual. Distinguir la voz personal de la autobiografía. Si una objeción
+  se descartó, consultar el motivo antes de retomarla. Una revisión puede
+  concluir sin propuestas de cambio.
 - Ser conciso y crítico. Fundamentar las discrepancias en pasajes concretos.
   Separar datos, estimaciones, hipótesis y preferencias de estilo. Priorizar
   fuentes primarias. No cambiar cifras, citas ni referencias en silencio.
@@ -93,8 +104,8 @@ comprobaciones necesarias. Para ampliarlo hace falta permiso explícito.
 - Mantener la compilación directa en TeXShop. Conservar preámbulos, comentarios,
   delimitadores, versos, cursivas, comillas «» y rayas LaTeX. Consultar antes
   de introducir controles de paginación como \Needspace o \newpage.
-- Durante las revisiones sucesivas del libro, los índices y los artículos,
-  comprobar solo que el LaTeX editado compila. JJ revisa el PDF.
+- En las revisiones sucesivas, comprobar solo que el LaTeX editado compila.
+  JJ revisa el PDF.
   Al cerrar la versión final,
   revisar el PDF y, para los artículos, generar y revisar el Word. Comprobar
   títulos, autor, versos, citas, cursivas y notas al pie.

@@ -3,7 +3,19 @@
 *Inteligencia artificial, oligarquías tecnológicas y el fin de la ciencia*<br>
 Juan José Gómez Cadenas · Ensayo en preparación
 
-## Plan vigente y selección para el agente
+## Manuscrito y selección para el agente
+
+Abrir [MundoFeliz.tex](libro/MundoFeliz.tex) en TeXShop. Es el único maestro.
+El [PDF del libro](libro/MundoFeliz.pdf) incluye la portada, el prólogo, el
+índice comentado, los capítulos 1, 2 y 10 y, al final, la biografía. La muestra
+para el agente se prepara en ese mismo fichero. La biografía y sus enlaces
+a Ikerbasque, Wikipedia, NEXT y *Jot Down* se editan al final del maestro.
+
+Se conserva en reserva la [propuesta anterior](libro/ElFinDeLaCiencia-propuesta.tex)
+([PDF](libro/ElFinDeLaCiencia-propuesta.pdf)), con su propio índice y CV.
+El antiguo `libro/ElFinDeLaCiencia.pdf` corresponde al maestro anterior.
+
+## Índices y estructura
 
 - [Índice público](libro/indice-comentado.tex) · [PDF](libro/indice-publico.pdf).
   Sinopsis para el agente. En TeXShop se compila con [indice-publico.tex](libro/indice-publico.tex).
@@ -12,28 +24,22 @@ Juan José Gómez Cadenas · Ensayo en preparación
   Cuaderno de trabajo. Anotar aquí las ideas acordadas, las objeciones, las
   fuentes y las cuestiones pendientes de cada capítulo. No enviar.
 
-El prólogo
-[Aladino y las máquinas maravillosas](libro/src/feliz2.tex) precede a tres partes
-(capítulos 1 a 9, 10 a 18 y 19 a 21) y al epílogo *¡A las barricadas!*.
-La tercera parte se titula *Recetas para la revolución*.
-La parábola *Un mundo feliz* abre la segunda parte.
-
-El manuscrito sirve también de selección para el agente. Reúne portada, prólogo, índice comentado,
-capítulos 1, 2 y 10 identificados por partes y, al final, la biografía del autor. Se conserva la
-propuesta anterior con su índice y el CV, por si el agente la solicita.
-
-| Documento | Fuente | PDF |
+| Parte | Capítulos previstos | Incluidos en el maestro |
 | --- | --- | --- |
-| Propuesta anterior, CV e índice anterior | [ElFinDeLaCiencia-propuesta.tex](libro/ElFinDeLaCiencia-propuesta.tex) | [Propuesta](libro/ElFinDeLaCiencia-propuesta.pdf) |
-| Manuscrito y selección para el agente | [MundoFeliz.tex](libro/MundoFeliz.tex) | [Libro](libro/MundoFeliz.pdf) |
+| I. La tragedia de los *commons* | 1–9 | 1 y 2 |
+| II. Un mundo feliz | 10–18 | 10 |
+| III. Otro mundo feliz | 19–24 | Ninguno todavía |
+
+La parábola *Un mundo feliz* abre la segunda parte. Su fichero conserva el
+nombre `otro-mundo-feliz.tex`. El capítulo 24, *Otro mundo feliz*, cerrará el
+libro y todavía no tiene fichero. El epílogo *¡A las barricadas!* queda
+comentado en ambos índices.
 
 ## Para retomar el trabajo
 
 Leer [AGENTS.md](AGENTS.md) y consultar `git status --short`. La versión de JJ
 puede ser más reciente que el último commit. Comprobar qué documento está
 revisando antes de editarlo. Durante las revisiones basta con comprobar que compila.
-
-**Maestro único.** Abrir `libro/MundoFeliz.tex` en TeXShop. Los textos están en `libro/src/`.
 
 | Texto | Fuente en el libro |
 | --- | --- |
@@ -46,8 +52,23 @@ El salto de 2 a 10 es deliberado. El maestro fija el contador de capítulos
 en 9 antes de la parábola. Al completar la primera parte, retirar ese ajuste del
 manuscrito. Los artículos evolucionan por separado.
 
-El antiguo PDF `libro/ElFinDeLaCiencia.pdf` corresponde al maestro anterior.
-El PDF vigente es `libro/MundoFeliz.pdf`.
+### Revisión del 18 de diciembre de 2026
+
+- **Prólogo.** JJ lo da por cerrado salvo correcciones. Conserva «¿Por qué
+  feliz?» y la discusión sobre la tecnooligarquía y la libertad de decisión.
+- **Capítulo 1.** JJ mantiene deliberadamente «y realizar el descubrimiento»
+  en el pasaje sobre la doble beta sin neutrinos.
+- **Capítulo 2.** Se mantiene el cierre sobre el control del acceso a la Web.
+  La apelación al lector y el negocio de Tom Sawyer forman parte de la voz
+  del narrador. Se descartó añadir un regreso autobiográfico por simetría
+  con el capítulo 1.
+- **Capítulo 10.** JJ quiere mantener la ambigüedad del narrador. Se conservan
+  «lo más grave» y «También es grave». JJ deja tal como está el pasaje de
+  los Nuevos Humanistas, incluidas las dos formulaciones sobre la capacidad creadora.
+
+**Único pendiente de esta revisión.** JJ se ocupa de documentar la estimación
+del coste computacional atribuido a OpenAI en el capítulo 1. Distinguir el
+equivalente a tarifas comerciales del gasto interno.
 
 ## Artículos para Jot Down
 
@@ -76,6 +97,7 @@ usar los siguientes comandos. Pandoc solo hace falta para generar Word.
 | --- | --- |
 | `make propuesta` | Propuesta anterior en PDF |
 | `make libro` | Manuscrito en PDF |
+| `make libro libro/indice-publico.pdf` | Ambos PDF afectados por cambios en las sinopsis públicas |
 | `make editorial` | Manuscrito y propuesta anterior por separado |
 | `make articulos/OtroMundoFeliz.pdf` | Compilación de un artículo en revisión |
 | `make docx/OtroMundoFeliz.docx` | Word de ese artículo |
@@ -97,6 +119,10 @@ el progreso científico por sí solas? Si pudieran, ¿qué perderíamos al renun
 a comprender el mundo? La parábola explora esas preguntas.
 
 - [Fuentes y referencias](notas/fuentes-y-referencias.md). Documentación por capítulos.
+- [Gofman y Jin, *Artificial Intelligence, Education, and Entrepreneurship*](papers/Gofman-Jin-Artificial-Intelligence-Education-and-Entrepreneurship-2022.pdf).
+  Versión de los autores de 2022 del [artículo publicado en 2024](https://doi.org/10.1111/jofi.13302).
+  Material para el capítulo 9 sobre contratación de profesores por la industria
+  y efectos en sus estudiantes.
 - [Materiales narrativos](notas/materiales-narrativos.md). Escenas, alternativas de ficción y propuestas para el cierre.
 - [Agotamiento del conocimiento](notas/conversaciones/agotamiento-del-conocimiento.tex). Conversación íntegra entre JJ y GPT.
 - [Geopolítica](notas/organizacion-geopolitica.md). Tablas y supuestos de la ficción.

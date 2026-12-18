@@ -15,14 +15,28 @@
 \title{\Huge Un mundo feliz\\
 {\LARGE Inteligencia artificial, oligarquías tecnológicas y el fin de la ciencia}}
 \author{Juan José Gómez Cadenas}
-\date{}
+\date{Selección de capítulos}
 
 \begin{document}
+\spanishucroman
 \frontmatter
 \maketitle
-\tableofcontents
+\pagestyle{plain}
+\input{src/feliz2}
+\setlength{\bigskipamount}{10.5pt}
+\include{indice-comentado}
 \mainmatter
-\include{src/otro-mundo-feliz}
-\include{src/la-tragedia-de-los-commons}
-\include{src/la-genesis-de-una-oligarquia}
+\part[Primera parte]{}
+\input{src/la-tragedia-de-los-commons}
+\input{src/la-genesis-de-una-oligarquia}
+
+\part[Segunda parte]{}
+% El plan reserva los capítulos 3 a 9 para la primera parte.
+\setcounter{chapter}{9}
+\input{src/otro-mundo-feliz}
+
+\chapter*{El autor}
+
+\textbf{Juan José Gómez Cadenas} (Cartagena, 1960) es un científico que lleva cuatro décadas dedicado a la investigación básica y más de tres utilizando intensivamente y contribuyendo al desarrollo de las herramientas que hoy en día se agrupan bajo el nombre de IA. Profesor Ikerbasque en el Donostia International Physics Center, dirige el experimento NEXT, que explora la posibilidad de que el neutrino sea su propia antipartícula. Ha sido investigador de plantilla del CERN y profesor en las universidades de Harvard, Massachusetts y Ginebra. Compartió el premio Breakthrough de Física Fundamental de 2016 como miembro de las colaboraciones K2K y T2K y ha ganado dos prestigiosos premios de investigación (Advanced Grant 2013, Synergy Grant 2020) del Consejo Europeo de Investigación (ERC). Ha publicado dos libros de divulgación científica, \emph{El ecologista nuclear} y \emph{Virus. La guerra de los mil millones de años} (con Juan Botas), y cinco novelas de ficción científica, entre ellas \emph{Materia extraña}, \emph{Spartana} y \emph{Nación Neandertal}, todas con Espasa. Dirige la sección de ciencia de la revista \emph{Jot Down}, en la que escribe regularmente sobre ciencia básica, literatura e inteligencia artificial.
+
 \end{document}

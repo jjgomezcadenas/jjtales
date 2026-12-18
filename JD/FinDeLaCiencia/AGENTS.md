@@ -5,9 +5,13 @@
 - Leer el [README](README.md) para localizar cada edición y los antecedentes.
   Revisar el estado de Git y el fichero en disco antes de editar. JJ trabaja
   en TeXShop entre revisiones. Preservar sus cambios, incluidos los no registrados.
-- El maestro vigente es `libro/MundoFeliz.tex`. La propuesta es un documento
-  autónomo en `libro/ElFinDeLaCiencia-propuesta.tex`. Su índice es provisional.
-  Para ver qué capítulos se han escrito y su orden, consultar el maestro.
+- Para el índice de trabajo, consultar `plan/indice.tex`. El maestro
+  `libro/MundoFeliz.tex` indica qué textos se compilan y en qué orden.
+  Es el único maestro del libro y sirve también para el agente. Incluye portada,
+  prólogo, índice público comentado, capítulos 1, 2 y 10 y biografía al final.
+  El salto de numeración es intencional. Comprobar con «make libro».
+- Conservar la propuesta anterior en libro/ElFinDeLaCiencia-propuesta.tex
+  por si la solicita el agente.
 - «Artículo» remite a `articulos/` y «capítulo» a `libro/src/`. Un título puede
   aparecer en ambas ediciones. Si el contexto no aclara cuál se está revisando,
   preguntar antes de modificarla. Evitar trasladar cambios entre ediciones.
@@ -15,6 +19,20 @@
   Si cambia el título, la ubicación o el modo de compilar, mantener al día el
   README y comprobar las referencias afectadas.
 
+
+## Los dos índices
+
+- Incorporar al índice privado (plan/indice.tex) cada idea sustancial para un
+  capítulo una vez acordada con JJ, sin pedir una segunda autorización.
+  Anotarla en forma de lista bajo el capítulo correspondiente. Distinguir las
+  hipótesis de las afirmaciones, las preguntas pendientes de los acuerdos
+  y las propuestas del asistente de las ideas o recuerdos de JJ.
+- Conservar las fuentes y transcripciones en notas/. El índice privado puede
+  remitir a ellas. Nunca incluirlo en el documento destinado al agente.
+- El índice público (libro/indice-comentado.tex) contiene títulos y sinopsis
+  breves. No trasladar a él las anotaciones privadas. Compilar por separado
+  con libro/indice-publico.tex. Al cambiar títulos u orden por acuerdo con JJ,
+  comprobar la correspondencia entre los dos índices y las notas.
 
 ## Regla de oro y permisos de trabajo
 
@@ -75,8 +93,9 @@ comprobaciones necesarias. Para ampliarlo hace falta permiso explícito.
 - Mantener la compilación directa en TeXShop. Conservar preámbulos, comentarios,
   delimitadores, versos, cursivas, comillas «» y rayas LaTeX. Consultar antes
   de introducir controles de paginación como \Needspace o \newpage.
-- Tras editar LaTeX, verificar la compilación de la obra afectada. Durante las
-  revisiones sucesivas, basta con esa comprobación. Al cerrar la versión final,
+- Durante las revisiones sucesivas del libro, los índices y los artículos,
+  comprobar solo que el LaTeX editado compila. JJ revisa el PDF.
+  Al cerrar la versión final,
   revisar el PDF y, para los artículos, generar y revisar el Word. Comprobar
   títulos, autor, versos, citas, cursivas y notas al pie.
 - Conservar originales y cambios de JJ. No hacer commit ni push sin orden

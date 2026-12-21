@@ -1,6 +1,6 @@
 # Otro mundo feliz. Organización geopolítica de 2127
 
-Nota de trabajo para el capítulo 10 y el artículo de Jot Down. Las cifras son supuestos de la parábola. De los 10.000 millones de habitantes del planeta, 3.000 millones viven en los países tecnológicamente avanzados (TEAs) y 7.000 millones en los países tecnológicamente primitivos (TEPis).
+Nota de trabajo para el capítulo 11 y el artículo de Jot Down. Las cifras son supuestos de la parábola. De los 10.000 millones de habitantes del planeta, 3.000 millones viven en los países tecnológicamente avanzados (TEAs) y 7.000 millones en los países tecnológicamente primitivos (TEPis).
 
 ## Reparto mundial
 
@@ -15,7 +15,7 @@ El cuadro conserva las cifras de trabajo de 2126. La acción se sitúa un año d
 | **Total TEPis** | 7.000 | 70 % |
 | **Población mundial** | 10.000 | 100 % |
 
-La nota al pie del artículo y del capítulo 10 reparte el 30 % en tres grupos del 10 %. Es una simplificación narrativa del 11 %, 8 % y 11 % del cuadro. Ambas versiones mantienen el reparto mundial de 30 % y 70 %.
+La nota al pie del artículo y del capítulo 11 reparte el 30 % en tres grupos del 10 %. Es una simplificación narrativa del 11 %, 8 % y 11 % del cuadro. Ambas versiones mantienen el reparto mundial de 30 % y 70 %.
 
 ## Metrópolis Tecnológicas
 

@@ -5,14 +5,14 @@
 - Leer el [README](README.md) para localizar cada edición y los antecedentes.
   Revisar el estado de Git y el fichero en disco antes de editar. JJ trabaja
   en TeXShop entre revisiones. Preservar sus cambios, incluidos los no registrados.
-- Para el índice de trabajo, consultar `plan/indice.tex`. El maestro
+- Para el índice de trabajo, consultar `libro/PlanMundoFeliz.tex`. El maestro
   `libro/MundoFeliz.tex` indica qué textos se compilan y en qué orden.
   Es el único maestro del libro y sirve también para el agente. Incluye portada,
-  prólogo, índice público comentado, capítulos 1, 2 y 10 y biografía al final.
+  prólogo, índice público comentado, capítulos 1, 2 y 11 y biografía al final.
   El salto de numeración es intencional. `libro/src/otro-mundo-feliz.tex`
-  contiene el capítulo 10, «Un mundo feliz». No reutilizar ese fichero
-  para el 24, «Otro mundo feliz». Consultar en el README el estado de revisión.
-- Conservar la propuesta anterior en libro/ElFinDeLaCiencia-propuesta.tex
+  contiene el capítulo 11, «Un mundo feliz». No reutilizar ese fichero
+  para el 25, «Otro mundo feliz». Consultar en el README el estado de revisión.
+- Conservar la propuesta anterior en archivo/ElFinDeLaCiencia-propuesta.tex
   por si la solicita el agente.
 - «Artículo» remite a `articulos/` y «capítulo» a `libro/src/`. Un título puede
   aparecer en ambas ediciones. Si el contexto no aclara cuál se está revisando,
@@ -22,19 +22,25 @@
   README y comprobar las referencias afectadas.
 
 
-## Los dos índices
+## Los dos maestros
 
-- Incorporar al índice privado (plan/indice.tex) cada idea sustancial para un
+- Mantener solo los dos maestros en libro/. No generar índices independientes.
+  En el plan privado, los capítulos escritos llevan resumen, notas de revisión,
+  posibles ampliaciones y bibliografía. En los que están en preparación, reunir
+  los materiales discutidos con JJ. Para los pendientes de discusión, conservar
+  únicamente el título y la sinopsis pública hasta revisarlos con JJ.
+
+- Incorporar al plan privado (libro/PlanMundoFeliz.tex) cada idea sustancial para un
   capítulo una vez acordada con JJ, sin pedir una segunda autorización.
   Anotarla en forma de lista bajo el capítulo correspondiente. Distinguir las
   hipótesis de las afirmaciones, las preguntas pendientes de los acuerdos
   y las propuestas del asistente de las ideas o recuerdos de JJ.
-- Conservar las fuentes y transcripciones en notas/. El índice privado puede
+- Conservar las fuentes y transcripciones en notas/. El plan privado puede
   remitir a ellas. Nunca incluirlo en el documento destinado al agente.
-- El índice público (libro/indice-comentado.tex) contiene títulos y sinopsis
+- El índice público (libro/MundoFeliz.tex) contiene títulos y sinopsis
   breves. No trasladar a él las anotaciones privadas. Tras editarlo, compilar
-  con `make libro libro/indice-publico.pdf`. Al cambiar títulos u orden por acuerdo con JJ,
-  comprobar la correspondencia entre los dos índices y las notas.
+  con `make libro plan`. Al cambiar títulos u orden por acuerdo con JJ,
+  comprobar la correspondencia entre los dos maestros y las notas.
 - Las sinopsis deben permitir entender qué se discute en cada capítulo.
   Dejar que la ironía aparezca donde la sugieran el título o los hechos.
   El prólogo figura solo con su título.
@@ -65,7 +71,7 @@ comprobaciones necesarias. Para ampliarlo hace falta permiso explícito.
   Para proponer una reformulación, mostrar el original, la alternativa y qué se
   pierde. Esperar el visto bueno antes de aplicarla. Guardar los borradores del
   asistente en `borradores/` salvo indicación expresa de JJ. La propuesta
-  editorial ya tiene su propio fichero en `libro/`.
+  editorial anterior se conserva en `archivo/`.
 - «En mi estilo» se refiere a la construcción de las frases, la concisión y la
   claridad. Nunca adoptar la voz de JJ ni narrar sus recuerdos en su nombre
   sin que lo pida expresamente, ni siquiera en borradores autorizados o cuando

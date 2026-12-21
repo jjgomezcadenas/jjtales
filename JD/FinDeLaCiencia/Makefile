@@ -1,21 +1,17 @@
 ART := $(wildcard articulos/*.tex)
 PDF := $(ART:.tex=.pdf)
 WORD := $(patsubst articulos/%.tex,docx/%.docx,$(ART))
-PLAN := plan/indice.tex
+PLAN := libro/PlanMundoFeliz.tex
 TEX := latexmk -pdf -interaction=nonstopmode -halt-on-error
 
-.PHONY: all indices libro propuesta editorial articulos docx plan clean
-all: editorial articulos docx indices
-editorial: propuesta libro
+.PHONY: all libro articulos docx plan clean
+all: libro plan articulos docx
 libro: libro/MundoFeliz.pdf
-propuesta: libro/ElFinDeLaCiencia-propuesta.pdf
 articulos: $(PDF)
 docx: $(WORD)
 plan: $(PLAN:.tex=.pdf)
-indices: plan libro/indice-publico.pdf
-libro/indice-publico.pdf: libro/indice-comentado.tex
 
-libro/MundoFeliz.pdf: $(wildcard libro/src/*.tex) libro/indice-comentado.tex
+libro/MundoFeliz.pdf: $(wildcard libro/src/*.tex)
 
 %.pdf: %.tex
 	mkdir -p build/$(@D)/src

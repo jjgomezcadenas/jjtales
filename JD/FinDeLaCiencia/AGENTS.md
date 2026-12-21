@@ -8,10 +8,10 @@
 - Para el índice de trabajo, consultar `libro/PlanMundoFeliz.tex`. El maestro
   `libro/MundoFeliz.tex` indica qué textos se compilan y en qué orden.
   Es el único maestro del libro y sirve también para el agente. Incluye portada,
-  prólogo, índice público comentado, capítulos 1, 2 y 11 y biografía al final.
+  prólogo, índice público comentado, capítulos 1, 2 y 13 y biografía al final.
   El salto de numeración es intencional. `libro/src/otro-mundo-feliz.tex`
-  contiene el capítulo 11, «Un mundo feliz». No reutilizar ese fichero
-  para el 25, «Otro mundo feliz». Consultar en el README el estado de revisión.
+  contiene el capítulo 13, «Un mundo feliz». No reutilizar ese fichero
+  para el 27, «Otro mundo feliz». Consultar en el README el estado de revisión.
 - Conservar la propuesta anterior en archivo/ElFinDeLaCiencia-propuesta.tex
   por si la solicita el agente.
 - «Artículo» remite a `articulos/` y «capítulo» a `libro/src/`. Un título puede

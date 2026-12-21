@@ -66,11 +66,15 @@ Ideas y escenas recuperadas para el [plan del libro](../libro/PlanMundoFeliz.tex
 
 **Noviembre de 2022.** Reconstruir la experiencia de la presentación pública y gratuita de ChatGPT, sin anuncios. Separar la percepción del usuario del negocio de OpenAI, que ya ofrecía servicios de pago. ¿Quién abonaba la factura de aquel primer diálogo? Documentar el coste de entrenar y el de responder. No cargar el coste entero del modelo a una consulta.
 
-**Cuánto dura el regalo.** Dar toda su fuerza a la objeción favorable a los laboratorios. Millones de personas obtienen algo que por separado jamás habrían podido costearse. ¿Qué diferencia hay entre que todos podamos utilizarlo hoy y que tengamos derecho a seguir utilizándolo mañana? Dejar la respuesta para el capítulo 6.
+**Cuánto dura el regalo.** Dar toda su fuerza a la objeción favorable a los laboratorios. Millones de personas obtienen algo que por separado jamás habrían podido costearse. ¿Qué diferencia hay entre que todos podamos utilizarlo hoy y que tengamos derecho a seguir utilizándolo mañana? Dejar la respuesta para el capítulo 9.
 
 > ¿De qué viven estos señores?
 
-## Quién decide qué se investiga · capítulos 6 y 10
+## La imposición de la IA como *fait accompli* · capítulo 6
+
+Comparar dos momentos. JJ decide recurrir a un modelo para discutir un texto y puede dar por terminada la conversación. ¿Qué ocurre si la institución en la que trabaja decide incorporar ese mismo modelo a sus procedimientos? Buscar un caso documentado y precisar quién puede cambiar las condiciones de uso. La cuestión reaparece en *Siervos y señores*.
+
+## Quién decide qué se investiga · capítulos 9 y 12
 
 **Seguir el dinero.** Contestar la pregunta del capítulo 5. Separar ingresos, inversiones y gastos. Elegir uno de los acuerdos estudiados por la FTC. El proveedor de nube invierte en el laboratorio y éste se compromete a gastar parte de la inversión en sus servicios. Documentar qué recibe cada uno. Mostrar por qué le cuesta tanto entrar a un tercero, incluidos un laboratorio público y una universidad.
 
@@ -86,15 +90,11 @@ Ideas y escenas recuperadas para el [plan del libro](../libro/PlanMundoFeliz.tex
 
 **Del juez al ministerio.** Contrastar los intentos de abrir la competencia en las búsquedas con las condiciones de la financiación científica. Identificar autoridades, fechas y efectos. ¿Qué tendría que ocurrir para que los laboratorios pudieran imponer sus prioridades sin expulsar a un solo investigador de la universidad? El relato siguiente supone que ha ocurrido.
 
-## La imposición de la IA como *fait accompli* · capítulo 7
-
-Comparar dos momentos. JJ decide recurrir a un modelo para discutir un texto y puede dar por terminada la conversación. ¿Qué ocurre si la institución en la que trabaja decide incorporar ese mismo modelo a sus procedimientos? Buscar un caso documentado y precisar quién puede cambiar las condiciones de uso. La cuestión reaparece en *Siervos y señores*.
-
-## La doctoranda y el segundo laboratorio · capítulos 15 y 18
+## La doctoranda y el segundo laboratorio · capítulos 17 y 20
 
 **La doctoranda.** Volver a los fármacos con una historia explícitamente hipotética. Los datos de su tesis permiten mejorar un modelo. Su universidad conserva acceso a la versión antigua. Para continuar la investigación le ofrecen un contrato. «Si yo fuera su director de tesis le aconsejaría que lo aceptara». Admitir lo que separa materialmente su vida de la del pastor de Nerpio. Precisar en qué se parecen. ¿Quién decide a qué dedica su trabajo y qué puede contar de él?
 
-Una posibilidad entre varias. Situarla en 2036, diez años después de las decisiones examinadas en el capítulo 10. Conceder a los optimistas casi todo lo que piden. Nadie ha construido una máquina con voluntad propia. La medicina ha hecho progresos extraordinarios. La gente tiene motivos para estar contenta.
+Una posibilidad entre varias. Situarla en 2036, diez años después de las decisiones examinadas en el capítulo 12. Conceder a los optimistas casi todo lo que piden. Nadie ha construido una máquina con voluntad propia. La medicina ha hecho progresos extraordinarios. La gente tiene motivos para estar contenta.
 
 **Una vida que se ha prolongado.** El narrador está vivo gracias a un fármaco descubierto por el grupo de la antigua doctoranda. Desarrollar hasta sus últimas consecuencias una frase del viejo borrador. Un hombre puede deberle literalmente la vida al sistema cuya existencia le parece una desgracia. Que su gratitud sea tan sincera como la que siente al hablar de las operaciones de sus hijos en el capítulo 1.
 
@@ -108,7 +108,7 @@ Una posibilidad entre varias. Situarla en 2036, diez años después de las decis
 
 **Qué se ha perdido.** No revelar si la investigadora tenía razón. Si el lector acaba convencido de que estaba a punto de curar otra enfermedad, habrá una razón comercial para financiarla. Probar el desenlace más duro. Puede que sólo quisiera averiguar por qué no le salía la cuenta. ¿Cuánto tardó el narrador en dejar de considerar suficiente ese motivo?
 
-## Dos o tres generaciones después · capítulos 8, 12, 13, 14 y 19
+## Dos o tres generaciones después · capítulos 10, 14, 15, 16 y 21
 
 En 2036 todavía queda un viejo físico que se acuerda de a quién habría llamado Peter. ¿Qué ocurrirá cuando se muera el viejo?
 
@@ -126,7 +126,7 @@ Tampoco yo sé cómo se fabrica la mayor parte de los medicamentos que tomo. Si 
 
 Volver al verano del 83. Peter se pasó el verano enseñándole a un muchacho de veintitantos años lo que sabía de calorimetría. ¿Cuánto tardó el muchacho en llevarle la contraria por primera vez? Si se recuerda la ocasión, contarla.
 
-## Otro mundo feliz · capítulos 20 a 22 y notas para el epílogo en reserva
+## Otro mundo feliz · capítulos 22 a 24 y notas para el epílogo en reserva
 
 Volver al presente. Someter cada medida a la prueba del segundo laboratorio. Quién habría podido repetir el experimento, cuánto habría costado, quién habría pagado y quién habría tenido derecho a publicar. La respuesta merece tanto desarrollo como el diagnóstico.
 

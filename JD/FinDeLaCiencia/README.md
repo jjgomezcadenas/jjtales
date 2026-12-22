@@ -6,8 +6,8 @@ Juan José Gómez Cadenas · Ensayo en preparación
 ## Los dos documentos de trabajo
 
 - [MundoFeliz.tex](libro/MundoFeliz.tex) · [PDF del libro](libro/MundoFeliz.pdf).
-  Muestra para el agente con portada, prólogo, índice comentado integrado,
-  capítulos 1, 2 y 13 y biografía. El índice se edita en el propio maestro.
+  Muestra para el agente con portada, índice de capítulos con sinopsis, prólogo,
+  capítulos 1, 2 y 21 y biografía. El índice se edita en el propio maestro.
 - [PlanMundoFeliz.tex](libro/PlanMundoFeliz.tex) · [PDF privado](libro/PlanMundoFeliz.pdf).
   Los capítulos escritos tienen resumen y notas de revisión. Los que están en
   preparación reúnen las ideas discutidas, materiales y fuentes. Los pendientes
@@ -18,12 +18,13 @@ La [propuesta anterior](archivo/ElFinDeLaCiencia-propuesta.tex)
 
 | Parte | Capítulos previstos | Incluidos en el maestro |
 | --- | --- | --- |
-| I. La tragedia de los *commons* | 1–12 | 1 y 2 |
-| II. Un mundo feliz | 13–21 | 13 |
-| III. Otro mundo feliz | 22–27 | Ninguno todavía |
+| I. La tragedia de los *commons* | 1–8 | 1 y 2 |
+| II. El fuego de Prometeo | 9–20 | Ninguno todavía |
+| III. Un mundo feliz | 21–31 | 21 |
+| IV. Otro mundo | 32–37 | Ninguno todavía |
 
-La parábola *Un mundo feliz* abre la segunda parte. Su fichero conserva el
-nombre `otro-mundo-feliz.tex`. El capítulo 27, *Otro mundo feliz*, cerrará el
+La parábola *Un mundo feliz* abre la tercera parte. Su fichero conserva el
+nombre `otro-mundo-feliz.tex`. El capítulo 37, *Hay otros mundos*, cerrará el
 libro y todavía no tiene fichero. El epílogo *¡A las barricadas!* queda
 comentado en ambos maestros.
 
@@ -38,11 +39,17 @@ revisando antes de editarlo. Durante las revisiones basta con comprobar que comp
 | Prólogo. Aladino y las máquinas maravillosas | [feliz2.tex](libro/src/feliz2.tex) |
 | I · 1. La tragedia de los *commons* | [la-tragedia-de-los-commons.tex](libro/src/la-tragedia-de-los-commons.tex) |
 | I · 2. La génesis de una oligarquía | [la-genesis-de-una-oligarquia.tex](libro/src/la-genesis-de-una-oligarquia.tex) |
-| II · 13. Un mundo feliz | [otro-mundo-feliz.tex](libro/src/otro-mundo-feliz.tex) |
+| III · 21. Un mundo feliz | [otro-mundo-feliz.tex](libro/src/otro-mundo-feliz.tex) |
 
-El salto de 2 a 13 es deliberado. El maestro fija el contador de capítulos
-en 12 antes de la parábola. Al completar la primera parte, retirar ese ajuste del
-manuscrito. Los artículos evolucionan por separado.
+El salto de 2 a 21 es deliberado. La muestra omite la portadilla de la segunda
+parte. Antes de la parábola se ajustan los contadores de parte y capítulo.
+Retirar los ajustes al incorporar los textos correspondientes. Los artículos evolucionan por separado.
+
+### Revisión del índice del 21 de diciembre de 2026
+
+El capítulo 16 se titula *Luz a lo lejos*. La distinción entre los desconocidos
+conocidos y los desconocidos desconocidos se desarrolla en ese capítulo y se
+retoma en el 22, *Deus ex machina*.
 
 ### Revisión del 18 de diciembre de 2026
 
@@ -54,7 +61,7 @@ manuscrito. Los artículos evolucionan por separado.
   La apelación al lector y el negocio de Tom Sawyer forman parte de la voz
   del narrador. Se descartó añadir un regreso autobiográfico por simetría
   con el capítulo 1.
-- **Capítulo 13.** JJ quiere mantener la ambigüedad del narrador. Se conservan
+- **Capítulo 21.** JJ quiere mantener la ambigüedad del narrador. Se conservan
   «lo más grave» y «También es grave». JJ deja tal como está el pasaje de
   los Nuevos Humanistas, incluidas las dos formulaciones sobre la capacidad creadora.
 
@@ -101,7 +108,7 @@ documentos, usar `make -B libro plan`. No se envía ningún documento.
 
 ## Contexto y materiales
 
-Los seis artículos del capítulo 3 están en [papers](papers/), enlazados desde el plan privado.
+Los seis artículos del capítulo 18 están en [papers](papers/), enlazados desde el plan privado.
 
 El ensayo estudia la posibilidad de que la IA produzca grandes avances mientras
 la concentración de los medios de investigación reduce la libertad de elegir
@@ -112,10 +119,14 @@ a comprender el mundo? La parábola explora esas preguntas.
 - [Fuentes y referencias](notas/fuentes-y-referencias.md). Documentación por capítulos.
 - [Gofman y Jin, *Artificial Intelligence, Education, and Entrepreneurship*](papers/Gofman-Jin-Artificial-Intelligence-Education-and-Entrepreneurship-2022.pdf).
   Versión de los autores de 2022 del [artículo publicado en 2024](https://doi.org/10.1111/jofi.13302).
-  Material para el capítulo 12 sobre contratación de profesores por la industria
+  Material para el capítulo 20 sobre contratación de profesores por la industria
   y efectos en sus estudiantes.
 - [Materiales narrativos](notas/materiales-narrativos.md). Escenas, alternativas de ficción y propuestas para el cierre.
 - [Agotamiento del conocimiento](notas/conversaciones/agotamiento-del-conocimiento.tex). Conversación íntegra entre JJ y GPT.
+- [Claude Conjectures](notas/conversaciones/2026-12-22-claude-conjectures.md) · 22 de diciembre de 2026. Quién propone las preguntas, quién paga y qué regiones del espacio de fases quedan sin explorar.
+- [Voyager](notas/conversaciones/2026-12-22-voyager.md) · 22 de diciembre de 2026. La ventaja de llegar antes y la paradoja del poder del ciudadano frente al oligopolio.
+- [Las matemáticas después de la IA](notas/conversaciones/2026-12-22-matematicas.md) · 22 de diciembre de 2026. Capítulos 23 y 24, *Selva oscura* y *El fin de las matemáticas (?)*.
+- [La nube y el precio del regalo](notas/conversaciones/2026-12-22-la-nube.md) · 22 de diciembre de 2026. Capítulo 8, *Un paseo con Mefistófeles*. Inversión, costes ecológicos, usos alternativos y trabajo humano.
 - [Geopolítica](notas/organizacion-geopolitica.md). Tablas y supuestos de la ficción.
 - [Tecno-superstición](notas/tecno-supersticion.md) y [Nuevos Humanistas](notas/conversaciones/nuevos-humanistas.md).
   Hipótesis débil y fuerte, carga de la prueba y valor de la ciencia humana.

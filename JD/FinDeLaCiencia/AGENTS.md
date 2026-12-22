@@ -8,10 +8,10 @@
 - Para el índice de trabajo, consultar `libro/PlanMundoFeliz.tex`. El maestro
   `libro/MundoFeliz.tex` indica qué textos se compilan y en qué orden.
   Es el único maestro del libro y sirve también para el agente. Incluye portada,
-  prólogo, índice público comentado, capítulos 1, 2 y 13 y biografía al final.
+  índice de capítulos, prólogo, capítulos 1, 2 y 21 y biografía al final.
   El salto de numeración es intencional. `libro/src/otro-mundo-feliz.tex`
-  contiene el capítulo 13, «Un mundo feliz». No reutilizar ese fichero
-  para el 27, «Otro mundo feliz». Consultar en el README el estado de revisión.
+  contiene el capítulo 21, «Un mundo feliz». No reutilizar ese fichero
+  para el 37, «Hay otros mundos». Consultar en el README el estado de revisión.
 - Conservar la propuesta anterior en archivo/ElFinDeLaCiencia-propuesta.tex
   por si la solicita el agente.
 - «Artículo» remite a `articulos/` y «capítulo» a `libro/src/`. Un título puede
@@ -37,6 +37,15 @@
   y las propuestas del asistente de las ideas o recuerdos de JJ.
 - Conservar las fuentes y transcripciones en notas/. El plan privado puede
   remitir a ellas. Nunca incluirlo en el documento destinado al agente.
+- Guardar de oficio cada conversación sustancial sobre el libro en
+  notas/conversaciones/AAAA-MM-DD-tema.md. Si se retoma el tema, añadir
+  una sección fechada. Conservar literalmente las intervenciones disponibles
+  de JJ y del asistente, incluidas las discrepancias. Señalar las lagunas
+  y separar de la transcripción las notas y comprobaciones posteriores.
+  Enlazar la conversación desde el README y el plan privado. Desarrollar en
+  los capítulos afectados los argumentos, ejemplos, objeciones y preguntas
+  abiertas. Registrar las fuentes en notas/fuentes-y-referencias.md.
+  Comprobar la compilación con make plan.
 - El índice público (libro/MundoFeliz.tex) contiene títulos y sinopsis
   breves. No trasladar a él las anotaciones privadas. Tras editarlo, compilar
   con `make libro plan`. Al cambiar títulos u orden por acuerdo con JJ,

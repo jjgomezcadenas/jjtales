@@ -1,0 +1,8 @@
+fecha	id	modo	resultado	respuesta	error
+2026-12-23	s1-v1	nihongo	bien	赤い手袋がほしいです	
+2026-12-23	s1-v2	nihongo	casi	私のさいふじゃないです	falta-palabra
+2026-12-23	s1-v3	nihongo	mal	何時に明日は余儀ますか	conversor/orden
+2026-12-23	s1-v4	nihongo	casi	どんな映画が筋ですか	conversor
+2026-12-23	s1-v5	nihongo	bien	はなさんのカバンはどこですか	
+2026-12-23	s1-v6	nihongo	casi	すしたべました	partícula
+2026-12-23	s1-v7	nihongo	casi	まいばん十一ごろ漫画を読みます	falta-palabra

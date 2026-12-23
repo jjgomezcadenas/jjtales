@@ -1,41 +1,41 @@
 # Mazo: números del 1 al 1000 (piloto)
-# Columnas (separadas por tabulador): id, pregunta, kana, kanji, nota
-# Varias respuestas válidas se separan con /
-id	pregunta	kana	kanji	nota
-1	1 (uno)	いち	一
-2	2 (dos)	に	二
-3	3 (tres)	さん	三
-4	4 (cuatro)	よん/し	四	よん es lo habitual; し en algunas palabras (四月 しがつ)
-5	5 (cinco)	ご	五
-6	6 (seis)	ろく	六
-7	7 (siete)	なな/しち	七
-8	8 (ocho)	はち	八
-9	9 (nueve)	きゅう/く	九
-10	10 (diez)	じゅう	十
-11	11 (once)	じゅういち	十一
-12	12 (doce)	じゅうに	十二
-13	13 (trece)	じゅうさん	十三
-14	14 (catorce)	じゅうよん/じゅうし	十四
-15	15 (quince)	じゅうご	十五
-16	16 (dieciséis)	じゅうろく	十六
-17	17 (diecisiete)	じゅうなな/じゅうしち	十七
-18	18 (dieciocho)	じゅうはち	十八
-19	19 (diecinueve)	じゅうきゅう/じゅうく	十九
-20	20 (veinte)	にじゅう	二十
-30	30 (treinta)	さんじゅう	三十
-40	40 (cuarenta)	よんじゅう	四十
-50	50 (cincuenta)	ごじゅう	五十
-60	60 (sesenta)	ろくじゅう	六十
-70	70 (setenta)	ななじゅう/しちじゅう	七十
-80	80 (ochenta)	はちじゅう	八十
-90	90 (noventa)	きゅうじゅう	九十
-100	100 (cien)	ひゃく	百	no se dice いちひゃく
-200	200 (doscientos)	にひゃく	二百
-300	300 (trescientos)	さんびゃく	三百	ojo: びゃく
-400	400 (cuatrocientos)	よんひゃく	四百
-500	500 (quinientos)	ごひゃく	五百
-600	600 (seiscientos)	ろっぴゃく	六百	ojo: ろっぴゃく
-700	700 (setecientos)	ななひゃく	七百
-800	800 (ochocientos)	はっぴゃく	八百	ojo: はっぴゃく
-900	900 (novecientos)	きゅうひゃく	九百
-1000	1000 (mil)	せん/いっせん	千	normalmente せん
+# Columnas (separadas por tabulador): id, es, en, kana, kanji, nota
+# Varias respuestas válidas se separan con /; la primera de es y de en es la que se muestra
+id	es	en	kana	kanji	nota
+1	1/uno	1/one	いち	一
+2	2/dos	2/two	に	二
+3	3/tres	3/three	さん	三
+4	4/cuatro	4/four	よん/し	四	よん es lo habitual; し en algunas palabras (四月 しがつ)
+5	5/cinco	5/five	ご	五
+6	6/seis	6/six	ろく	六
+7	7/siete	7/seven	なな/しち	七
+8	8/ocho	8/eight	はち	八
+9	9/nueve	9/nine	きゅう/く	九
+10	10/diez	10/ten	じゅう	十
+11	11/once	11/eleven	じゅういち	十一
+12	12/doce	12/twelve	じゅうに	十二
+13	13/trece	13/thirteen	じゅうさん	十三
+14	14/catorce	14/fourteen	じゅうよん/じゅうし	十四
+15	15/quince	15/fifteen	じゅうご	十五
+16	16/dieciséis	16/sixteen	じゅうろく	十六
+17	17/diecisiete	17/seventeen	じゅうなな/じゅうしち	十七
+18	18/dieciocho	18/eighteen	じゅうはち	十八
+19	19/diecinueve	19/nineteen	じゅうきゅう/じゅうく	十九
+20	20/veinte	20/twenty	にじゅう	二十
+30	30/treinta	30/thirty	さんじゅう	三十
+40	40/cuarenta	40/forty	よんじゅう	四十
+50	50/cincuenta	50/fifty	ごじゅう	五十
+60	60/sesenta	60/sixty	ろくじゅう	六十
+70	70/setenta	70/seventy	ななじゅう/しちじゅう	七十
+80	80/ochenta	80/eighty	はちじゅう	八十
+90	90/noventa	90/ninety	きゅうじゅう	九十
+100	100/cien	100/one hundred/a hundred/hundred	ひゃく	百	no se dice いちひゃく
+200	200/doscientos	200/two hundred	にひゃく	二百
+300	300/trescientos	300/three hundred	さんびゃく	三百	ojo: びゃく
+400	400/cuatrocientos	400/four hundred	よんひゃく	四百
+500	500/quinientos	500/five hundred	ごひゃく	五百
+600	600/seiscientos	600/six hundred	ろっぴゃく	六百	ojo: ろっぴゃく
+700	700/setecientos	700/seven hundred	ななひゃく	七百
+800	800/ochocientos	800/eight hundred	はっぴゃく	八百	ojo: はっぴゃく
+900	900/novecientos	900/nine hundred	きゅうひゃく	九百
+1000	1000/mil	1000/one thousand/a thousand/thousand	せん/いっせん	千	normalmente せん

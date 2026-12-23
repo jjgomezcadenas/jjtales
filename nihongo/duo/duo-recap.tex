@@ -1,0 +1,19 @@
+% !TEX program = lualatex
+% Recap de todas las sesiones de Duolingo, la más reciente primero.
+% Compilar con: lualatex duo-recap.tex
+% Cada sesión es también un documento completo que se compila por separado;
+% docmute hace que aquí se ignore su preámbulo.
+\documentclass[11pt,a4paper]{article}
+\input{estilo}
+\usepackage{docmute}
+
+\begin{document}
+
+\begin{center}
+{\LARGE Duolingo · recap}
+\end{center}
+
+% Añadir cada sesión nueva arriba, con \clearpage entre sesiones.
+\input{duo-23-dec-s1}
+
+\end{document}

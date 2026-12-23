@@ -1,0 +1,54 @@
+{
+ "nihongo": {
+  "s1-v1": {
+   "caja": 2,
+   "ultima": "2026-12-23",
+   "aciertos": 1,
+   "fallos": 0,
+   "casi": 0
+  },
+  "s1-v2": {
+   "caja": 1,
+   "ultima": "2026-12-23",
+   "aciertos": 0,
+   "fallos": 0,
+   "casi": 1
+  },
+  "s1-v3": {
+   "caja": 1,
+   "ultima": "2026-12-23",
+   "aciertos": 0,
+   "fallos": 1,
+   "casi": 0
+  },
+  "s1-v4": {
+   "caja": 1,
+   "ultima": "2026-12-23",
+   "aciertos": 0,
+   "fallos": 0,
+   "casi": 1
+  },
+  "s1-v5": {
+   "caja": 2,
+   "ultima": "2026-12-23",
+   "aciertos": 1,
+   "fallos": 0,
+   "casi": 0
+  },
+  "s1-v6": {
+   "caja": 1,
+   "ultima": "2026-12-23",
+   "aciertos": 0,
+   "fallos": 0,
+   "casi": 1
+  },
+  "s1-v7": {
+   "caja": 1,
+   "ultima": "2026-12-23",
+   "aciertos": 0,
+   "fallos": 0,
+   "casi": 1
+  }
+ },
+ "gaijin": {}
+}

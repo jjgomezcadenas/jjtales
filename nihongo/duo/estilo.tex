@@ -1,0 +1,28 @@
+% Preámbulo común de las sesiones de Duolingo y del recap. Compilar con lualatex.
+\usepackage[margin=2.2cm]{geometry}
+\usepackage[hiragino-pron]{luatexja-preset}  % Mincho/Gothic Hiragino del Mac
+\usepackage{luatexja-ruby}                   % furigana: \rb{漢字}{かんじ}
+\ltjsetparameter{jacharrange={-2}}
+\usepackage{parskip}
+\usepackage{xcolor}
+\usepackage{longtable,booktabs,array}
+\usepackage{enumitem}
+\usepackage{etoolbox}
+\definecolor{rojo}{RGB}{160,25,35}
+\definecolor{gris}{RGB}{110,110,110}
+
+% \rb{漢字}{かんじ}: furigana sobre un tramo de kanji
+\newcommand{\rb}[2]{\ruby{#1}{#2}}
+% \enf{…}: resalta lo que importa en un ejemplo (una partícula, una terminación)
+\newcommand{\enf}[1]{\textcolor{rojo}{#1}}
+
+% \frase{japonés}{rōmaji}{traducción}{comentario gramatical (puede ir vacío)}
+\newcommand{\frase}[4]{%
+  \item {\large #1}\par
+  \textit{#2}\quad «#3»%
+  \ifblank{#4}{}{\par{\small #4}}%
+  \medskip}
+
+\newenvironment{frases}{\begin{enumerate}[leftmargin=2em,itemsep=0.6em]}{\end{enumerate}}
+
+\setlength{\parindent}{0pt}

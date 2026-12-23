@@ -1,0 +1,78 @@
+# Mazo: vocabulario de Duolingo
+# Columnas (separadas por tabulador): id, es, en, kana, kanji, nota, romaji, tipo, sesion
+# romaji: solo cuando el automático no vale (partícula は = wa)
+# Varias respuestas válidas se separan con /; la primera de es y de en es la que se muestra
+# tipo: verbo, nombre, adjetivo…; las de tipo «partícula» y «terminación» se guardan pero no se preguntan
+# sesion: sesión de Duolingo en que entró la tarjeta (p. ej. 23-dec-s1); la usa duo/vocab.py
+id	es	en	kana	kanji	nota	romaji	tipo	sesion
+1	leer	read	よみます	読みます			verbo	23-dec-s1
+2	este/esta	this	この		va delante del nombre: この財布; el pronombre es これ		demostrativo	23-dec-s1
+3	rojo/roja	red	あかい	赤い			adjetivo	23-dec-s1
+4	cartera/billetera/monedero	wallet/purse	さいふ	財布			nombre	23-dec-s1
+5	un poco/un momento/poco/no me gusta	a little/a bit/a moment/little	ちょっと		dejado en suspenso es un «no» educado: この財布はちょっと… = no me convence		adverbio	23-dec-s1
+6	yo	I/me	わたし	私			pronombre	23-dec-s1
+7	de	of/'s	の		partícula posesiva: 私のかばん = mi bolso		partícula	23-dec-s1
+8	bolso/bolsa/maletín	bag/briefcase	かばん		el kanji 鞄 existe, pero se escribe casi siempre en kana		nombre	23-dec-s1
+9	aquí/acá	here	ここ				demostrativo	23-dec-s1
+10	es/ser/estar/soy/eres/está/estoy	is/am/are/be	です		cierra la frase de forma cortés; no cambia con la persona		cópula	23-dec-s1
+11	tema/en cuanto a/marca de tema	topic marker/topic/as for	は		partícula de tema: se escribe は y se lee wa. 私のかばんはここです = mi bolso está aquí	wa	partícula	23-dec-s1
+12	qué tipo de/qué clase de/qué	what kind of/what sort of/what kind	どんな		va delante del nombre: どんな漫画 = qué tipo de manga; no confundir con どの / どれ (which)		interrogativo	23-dec-s1
+13	manga/cómic/tebeo	manga/comic/comics	まんが/マンガ	漫画			nombre	23-dec-s1
+14	gustar/me gusta/gusta	like/to like/fond of	すき	好き	adjetivo de tipo な: 好きです = me gusta; lo que gusta lleva が (漫画が好きです)		adjetivo	23-dec-s1
+15	pregunta/partícula interrogativa/marca de pregunta	question marker/question	か		al final convierte la frase en pregunta: 好きですか = ¿te gusta?		partícula	23-dec-s1
+16	sujeto/marca de sujeto/partícula de sujeto	subject marker/subject	が		marca el sujeto; con 好き, lo que gusta: どんな漫画が好きですか = ¿qué tipo de manga te gusta?		partícula	23-dec-s1
+17	qué + nombre/cuál + nombre/qué/cuál	which + noun/which	どの		va delante del nombre, entre varios concretos: どの漫画 = cuál de estos mangas		interrogativo	23-dec-s1
+18	cuál/cuál de ellos	which one/which	どれ		va sin nombre detrás: どれですか = ¿cuál es?		interrogativo	23-dec-s1
+19	parada de autobús/parada de bus/parada	bus stop	バスてい	バス停	バス (autobús, katakana) + 停 (parada, kanji)		nombre	23-dec-s1
+20	dónde	where	どこ		de la serie ここ (aquí) / そこ (ahí) / あそこ (allí) / どこ (dónde): バス停はどこですか = ¿dónde está la parada?		interrogativo	23-dec-s1
+21	arroz/comida/arroz cocido	rice/meal/cooked rice	ごはん	ご飯	arroz ya cocido y, por extensión, comida: 朝ご飯 = desayuno; el arroz crudo es 米 (こめ)		nombre	23-dec-s1
+22	sushi	sushi	すし/おすし	寿司/お寿司	お寿司 es la forma cortés, muy habitual		nombre	23-dec-s1
+23	serie/serie de televisión/drama/telenovela	drama/TV drama/TV series/series	ドラマ		del inglés drama; serie de televisión: どんなドラマが好きですか = ¿qué tipo de series te gustan?		nombre	23-dec-s1
+24	falda	skirt	スカート		del inglés skirt; ー alarga la vocal: su-ka-a-to		nombre	23-dec-s1
+25	hasta mañana/nos vemos mañana	see you tomorrow	またあした	また明日	また (otra vez) + 明日 (mañana); más informal: じゃあ、また明日	mata ashita	expresión	23-dec-s1
+26	mono/bonito/lindo/mona/bonita/linda/adorable	cute/adorable/pretty	かわいい		adjetivo en い; el kanji 可愛い existe, pero se escribe casi siempre en kana		adjetivo	23-dec-s1
+27	paraguas/sombrilla	umbrella	かさ	傘			nombre	23-dec-s1
+28	¿verdad?/¿no?/eh	right?/isn't it?	ね		al final de la frase busca el acuerdo del otro: この傘はかわいいですね = este paraguas es mono, ¿verdad?		partícula	23-dec-s1
+29	muy	very	とても		va delante del adjetivo: とても古い = muy viejo		adverbio	23-dec-s1
+30	viejo/vieja/antiguo/antigua	old	ふるい	古い	adjetivo en い, solo para cosas: このかばんはとても古いです = este bolso es muy viejo; una persona mayor no es 古い		adjetivo	23-dec-s1
+31	esto/este/esta	this/this one	これ		va sola, sin nombre detrás: これは私の靴じゃないです; delante de un nombre es この		demostrativo	23-dec-s1
+32	zapatos/zapato/calzado	shoes/shoe	くつ	靴			nombre	23-dec-s1
+33	no es/no son/no soy/no está	is not/isn't/are not/am not/not	じゃない/じゃないです		negación de です: これは私の靴じゃないです = esto no son mis zapatos; más formal: ではありません	janai	cópula	23-dec-s1
+34	escuchar/oír/preguntar	listen/hear/ask	ききます	聞きます	forma cortés (ます) de 聞く; también «preguntar»: 先生に聞きます = se lo pregunto al profesor		verbo	23-dec-s1
+35	querer/quiero/desear	want/to want	ほしい	欲しい	adjetivo en い, para cosas: lo que se quiere lleva が, como con 好き: かわいいスカートがほしいです = quiero una falda mona		adjetivo	23-dec-s1
+36	señor/señora/señorita/don/doña	Mr./Mrs./Ms./Miss	さん		va detrás del nombre: はなさん; nunca con el nombre propio de uno mismo		sufijo	23-dec-s1
+37	nuevo/nueva	new	あたらしい	新しい	adjetivo en い; lo contrario de 古い: 新しいネクタイがほしいです = quiero una corbata nueva		adjetivo	23-dec-s1
+38	corbata	tie/necktie	ネクタイ		del inglés necktie		nombre	23-dec-s1
+39	café	coffee	コーヒー		del inglés coffee (vía el neerlandés koffie): ko-o-hi-i, con dos rayas de alargamiento		nombre	23-dec-s1
+40	a menudo/con frecuencia/mucho/bien	often/frequently/well	よく		delante del verbo: よく飲みます = bebo a menudo; también «bien»: よく分かります = lo entiendo bien		adverbio	23-dec-s1
+41	Vietnam	Vietnam/Viet Nam	ベトナム		ベトナムコーヒー = café vietnamita (el nombre del país hace de adjetivo)		nombre	23-dec-s1
+42	complemento directo/marca de complemento directo/objeto	object marker/direct object	を		marca lo que recibe la acción: コーヒーを飲みます = bebo café; se escribe を y se lee o	o	partícula	23-dec-s1
+43	beber/tomar	drink/to drink	のみます	飲みます	forma cortés de 飲む: よくベトナムコーヒーを飲みます = bebo a menudo café vietnamita		verbo	23-dec-s1
+44	mañana	tomorrow	あした	明日	sin partícula delante del verbo: 明日映画を見ます = mañana veo una película		nombre	23-dec-s1
+45	en punto/hora/las … (hora)	o'clock	じ	時	detrás del número: 三時 (さんじ) = las tres; ojo: 四時 よじ, 七時 しちじ, 九時 くじ		sufijo	23-dec-s1
+46	a las/en/a	at/in/on/to	に		con la hora marca el momento: 三時に = a las tres (明日 no la lleva); también el destino o el lugar donde se está		partícula	23-dec-s1
+47	película/cine	movie/film/cinema	えいが	映画	映画を見ます = ver una película		nombre	23-dec-s1
+48	ver/mirar	see/watch/look/to see/to watch	みます	見ます	forma cortés de 見る: 明日三時に映画を見ます = mañana a las tres veo una película		verbo	23-dec-s1
+49	todas las noches/cada noche	every night/every evening	まいばん	毎晩	毎 (cada) + 晩 (noche); igual que 毎日 (まいにち) = todos los días; sin partícula		nombre	23-dec-s1
+50	hacia las/sobre las/alrededor de/aproximadamente	about/around/approximately	ごろ		detrás de la hora: 十二時ごろ = hacia las doce; suele ir sin に; el kanji 頃 existe, pero se escribe casi siempre en kana		sufijo	23-dec-s1
+51	dormir/acostarse/irse a la cama	sleep/go to bed/to sleep	ねます	寝ます	forma cortés de 寝る: 毎晩十二時ごろ寝ます = todas las noches me acuesto hacia las doce		verbo	23-dec-s1
+52	hola/buenas tardes/buenos días	hello/hi/good afternoon	こんにちは		saludo de día; la は final se lee wa	konnichiwa	expresión	23-dec-s1
+53	cita/que (cita)	quotation marker/quote	と		marca lo que se dice o cómo se llama algo: JJといいます = me llamo JJ; también «y» entre nombres y «con»		partícula	23-dec-s1
+54	decir/llamarse	say/to say/be called	いいます	言います	forma cortés de 言う; 〜といいます = me llamo 〜 (presentación cortés): こんにちは。JJといいます。		verbo	23-dec-s1
+55	encantado/encantada/mucho gusto	nice to meet you/how do you do	はじめまして		al conocer a alguien, siempre al principio: はじめまして。JJといいます。; el kanji 初めまして existe, pero se escribe casi siempre en kana	hajimemashite	expresión	23-dec-s1
+56	nadar	swim/to swim	およぎます	泳ぎます	forma cortés de 泳ぐ: 明日泳ぎますか = ¿nadas mañana?		verbo	23-dec-s1
+57	la semana que viene/la próxima semana	next week	らいしゅう	来週	来 (que viene) + 週 (semana); sin partícula: 来週泳ぎます = la semana que viene nado		nombre	23-dec-s1
+58	hacer/fabricar/preparar/cocinar	make/to make/cook/prepare	つくります	作ります	forma cortés de 作る; hacer en el sentido de fabricar o preparar: ご飯を作ります = preparo la comida		verbo	23-dec-s1
+59	saber/conocer/enterarse	know/to know/get to know/find out	しります	知ります	forma cortés de 知る, «llegar a saber»; «sé / conozco» se dice 知っています y «no sé» 知りません		verbo	23-dec-s1
+60	qué hora/a qué hora	what time	なんじ	何時	何 (qué) + 時 (hora): 何時に出かけますか = ¿a qué hora sales?; con ごろ: 何時ごろ = hacia qué hora		interrogativo	23-dec-s1
+61	salir/irse	go out/leave/to go out	でかけます	出かけます	forma cortés de 出かける: salir de casa a algún sitio		verbo	23-dec-s1
+62	comer	eat/to eat	たべます	食べます	forma cortés de 食べる: ご飯を食べます = como		verbo	23-dec-s1
+63	hacer	do/to do	します		forma cortés de する, verbo irregular; se une a muchos nombres: 勉強します = estudio, テニスをします = juego al tenis; se escribe en kana		verbo	23-dec-s1
+64	autobús/bus	bus	バス		del inglés bus; バス停 = parada de autobús		nombre	23-dec-s1
+65	pronto/dentro de poco/enseguida	soon/shortly	もうすぐ		もう (ya) + すぐ (enseguida): バスはもうすぐ来ます = el autobús llega pronto		adverbio	23-dec-s1
+66	venir/llegar	come/to come	きます	来ます	forma cortés de 来る (くる), verbo irregular, como する		verbo	23-dec-s1
+67	pasado cortés/pasado	polite past/past tense	ました		sustituye a ます para el pasado: 来ます → 来ました; バスが来ましたか = ¿ha llegado el autobús?; negativo: ませんでした		terminación	23-dec-s1
+68	bueno/buena/bien	good/nice/fine	いい		adjetivo en い (forma formal: よい 良い); いいですね = ¡qué bien!, suena bien		adjetivo	23-dec-s1
+69	subir/montar/tomar (un vehículo)/coger	ride/get on/take/board	のります	乗ります	forma cortés de 乗る; el vehículo lleva に, no を: バスに乗ります = cojo el autobús		verbo	23-dec-s1
+70	guantes/guante	gloves/glove	てぶくろ	手袋	手 (mano) + 袋 (bolsa): «bolsa para la mano»; ふくろ pasa a ぶくろ al unirse		nombre	23-dec-s1
+71	color	color/colour	いろ	色	どんな色 = qué color: 手袋はどんな色ですか = ¿de qué color son los guantes?		nombre	23-dec-s1

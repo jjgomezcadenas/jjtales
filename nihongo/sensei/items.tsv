@@ -1,0 +1,37 @@
+# Frases tipo y variantes que repasa el Sensei (Claude) en el chat.
+# Columnas (tabulador): id, clase, sesion, es, ja, romaji, patrones
+# clase: frase (frase tipo de una sesión de Duolingo) o variante (propuesta por Claude)
+# patrones: lo que ejercita, separado por / (sirve para ver qué patrones se fallan)
+# Las palabras sueltas no van aquí: están en tarjetas/mazos/duo.tsv (id duo:<n>).
+id	clase	sesion	es	ja	romaji	patrones
+s1-f01	frase	23-dec-s1	Mi bolso está aquí.	私のかばんはここです。	watashi no kaban wa koko desu.	の/は/ここ
+s1-f02	frase	23-dec-s1	¿Qué tipo de manga te gusta?	どんな漫画が好きですか。	donna manga ga suki desu ka.	どんな+N/が+好き/か
+s1-f03	frase	23-dec-s1	¿Dónde está la parada de autobús?	バス停はどこですか。	basutei wa doko desu ka.	は/どこ/か
+s1-f04	frase	23-dec-s1	¿Qué tipo de series te gustan?	どんなドラマが好きですか。	donna dorama ga suki desu ka.	どんな+N/が+好き/か
+s1-f05	frase	23-dec-s1	Este paraguas es mono, ¿verdad?	この傘はかわいいですね。	kono kasa wa kawaii desu ne.	この+N/は/adj-i/ね
+s1-f06	frase	23-dec-s1	Este bolso es muy viejo.	このかばんはとても古いです。	kono kaban wa totemo furui desu.	この+N/は/とても/adj-i
+s1-f07	frase	23-dec-s1	Estos no son mis zapatos.	これは私の靴じゃないです。	kore wa watashi no kutsu janai desu.	これ/の/じゃないです
+s1-f08	frase	23-dec-s1	Quiero una falda mona.	かわいいスカートがほしいです。	kawaii sukaato ga hoshii desu.	adj-i+N/が+ほしい
+s1-f09	frase	23-dec-s1	La cartera de Hana es vieja.	はなさんの財布は古いです。	hana-san no saifu wa furui desu.	さん/の/は/adj-i
+s1-f10	frase	23-dec-s1	Quiero una corbata nueva.	新しいネクタイがほしいです。	atarashii nekutai ga hoshii desu.	adj-i+N/が+ほしい
+s1-f11	frase	23-dec-s1	Me gusta el café. Bebo a menudo café vietnamita.	コーヒーが好きです。よくベトナムコーヒーを飲みます。	koohii ga suki desu. yoku betonamu koohii o nomimasu.	が+好き/よく/を/ます
+s1-f12	frase	23-dec-s1	Mañana a las tres veo una película.	明日三時に映画を見ます。	ashita sanji ni eiga o mimasu.	tiempo-sin-partícula/時+に/を/ます
+s1-f13	frase	23-dec-s1	Todas las noches me acuesto hacia las doce.	毎晩十二時ごろ寝ます。	maiban juuniji goro nemasu.	tiempo-sin-partícula/時+ごろ/ます
+s1-f14	frase	23-dec-s1	Hola. Me llamo JJ.	こんにちは。JJといいます。	konnichiwa. JJ to iimasu.	こんにちは/といいます
+s1-f15	frase	23-dec-s1	Encantado. Me llamo JJ.	はじめまして。JJといいます。	hajimemashite. JJ to iimasu.	はじめまして/といいます
+s1-f16	frase	23-dec-s1	¿Nadas mañana?	明日泳ぎますか。	ashita oyogimasu ka.	tiempo-sin-partícula/ます/か
+s1-f17	frase	23-dec-s1	La semana que viene nado.	来週泳ぎます。	raishuu oyogimasu.	tiempo-sin-partícula/ます
+s1-f18	frase	23-dec-s1	El autobús llega pronto.	バスはもうすぐ来ます。	basu wa mousugu kimasu.	は/もうすぐ/presente=futuro
+s1-f19	frase	23-dec-s1	¿Ha llegado el autobús?	バスが来ましたか。	basu ga kimashita ka.	が-sujeto/ました/か
+s1-f20	frase	23-dec-s1	¡Qué bien! ¿Coges el autobús?	いいですね。バスに乗りますか。	ii desu ne. basu ni norimasu ka.	いいですね/に+乗る/か
+s1-f21a	frase	23-dec-s1	¿Qué tipo de guantes son?	どんな手袋ですか。	donna tebukuro desu ka.	どんな+N/か
+s1-f21b	frase	23-dec-s1	¿Qué tal los guantes?	手袋はどうですか。	tebukuro wa dou desu ka.	は/どう/か
+s1-f22	frase	23-dec-s1	¿De qué color son los guantes?	手袋はどんな色ですか。	tebukuro wa donna iro desu ka.	は/どんな+N/か
+s1-f23	frase	23-dec-s1	Todas las noches leo manga hacia las once.	毎晩11時ごろ漫画を読みます。	maiban juuichiji goro manga o yomimasu.	tiempo-sin-partícula/時+ごろ/を/ます
+s1-v1	variante	23-dec-s1	Quiero unos guantes rojos.	赤い手袋がほしいです。	akai tebukuro ga hoshii desu.	adj-i+N/が+ほしい
+s1-v2	variante	23-dec-s1	Esta no es mi cartera.	これは私の財布じゃないです。	kore wa watashi no saifu janai desu.	これ/の/じゃないです
+s1-v3	variante	23-dec-s1	¿A qué hora nadas mañana?	明日何時に泳ぎますか。	ashita nanji ni oyogimasu ka.	orden-tiempo/何時+に/ます/か
+s1-v4	variante	23-dec-s1	¿Qué tipo de películas te gustan?	どんな映画が好きですか。	donna eiga ga suki desu ka.	どんな+N/が+好き/か
+s1-v5	variante	23-dec-s1	¿Dónde está el bolso de Hana?	はなさんのかばんはどこですか。	hana-san no kaban wa doko desu ka.	さん/の/は/どこ
+s1-v6	variante	23-dec-s1	Comí sushi.	寿司を食べました。	sushi o tabemashita.	を/ました
+s1-v7	variante	23-dec-s1	Todas las noches leo manga hacia las once.	毎晩十一時ごろ漫画を読みます。	maiban juuichiji goro manga o yomimasu.	tiempo-sin-partícula/時+ごろ/を/ます

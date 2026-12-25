@@ -56,6 +56,7 @@ Piloto: lección 1 de *Genki* (`genki/`). Documentos de referencia en `docs/`.
 - Elementos: palabras (`duo:<n>`, del mazo `duo`; su estado se guarda en los mismos archivos que usa `tarjetas.py`, una sola medida por palabra), frases tipo (`s1-f01`…) y variantes (`s1-v1`…), estas dos en `sensei/items.tsv` (es, ja, rōmaji, patrones).
 - Resultados: **bien** (sube de caja si le tocaba), **casi** (acertado al repetir tras la corrección; la caja no se mueve), **mal** (caja 1). Cada intento se anota con su tipo de error (partícula, orden, conversor, falta-palabra…) en `sensei/datos/log.tsv`; estado en `sensei/datos/estado.json`.
 - Claude registra con `python3 sensei/sensei.py registra <id> <bien|casi|mal> --respuesta … --error …`; `toca` lista lo pendiente; `stats` da cajas y errores más frecuentes.
+- Pistas al proponer una frase: sí, y útiles (vocabulario nuevo y las piezas de la construcción) la primera vez que sale una construcción o tras un fallo en ella; cuando ya está dominada, sin pistas. Claude lleva la cuenta con el registro del Sensei. (El «prompt sugerido» de Claude Code, que adelantaba respuestas, lo desactivó el autor en `/config`.)
 - «Repaso»: Claude elige lo que toca, mezcla palabras, frases y variantes, de una en una (はい/いいえ para repetir), registra cada intento y al final resume resultados y patrones fallados.
 - Las variantes no van al `.tex` de la sesión: se guardan con su resultado.
 

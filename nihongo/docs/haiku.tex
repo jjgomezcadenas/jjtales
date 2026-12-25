@@ -1,0 +1,79 @@
+% !TEX program = lualatex
+% Primer haiku. Compilar con: lualatex haiku.tex
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage[hiragino-pron]{luatexja-preset}
+\usepackage{luatexja-ruby}
+\ltjsetparameter{jacharrange={-2}}
+\usepackage{parskip}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\definecolor{rojo}{RGB}{160,25,35}
+\newcommand{\rb}[2]{\ruby{#1}{#2}}
+\pagestyle{empty}
+
+\begin{document}
+
+\begin{center}
+{\large\color{rojo}俳句}\par
+{\small Navidad de 2026}
+
+\vspace{2.5em}
+
+{\LARGE
+\rb{冬}{ふゆ}\rb{来}{き}たる\par\medskip
+ひとひらごとに\par\medskip
+\rb{雪}{ゆき}の\rb{顔}{かお}\par}
+
+\vspace{2em}
+
+\textit{fuyu kitaru}\\
+\textit{hitohira goto ni}\\
+\textit{yuki no kao}
+
+\vspace{1.5em}
+
+El invierno ha llegado;\\
+en cada copo,\\
+un rostro de nieve.
+\end{center}
+
+\vspace{2em}
+
+\subsection*{\color{rojo}Análisis}
+
+\paragraph{Métrica.} El haiku no cuenta sílabas sino moras, y pide 5-7-5. Escrito en kana se cuentan
+los caracteres:
+
+\begin{center}
+\begin{tabular}{lll}
+\toprule
+ふ・ゆ・き・た・る & \textit{fu-yu-ki-ta-ru} & 5 \\
+ひ・と・ひ・ら・ご・と・に & \textit{hi-to-hi-ra-go-to-ni} & 7 \\
+ゆ・き・の・か・お & \textit{yu-ki-no-ka-o} & 5 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\paragraph{\rb{冬}{ふゆ}\rb{来}{き}たる (\textit{fuyu kitaru}), «el invierno ha llegado».} Es un
+\textit{kigo}, la palabra de estación que lleva todo haiku: el de comienzo del invierno. \rb{来}{き}たる es la
+forma clásica del verbo \rb{来}{く}る, el mismo de \rb{来}{き}ます y \rb{来週}{らいしゅう}; el registro literario
+es el propio del haiku. El verso no anuncia: constata. El invierno ya está aquí, y con él la Navidad.
+
+\paragraph{ひとひらごとに (\textit{hitohira goto ni}), «en cada copo».} ひとひら es «una lámina»: un
+copo, un pétalo, algo fino y leve que cae. Es palabra de poesía. ごとに significa «en cada uno»: no habla
+de la nevada en conjunto, sino de cada copo por separado. El verso no dice qué cae; queda en suspenso
+hasta el final.
+
+\paragraph{\rb{雪}{ゆき}の\rb{顔}{かお} (\textit{yuki no kao}), «un rostro de nieve».} La nieve aparece solo
+aquí, y aclara de golpe lo que eran las ひとひら. Junto con ごとに, dice que cada copo lleva un rostro.
+De quién es, el poema no lo dice: lo pone el lector. Es la manera del haiku, que sugiere la emoción
+en vez de nombrarla. En un poema de Navidad, esos rostros son los de los que se han ido: el invierno
+como tiempo de echarlos de menos.
+
+\paragraph{Estaciones.} \rb{冬}{ふゆ}\rb{来}{き}たる y \rb{雪}{ゆき} son los dos \textit{kigo} de invierno:
+el poema se mantiene en una sola estación. El haiku clásico evita incluso dos \textit{kigo} de la misma
+estación (\textit{kigasanari}); el haiku moderno no se atiene necesariamente a esa regla, y este poema
+sigue la vía moderna.
+
+\end{document}

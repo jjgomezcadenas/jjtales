@@ -48,6 +48,111 @@
    "aciertos": 0,
    "fallos": 0,
    "casi": 1
+  },
+  "r-01": {
+   "caja": 1,
+   "ultima": "2026-12-25",
+   "aciertos": 0,
+   "fallos": 0,
+   "casi": 1
+  },
+  "r-v1": {
+   "caja": 2,
+   "ultima": "2026-12-25",
+   "aciertos": 1,
+   "fallos": 0,
+   "casi": 1
+  },
+  "r-v2": {
+   "caja": 2,
+   "ultima": "2026-12-25",
+   "aciertos": 1,
+   "fallos": 0,
+   "casi": 1
+  },
+  "r-v3": {
+   "caja": 2,
+   "ultima": "2026-12-25",
+   "aciertos": 1,
+   "fallos": 0,
+   "casi": 1
+  },
+  "r-v4": {
+   "caja": 2,
+   "ultima": "2026-12-25",
+   "aciertos": 1,
+   "fallos": 0,
+   "casi": 3
+  },
+  "r-v5": {
+   "caja": 2,
+   "ultima": "2026-12-25",
+   "aciertos": 1,
+   "fallos": 0,
+   "casi": 0
+  },
+  "r-v6": {
+   "caja": 2,
+   "ultima": "2026-12-25",
+   "aciertos": 1,
+   "fallos": 0,
+   "casi": 1
+  },
+  "r-v7": {
+   "caja": 1,
+   "ultima": "2026-12-25",
+   "aciertos": 0,
+   "fallos": 1,
+   "casi": 1
+  },
+  "r-v8": {
+   "caja": 2,
+   "ultima": "2026-12-25",
+   "aciertos": 1,
+   "fallos": 0,
+   "casi": 0
+  },
+  "r-v9": {
+   "caja": 2,
+   "ultima": "2026-12-25",
+   "aciertos": 1,
+   "fallos": 0,
+   "casi": 1
+  },
+  "r-v10": {
+   "caja": 2,
+   "ultima": "2026-12-25",
+   "aciertos": 1,
+   "fallos": 0,
+   "casi": 0
+  },
+  "r-v11": {
+   "caja": 2,
+   "ultima": "2026-12-25",
+   "aciertos": 1,
+   "fallos": 0,
+   "casi": 1
+  },
+  "r-v12": {
+   "caja": 2,
+   "ultima": "2026-12-25",
+   "aciertos": 1,
+   "fallos": 0,
+   "casi": 2
+  },
+  "r-v13": {
+   "caja": 1,
+   "ultima": "2026-12-25",
+   "aciertos": 0,
+   "fallos": 1,
+   "casi": 1
+  },
+  "r-v14": {
+   "caja": 2,
+   "ultima": "2026-12-25",
+   "aciertos": 1,
+   "fallos": 0,
+   "casi": 1
   }
  },
  "gaijin": {}

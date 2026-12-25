@@ -35,3 +35,18 @@ s1-v4	variante	23-dec-s1	¿Qué tipo de películas te gustan?	どんな映画が
 s1-v5	variante	23-dec-s1	¿Dónde está el bolso de Hana?	はなさんのかばんはどこですか。	hana-san no kaban wa doko desu ka.	さん/の/は/どこ
 s1-v6	variante	23-dec-s1	Comí sushi.	寿司を食べました。	sushi o tabemashita.	を/ました
 s1-v7	variante	23-dec-s1	Todas las noches leo manga hacia las once.	毎晩十一時ごろ漫画を読みます。	maiban juuichiji goro manga o yomimasu.	tiempo-sin-partícula/時+ごろ/を/ます
+r-01	frase	recetas	Hablo un poco de japonés.	日本語を少し話します。	nihongo o sukoshi hanashimasu.	を/adverbio-sin-partícula/ます
+r-v1	variante	recetas	Hablo español.	スペイン語を話します。	supeingo o hanashimasu.	を/語/ます
+r-v2	variante	recetas	¿Qué idioma hablas?	何語を話しますか。	nanigo o hanashimasu ka.	何+語/を/か
+r-v3	variante	recetas	Todas las mañanas leo el periódico.	毎朝新聞を読みます。	maiasa shinbun o yomimasu.	tiempo-sin-partícula/を/ます
+r-v4	variante	recetas	¿Cómo se dice «flor» en japonés?	「花」は日本語で何と言いますか。	hana wa nihongo de nan to iimasu ka.	で(medio)/何と言います/か
+r-v5	variante	recetas	¿Cómo se dice «libro» en japonés?	「libro」は日本語で何と言いますか。	libro wa nihongo de nan to iimasu ka.	で(medio)/何と言います/か
+r-v6	variante	recetas	Mi hijo lee libros en inglés.	息子は英語の本を読みます。	musuko wa eigo no hon o yomimasu.	は/の/を/ます
+r-v7	variante	recetas	Mi hijo dice: «Este libro es interesante».	息子は「この本は面白いです」と言います。	musuko wa "kono hon wa omoshiroi desu" to iimasu.	cita+と言います/この/は
+r-v8	variante	recetas	¿Hablas inglés?	英語を話しますか。	eigo o hanashimasu ka.	を/か
+r-v9	variante	recetas	¿Qué lees?	何を読みますか。	nani o yomimasu ka.	何(なに)/を/か
+r-v10	variante	recetas	Todas las noches leo un libro en japonés.	毎晩日本語の本を読みます。	maiban nihongo no hon o yomimasu.	tiempo-sin-partícula/の/を
+r-v11	variante	recetas	Hablo español e inglés.	スペイン語と英語を話します。	supeingo to eigo o hanashimasu.	と(y)/を/ます
+r-v12	variante	recetas	¿Cómo se dice «ありがとう» en español?	「ありがとう」はスペイン語で何と言いますか。	arigatou wa supeingo de nan to iimasu ka.	で(medio)/何と言います/か
+r-v13	variante	recetas	¿Qué idiomas habla tu hijo?	息子さんは何語を話しますか。	musukosan wa nanigo o hanashimasu ka.	息子さん/何語/を/か
+r-v14	variante	recetas	Mi hijo dice: «Hablo un poco de japonés».	息子は「日本語を少し話します」と言います。	musuko wa "nihongo o sukoshi hanashimasu" to iimasu.	cita+と言います/を/少し

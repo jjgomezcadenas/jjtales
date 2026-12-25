@@ -1,0 +1,44 @@
+% !TEX program = lualatex
+% Tarjeta de Navidad 2026 con el haiku. Compilar con: lualatex tarjeta-navidad.tex
+% La foto se toma recortada de navidad2026.pdf (viewport en puntos PDF).
+\documentclass[11pt]{article}
+\usepackage[a5paper,margin=15mm,top=18mm,bottom=16mm]{geometry}
+\usepackage[hiragino-pron]{luatexja-preset}
+\setmainfont{Hoefler Text}
+\usepackage{graphicx}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+\begin{document}
+
+\begin{center}
+{\itshape Con nuestros mejores deseos, Irene, Héctor, Pilar y JJ}
+\end{center}
+
+\vspace{4mm}
+
+\includegraphics[width=\linewidth,viewport=57 455 538 773,clip]{navidad2026.pdf}
+
+\vspace{14mm}
+
+\begin{center}
+{\Large
+冬来たる\par\vspace{3mm}
+ひとひらごとに\par\vspace{3mm}
+雪の顔\par}
+
+\vspace{10mm}
+
+{\large\itshape
+El invierno ha llegado;\\[1mm]
+en cada copo,\\[1mm]
+un rostro de nieve.\par}
+\end{center}
+
+\vfill
+
+\begin{center}
+{\small\itshape Rostros queridos, lejanos, perdidos, que nos acompañan siempre.}
+\end{center}
+
+\end{document}

@@ -6,3 +6,32 @@ fecha	id	modo	resultado	respuesta	error
 2026-12-23	s1-v5	nihongo	bien	はなさんのカバンはどこですか	
 2026-12-23	s1-v6	nihongo	casi	すしたべました	partícula
 2026-12-23	s1-v7	nihongo	casi	まいばん十一ごろ漫画を読みます	falta-palabra
+2026-12-25	r-01	nihongo	casi	日本語は少しを話します	partícula
+2026-12-25	r-v1	nihongo	casi	スポイン語話します	kana/partícula
+2026-12-25	r-v1	nihongo	bien	スペイン語を話します	
+2026-12-25	r-v2	nihongo	casi	語を話しますか	falta-palabra
+2026-12-25	r-v2	nihongo	bien	何語を話しますか。	
+2026-12-25	r-v3	nihongo	casi	毎朝ニュを読みます。	kana
+2026-12-25	r-v3	nihongo	bien	毎朝新聞を読みます。	
+2026-12-25	r-v4	nihongo	casi	日本語は花を何と言います	partícula/falta-か
+2026-12-25	r-v4	nihongo	casi	花は日本で何と言いますか	falta-palabra
+2026-12-25	r-v4	nihongo	casi	”花”は日本語でをと言いますか。	falta-palabra
+2026-12-25	r-v4	nihongo	bien	「花」は日本語で何と言いますか。	
+2026-12-25	r-v5	nihongo	bien	「本」は日本語で何と言いますか。	
+2026-12-25	r-v6	nihongo	casi	私の息子は英語でを読みます。	falta-palabra/partícula
+2026-12-25	r-v6	nihongo	bien	私の息子は英語の本を読みます。	
+2026-12-25	r-v7	nihongo	mal	私の息子は「この本面白しです」を問います。	partícula/kanji/conjugación
+2026-12-25	r-v7	nihongo	casi	息子は「この本は面白いです」と言います。	
+2026-12-25	r-v8	nihongo	bien	英語を話しますか。	
+2026-12-25	r-v9	nihongo	casi	何読みますか。	partícula
+2026-12-25	r-v9	nihongo	bien	何を読みますか。	
+2026-12-25	r-v10	nihongo	bien	まいばん日本語の本を読みます。	
+2026-12-25	r-v11	nihongo	casi	スポーツ語と英語を話します。	kana
+2026-12-25	r-v11	nihongo	bien	スペイン語と英語を話します。	
+2026-12-25	r-v12	nihongo	casi	「ありがと」はスペイン語でと言いますか。	falta-palabra/kana
+2026-12-25	r-v12	nihongo	casi	「ありがと」はスペイン語で何と言いますか。	kana
+2026-12-25	r-v12	nihongo	bien	「ありがとう」はスペイン語で何と言いますか。	
+2026-12-25	r-v13	nihongo	mal	息子は語何話しますか。	orden/partícula/honorífico
+2026-12-25	r-v13	nihongo	casi	息子さんは何語を話しますか。	
+2026-12-25	r-v14	nihongo	casi	息子は「日本語は少し」と言います。	falta-palabra
+2026-12-25	r-v14	nihongo	bien	息子は「日本語を少し話します」と言います。	

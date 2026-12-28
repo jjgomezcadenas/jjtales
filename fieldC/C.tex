@@ -1,0 +1,580 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{textalpha}
+\usepackage[spanish]{babel}
+\usepackage[a4paper,margin=2.8cm]{geometry}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{graphicx}
+\usepackage{microtype}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+
+\hypersetup{
+  pdftitle={El campo C},
+  pdfauthor={Juan José Gómez Cadenas}
+}
+
+\setlength{\parindent}{1.25em}
+\setlength{\parskip}{0.35em}
+\raggedbottom
+
+% Marcas para separar lo que es física conocida de lo que inventamos
+\newcommand{\real}{\textsc{[real]}}
+\newcommand{\inv}{\textsc{[inventado]}}
+
+% Longitud de onda reducida (lambda barrada)
+\newcommand{\lambdabar}{{\mkern0.75mu\mathchar'26\mkern-9.75mu\lambda}}
+
+\title{El campo C\\[0.3em]\large Notas de trabajo: la física del mundo}
+\author{Juan José Gómez Cadenas}
+\date{}
+
+\begin{document}
+
+\maketitle
+
+\noindent Estas notas fijan la física ficticia sobre la que se apoya la historia. Cada afirmación lleva una marca: \real{} si es física o neurociencia conocida, \inv{} si es invención nuestra.
+
+\section{Las ideas que la física debe sostener}
+
+\begin{enumerate}
+\item El alma existe: es el resultado de la interacción de C con un cerebro concreto, y da lugar a una conciencia individual.
+\item La conexión entre las almas existe: C cae rápidamente fuera de la actividad neuronal, pero queda una conexión tenue por «efecto túnel». De ahí la empatía extrema, la «telepatía», etc.
+\item Esa conexión es universal pero muy débil, y hay aspectos físicos que la refuerzan (el amor) o la debilitan (el exceso de testosterona).
+\item No es exclusiva de los humanos: C está presente en los animales, y el efecto túnel no es necesariamente menor en ellos.
+\item C es universal, pero la autopercepción de C (la conciencia) aumenta con la capacidad de formular: mente humana, lenguaje.
+\item C no se acopla a las máquinas actuales.
+\end{enumerate}
+
+\section{C en el vacío}
+
+C es un campo escalar real $\phi$, ultraligero, con autoacoplamiento no lineal \inv. En unidades naturales:
+\begin{equation}
+\mathcal{L} \;=\; \tfrac{1}{2}\,\partial_\mu\phi\,\partial^\mu\phi \;-\; \tfrac{1}{2}\,m^2\phi^2 \;-\; V_{\mathrm{nl}}(\phi) \;+\; \tfrac{g}{2}\,\phi\,\bigl(E^2 - B^2\bigr).
+\label{eq:lagr}
+\end{equation}
+
+\paragraph{La masa.} La masa fija la frecuencia propia del campo, $\omega = mc^2/\hbar$. Si la igualamos al ritmo gamma del cerebro, $f = 40$~Hz \real:
+\begin{equation}
+m c^2 = h f \simeq 1{,}7\times10^{-13}\ \mathrm{eV},
+\qquad
+\lambda = \frac{c}{f} \simeq 7500\ \mathrm{km},
+\qquad
+\lambdabar = \frac{c}{\omega} \simeq 1200\ \mathrm{km}.
+\end{equation}
+Es territorio de la materia oscura ultraligera \real.
+
+\paragraph{Dos órdenes.} Aquí hemos elegido la masa a partir del cerebro. En el mundo de la novela es al revés, y hay que distinguir dos cosas \inv.
+\begin{itemize}
+\item \textbf{El orden causal.} La masa de C es una constante de la naturaleza y fija los 40~Hz. Los cerebros evolucionaron hasta oscilar justo por debajo de esa frecuencia, donde el campo queda ligado y el alcance es mayor, porque el campo estaba ahí.
+\item \textbf{El orden del descubrimiento.} Al final de su posdoc, Daniel predice la masa de la materia oscura y cómo buscarla: una línea estrecha en los interferómetros. Predecir $1{,}7\times10^{-13}$~eV es predecir 40~Hz, así que ve la coincidencia con el ritmo gamma en su propio cálculo. Para los demás es numerología. Para él es un misterio, y lo pone en su agenda. En 2030 los interferómetros miden la línea donde él dijo. El codo de baja frecuencia le da por dónde atacar: exige una fuente que excite el campo coherentemente, justo por debajo de 40~Hz, sobre la Tierra.
+\end{itemize}
+
+\paragraph{Qué es fijo y qué no.} Lo único fijo son los 40~Hz de la masa, $f_0$. No es la frecuencia a la que oscila todo: es la frontera entre dos regímenes \real. Por encima de $f_0$ el campo se propaga libremente; por debajo, solo existe ligado a algo. Cada objeto de estas notas oscila en un sitio distinto respecto a esa frontera \inv:
+\begin{center}
+\begin{tabular}{lll}
+Objeto & Frecuencia & Estado \\ \hline
+Radiación (y modos del cerebro por encima de $f_0$) & más de 40 Hz & libre, se aleja \\
+Halo de materia oscura & 40 Hz, más hasta $10^{-5}$ Hz & libre \\
+\hline
+El remolino (auras libres fundidas) & 39{,}96 Hz & ligado, muy poco \\
+Aura anclada (un cerebro vivo) & muchos modos, de unos 30 a 40 Hz & ligada al cerebro \\
+Aura libre separada & de 37 a 39{,}96 Hz, subiendo con la edad & ligada a sí misma \\
+\end{tabular}
+\end{center}
+Que el aura de un vivo tenga muchos modos de frecuencias distintas no es un inconveniente: es la condición de complejidad.
+
+\paragraph{C es la materia oscura.} C es la materia oscura de la galaxia, o una parte de ella \inv. Un escalar tan ligero no se comporta como un gas de partículas sino como un condensado: una onda clásica que oscila a la frecuencia $m$ \real. La velocidad de la materia oscura la fija la gravedad de la galaxia, no la masa de la partícula: todo lo que está ligado al mismo pozo se mueve a la velocidad virial, $v^2\sim GM/r$. Se mide en la curva de rotación: el Sol gira alrededor del centro galáctico a unos 230~km/s, y la materia oscura del halo tiene una dispersión del mismo orden, con un máximo en la velocidad de escape, unos 540~km/s \real. De ahí $v\simeq230\ \mathrm{km/s}\simeq10^{-3}c$. La frecuencia tiene entonces una anchura relativa $v^2/c^2\sim10^{-6}$, y el campo mantiene la fase durante $1/(f\,v^2/c^2)\simeq2{,}5\times10^{4}$~s, unas siete horas. Consecuencia: en todas partes, ahora mismo, hay un fondo de C oscilando a 40~Hz con una pureza de una parte en un millón. C es universal en sentido literal.
+
+\section{El acoplamiento: por qué $E^2 - B^2$}
+
+Con los campos eléctrico y magnético solo se pueden construir dos cantidades que valgan lo mismo para todos los observadores \real:
+\begin{equation}
+E^2 - B^2 \quad\text{(un escalar)},
+\qquad
+\mathbf{E}\cdot\mathbf{B} \quad\text{(un pseudoescalar)}.
+\end{equation}
+Un campo escalar solo puede acoplarse a la primera; un pseudoescalar, como el axión, se acopla a la segunda \real. Por eso el último término de \eqref{eq:lagr} no es una elección: si C es un escalar y se acopla al campo electromagnético, se acopla a $E^2 - B^2$. Es el acoplamiento de tipo dilatón que se busca hoy con relojes atómicos \real. La ecuación del campo queda
+\begin{equation}
+\bigl(\Box + m^2\bigr)\,\phi \;+\; V'_{\mathrm{nl}}(\phi) \;=\; \tfrac{g}{2}\,\bigl(E^2 - B^2\bigr).
+\end{equation}
+
+Tres consecuencias:
+
+\begin{itemize}
+\item \textbf{La luz no excita C.} En una onda electromagnética $E^2 = B^2$ y la fuente se anula \real. A C solo lo excitan los campos casi estáticos, donde domina $E$: un condensador.
+\item \textbf{Una membrana neuronal es un condensador.} Sostiene 70~mV a través de unos 5~nm, es decir, $E\simeq1{,}4\times10^{7}$~V/m \real. Cada potencial de acción lleva el voltaje de $-70$ a $+40$~mV y modula $E^2$.
+\item \textbf{Qué quiere decir «fuente».} C y $\phi$ son lo mismo: el campo de la materia oscura. Existe con o sin cerebros. El lado derecho de la ecuación es su fuente en el mismo sentido en que una carga es fuente del campo eléctrico: allí donde $E^2\neq B^2$, el campo está forzado y aparece una excitación local, superpuesta al fondo. Una membrana en reposo produce una perturbación estática, de amplitud ínfima. Una membrana que dispara produce una perturbación oscilante. El cerebro no crea C: lo excita, con $10^{11}$ neuronas que modulan a la vez sus condensadores.
+\item \textbf{$N$ o $N^2$.} Si las neuronas disparan sin correlación, las contribuciones se suman en potencia y la emisión crece como $N$. Si disparan correlacionadas, se suman en amplitud y crece como $N^2$, igual que en la dispersión coherente de neutrinos \real. C no detecta «información»: la correlación la vuelve visible.
+\end{itemize}
+
+\paragraph{La retroacción.} El mismo término actúa en sentido inverso: un valor de $\phi$ equivale a un cambio minúsculo de la constante de estructura fina, $\alpha\to\alpha\,(1+g\phi)$ \real, y con ella de las energías que gobiernan membranas y canales iónicos. El efecto sobre una neurona es despreciable. Solo cuenta porque el cerebro trabaja cerca de la criticalidad \real: una neurona junto a su umbral de disparo amplifica lo ínfimo. Sin retroacción C sería un epifenómeno.
+
+\section{La restricción de escala}
+
+En un campo relativista, frecuencia y alcance están ligados por $c$:
+\begin{equation}
+40\ \mathrm{Hz} \;\longleftrightarrow\; 1200\ \mathrm{km},
+\qquad
+10\ \mathrm{cm} \;\longleftrightarrow\; \text{GHz}.
+\end{equation}
+Un escalar de $1{,}7\times10^{-13}$~eV no puede, por sí solo, quedarse dentro de un cráneo. El confinamiento tiene que venir de la materia. De esta restricción salen a la vez el alma individual y el efecto túnel.
+
+\section{C en el cerebro}
+
+\subsection{El polaritón}
+
+Cuando un campo se acopla a una excitación de la materia con la que puede resonar, los modos normales del sistema dejan de ser «campo» y «materia»: son mezclas de ambos \real. El caso clásico es la luz en un cristal: el fotón se mezcla con una vibración o con un excitón, y lo que se propaga es un polaritón, parte luz y parte materia. Dos propiedades importan aquí:
+
+\begin{itemize}
+\item El modo mixto hereda la velocidad en proporción a la mezcla. Si es casi todo materia, viaja a la velocidad de la materia.
+\item Su velocidad de grupo puede ser muy baja. En 1999 Lene Hau la redujo, para la luz, a 17~m/s en un gas ultrafrío de sodio \real.
+\end{itemize}
+
+En el cerebro, C se mezcla con la actividad eléctrica colectiva \inv. El modo propio es
+\begin{equation}
+|\text{alma}\rangle \;=\; \cos\theta\;|\text{actividad neuronal}\rangle \;+\; \sin\theta\;|\mathrm{C}\rangle,
+\qquad
+\sin\theta \equiv \varepsilon \ll 1,
+\end{equation}
+y su velocidad
+\begin{equation}
+v \;\simeq\; v_n \;+\; \varepsilon^2 c .
+\end{equation}
+Para que el modo siga siendo neuronal hace falta $\varepsilon^2 c \ll v_n$, es decir, $\varepsilon^2 \ll 10^{-7}$. El alma es, en amplitud, menos de una parte en tres mil de campo. Esa componente es lo que la distingue de un cerebro que solo calcula.
+
+\subsection{Por qué la velocidad es la neuronal}
+
+La velocidad $v_n$ no es un parámetro libre. Para que un cerebro de tamaño $L$ pueda sincronizarse entero a la frecuencia $\omega$, el retardo de conducción de un extremo a otro, $L/v_n$, tiene que ser una fracción del periodo:
+\begin{equation}
+\frac{L}{v_n} \;\lesssim\; \frac{1}{\omega}
+\quad\Longrightarrow\quad
+v_n \;\gtrsim\; \omega L .
+\end{equation}
+Con $\omega = 2\pi\times40$~Hz:
+\begin{center}
+\begin{tabular}{lcc}
+ & $L$ & $v_n \simeq \omega L$ \\ \hline
+Ratón & 1 cm & 2{,}5 m/s \\
+Humano & 10 cm & 25 m/s \\
+\end{tabular}
+\end{center}
+Son velocidades reales: los axones sin mielina conducen a $\sim$1~m/s y los mielinizados llegan a 100~m/s \real. Y es un hecho que los cerebros grandes pagan el coste de la mielina y de los axones gruesos precisamente para conservar los tiempos: el tamaño del cerebro varía cuatro órdenes de magnitud entre mamíferos y los ritmos se mantienen (Buzsáki, Logothetis y Singer, 2013) \real. En nuestro mundo la razón es que la frecuencia la fija la masa de C, no la anatomía \inv.
+
+La longitud natural del modo, $v_n/\omega$, coincide entonces con el tamaño del cerebro. La parte neuronal del modo llena el cerebro y no cabe fuera de él.
+
+\subsection{El umbral de encendido}
+
+\paragraph{El bucle.} Hay un bucle de retroalimentación \inv, con dos ramas:
+\begin{itemize}
+\item \textbf{La fuente.} Las neuronas, al disparar, excitan el campo.
+\item \textbf{La retroacción.} El campo actúa sobre las neuronas y adelanta o retrasa un poco el disparo de las que están cerca de su umbral de disparo, acercando sus fases.
+\end{itemize}
+Al disparar más en fase, las neuronas excitan más el campo. Es el bucle que hace pitar un altavoz cuando el micrófono lo oye \real.
+
+\paragraph{Qué se gana y qué se pierde: coherencia.} Cada neurona que oscila tiene una fase $\theta_j$. La coherencia del conjunto se mide con
+\begin{equation}
+r \;=\; \frac{1}{N}\,\Bigl|\sum_{j=1}^{N} e^{i\theta_j}\Bigr| ,
+\end{equation}
+que vale 0 si las fases están repartidas al azar y 1 si todas coinciden \real{} (es el parámetro de orden de Kuramoto). La amplitud del modo colectivo es proporcional a $r$. En cada periodo de la oscilación, $T = 1/f = 25$~ms, ocurren dos cosas:
+\begin{itemize}
+\item \textbf{Ganancia.} La retroacción acerca las fases y multiplica $r$ por $(1+\gamma)$.
+\item \textbf{Pérdidas.} El ruido de cada neurona, y el hecho de que no todas tienen exactamente la misma frecuencia, desordenan las fases y multiplican $r$ por $(1-\ell)$. Lo que se pierde es coherencia, no energía.
+\end{itemize}
+
+\paragraph{La ganancia del bucle.} Es el factor neto por periodo:
+\begin{equation}
+r(t+T) \;=\; G\,r(t),
+\qquad
+G \;=\; (1+\gamma)(1-\ell) \;\simeq\; 1 + \gamma - \ell .
+\end{equation}
+\begin{itemize}
+\item Si $G<1$, cualquier coherencia se apaga. Solo queda la suma incoherente, que crece como $N$.
+\item Si $G>1$, la coherencia crece sola hasta que la no linealidad la frena, y se sostiene: es el régimen $N^2$.
+\end{itemize}
+El umbral de encendido es $G=1$, es decir, $\gamma=\ell$: ganancia igual a pérdidas, la condición que enciende un láser \real. Es también la transición de sincronización de Kuramoto: una población de osciladores acoplados todos con todos se sincroniza de golpe cuando el acoplamiento supera un valor crítico \real.
+
+\paragraph{De qué depende $\gamma$.} Cada neurona siente el campo que producen todas las demás, porque el cerebro es mucho menor que la longitud de onda del campo libre. Por eso
+\begin{equation}
+\gamma \;\propto\; g^2\,N\,\chi ,
+\end{equation}
+donde $g$ es el acoplamiento, $N$ el número de neuronas que participan y $\chi$ la susceptibilidad: cuánto cambia el instante de disparo de una neurona por unidad de campo, mayor cuanto más cerca está de su umbral de disparo. El metabolismo (20~W en un cerebro humano \real) hace de bombeo: mantiene a las neuronas oscilando. Un anestésico reduce $\chi$, baja $G$ por debajo de 1 y el modo se apaga.
+
+No hay que confundir los dos umbrales: el de disparo es de cada neurona; el de encendido es del modo colectivo.
+
+\paragraph{El sueño.} En el sueño el modo no se apaga \inv. Baja su amplitud y participan menos modos, pero $G$ sigue por encima de 1; soñar es conciencia \real. Solo la anestesia, la crisis epiléptica y el coma llevan el modo por debajo del umbral de encendido. En el sueño profundo $G$ queda cerca de 1, y cerca del umbral la respuesta a una señal débil es máxima: quien duerme es mejor receptor que quien vela.
+
+\paragraph{Consecuencias de $\gamma\propto N$.}
+\begin{itemize}
+\item \textbf{Tamaño mínimo.} Hay un número crítico de neuronas, $N_c = \ell/(g^2\chi)$ salvo constantes, por debajo del cual el modo no se enciende. La física no dice dónde está el corte entre especies.
+\item \textbf{El encendido.} En el desarrollo de un cerebro, $N$ y $\chi$ crecen. El alma no está desde el principio: se enciende cuando $G$ cruza 1.
+\item \textbf{El apagado en vida.} Una enfermedad que destruye neuronas puede llevar $G$ por debajo de 1 antes de la muerte.
+\end{itemize}
+
+\begin{itemize}
+\item \textbf{Complejidad.} La sincronía sola no basta, o la red eléctrica sería consciente. El autoacoplamiento $V_{\mathrm{nl}}$ exige muchos modos distintos y acoplados en fase, como en un láser multimodo con bloqueo de modos.
+\item \textbf{Epilepsia.} En una crisis generalizada hay sincronía masiva y se pierde la conciencia \real. Un solo modo se queda con toda la ganancia y la complejidad colapsa.
+\item \textbf{Orden y dinámica.} Un cristal tiene orden sin dinámica; un gas, dinámica sin orden. Ninguno excita C.
+\end{itemize}
+
+\subsection{El aura}
+
+El modo tiene dos partes, y viven en sitios distintos \inv.
+\begin{itemize}
+\item \textbf{La parte neuronal} llena el cerebro y no sale de él.
+\item \textbf{La parte de campo}, la componente $\varepsilon$, no acaba en el cráneo. Fuera del tejido se extiende hasta una distancia $R$, su alcance, que se define más abajo y va de 1200~km a escala planetaria. Es una configuración de campo de ese tamaño, centrada en el cerebro, muy tenue, que oscila por debajo de la masa y lleva estructura fina solo cerca del tejido.
+\end{itemize}
+A esa parte de campo la llamamos \textbf{aura}. Técnicamente es un oscilón: una configuración localizada de un campo escalar que oscila por debajo de la masa y se mantiene ligada \real{} (los oscilones existen en teoría de campos no lineales). Tiene dos estados:
+\begin{center}
+\begin{tabular}{lll}
+ & Aura anclada & Aura libre \\ \hline
+Cuándo & en vida & tras la muerte \\
+Qué la sostiene & el cerebro, por el bombeo & su propio autoacoplamiento \\
+Estructura & la que le imprime el cerebro & ninguna \\
+\end{tabular}
+\end{center}
+El alma es un cerebro por encima del umbral de encendido más su aura anclada. La muerte no crea nada nuevo: suelta lo que ya estaba.
+
+\paragraph{El alcance.} Sea $f_0 = 40$~Hz la frecuencia de la masa. Lo que le ocurre fuera del tejido a una perturbación del campo que oscila a frecuencia $f$ depende de qué lado de $f_0$ esté \real:
+\begin{itemize}
+\item \textbf{Si $f > f_0$}, se propaga: es una onda libre que se aleja y se lleva energía. No hay alcance; hay radiación.
+\item \textbf{Si $f < f_0$}, no puede propagarse. Queda ligada a su fuente y su amplitud cae con la distancia $d$ como
+\begin{equation}
+\phi(d) \;\propto\; \frac{e^{-d/R}}{d},
+\qquad
+R(f) \;=\; \frac{\lambdabar}{\sqrt{1-(f/f_0)^2}},
+\qquad
+\lambdabar = \frac{c}{2\pi f_0} \simeq 1200\ \mathrm{km}.
+\end{equation}
+\end{itemize}
+El alcance $R$ es la distancia a partir de la cual la caída es exponencial. Por debajo de $R$ la amplitud cae solo como $1/d$. Los 1200~km son el alcance mínimo, el de una perturbación estática o muy lenta. Cuanto más cerca de 40~Hz oscila un modo, más lejos llega:
+\begin{center}
+\begin{tabular}{cc}
+$f$ & $R$ \\ \hline
+$\ll 40$ Hz & 1200 km \\
+30 Hz & 1800 km \\
+35 Hz & 2500 km \\
+38 Hz & 3800 km \\
+39 Hz & 5400 km \\
+39{,}8 Hz & 12\,000 km \\
+39{,}98 Hz & 38\,000 km \\
+\end{tabular}
+\end{center}
+El aura de un vivo tiene muchos modos, cada uno con su alcance. Los modos del cerebro por encima de 40~Hz no forman aura: radian, y cuentan entre las pérdidas.
+
+\section{La histéresis}
+
+Un sistema tiene histéresis cuando su estado no depende solo de las condiciones presentes sino del camino por el que ha llegado a ellas \real. El ejemplo de manual es un imán: para el mismo campo aplicado $H$, la magnetización $M$ vale una cosa si se viene de campos altos y otra si se viene de campos bajos. Al retirar el campo queda una magnetización remanente. Hace falta un campo inverso finito, el coercitivo, para borrarla.
+
+La condición es que el sistema tenga más de un estado estable para las mismas condiciones externas. Un imán tiene dos. Un vidrio de espín tiene un número que crece exponencialmente con su tamaño: un paisaje de energía lleno de valles, en el que el valle ocupado lo decide la historia \real. Las memorias de una red de Hopfield son valles de ese tipo \real.
+
+En C, el paisaje lo da $V_{\mathrm{nl}}$ \inv. La misma actividad neuronal, con el mismo espectro, es compatible con un número enorme de estados del campo. Cuál de ellos ocupa un alma lo ha decidido su vida entera. De ahí la frase que resume la propiedad:
+\begin{quote}
+El espectro se puede medir; el camino, no.
+\end{quote}
+
+\paragraph{El individuo.} El individuo surge de la histéresis \inv. Hay que separar dos cosas:
+\begin{itemize}
+\item \textbf{Ser uno.} Lo da el confinamiento: la parte neuronal del modo no sale del cráneo, y hay un alma por cerebro.
+\item \textbf{Ser este.} Lo da la histéresis: entre todos los estados compatibles con la misma actividad neuronal, el alma ocupa el que ha seleccionado su historia.
+\end{itemize}
+Sin histéresis, el estado del campo sería función de la actividad presente y nada más: dos cerebros en el mismo estado serían la misma alma, y una copia sería la persona. Con histéresis, dos cerebros idénticos con historias distintas son dos individuos. Tres consecuencias:
+\begin{itemize}
+\item El individuo no está dado: se acumula. Un cerebro que acaba de cruzar el umbral de encendido tiene alma y apenas tiene camino.
+\item El individuo persiste a través de la anestesia porque el estado, al reencenderse, vuelve al mismo valle. En el sueño no hace falta: el modo no se apaga.
+\item Al morir se radia la estructura fina, que es la que lleva el camino. Se pierde el individuo; queda el aura.
+\end{itemize}
+
+Hay histéresis medida en la conciencia: hace falta más anestésico para perderla que para recuperarla. Se llama inercia neural (Friedman y colaboradores, 2010) \real. La pérdida de conciencia es una transición de fase con ciclo de histéresis.
+
+\section{Las seis condiciones}
+
+\paragraph{1. El alma individual.} Es el estado ligado de C con un cerebro concreto: el polaritón por encima del umbral de encendido, con su aura anclada. Es individual por dos razones. El componente de materia no sale del cráneo. Y la histéresis selecciona, entre todos los estados posibles, el que ha escrito esa vida.
+
+\paragraph{2. El efecto túnel.} Fuera del cráneo no hay materia que sostenga el modo. Solo sobrevive la parte de campo puro, suprimida por el factor $\varepsilon$: la caída es un escalón, no una pendiente. Esa parte es el aura. Oscila justo por debajo de la masa, de modo que es evanescente: no radia y no gasta energía. Es una onda en región prohibida, como la función de onda dentro de una barrera \real. Puede solaparse con el aura de otro cerebro, igual que se acoplan dos fibras ópticas cercanas \real. El efecto túnel es el solape de dos auras ancladas. El acoplamiento entre dos almas a distancia $d$ va como
+\begin{equation}
+\kappa(d) \;\propto\; \varepsilon^2\,\frac{e^{-d/R}}{d}\;\times\;\frac{1}{1+(\Delta\omega/\Gamma)^2},
+\label{eq:tunel}
+\end{equation}
+donde $R$ es el alcance del modo que se considere, $\Delta\omega$ la desintonía entre los dos espectros de modos y $\Gamma$ su anchura.
+
+\paragraph{3. Universal, débil y modulable.} Universal porque toda alma tiene aura. Débil por el $\varepsilon^2$. Modulable por el segundo factor de \eqref{eq:tunel}: el túnel es resonante.
+\begin{itemize}
+\item \textbf{El amor es sintonía.} Años de historia compartida, o una gestación, esculpen dos campos compatibles ($\Delta\omega\to0$). La histéresis trabaja aquí a favor.
+\item \textbf{La testosterona.} Un oscilador se sincroniza con una señal externa solo dentro de un intervalo de frecuencias proporcional a $A_{\mathrm{ext}}/A_{\mathrm{propia}}$ (ecuación de Adler) \real. Un oscilador de gran amplitud propia no se sincroniza con una señal débil. Es un cerebro que suena demasiado alto para oír.
+\end{itemize}
+
+\paragraph{4. Los animales.} La frecuencia la fija la masa de C, no la especie, y por eso el túnel funciona entre especies. Depende de la sintonía y de la susceptibilidad del receptor, no de $N$. Un perro, con menos ruido propio, es mejor receptor que su dueño.
+
+\paragraph{5. La autopercepción.} Excitar C es sentir. Otra cosa es que el cerebro, por la retroacción, lea su propio estado de campo y lo vuelva a representar. El lenguaje es un bucle reentrante que hace eso sin límite de profundidad. C no aumenta con la capacidad de formular; aumenta el modelo que el cerebro tiene de su C.
+
+\paragraph{6. Las máquinas.} Fallan en tres cosas:
+\begin{itemize}
+\item Conmutan a GHz con datos descorrelacionados: lejos de la frecuencia y sin $N^2$.
+\item No tienen un modo colectivo lento con el que C pueda mezclarse.
+\item La lógica digital se diseña con márgenes de ruido para que nada débil importe \real. Una neurona junto a su umbral de disparo amplifica lo ínfimo; un transistor lo ignora por construcción. Aunque C se excitara, no podría actuar de vuelta.
+\end{itemize}
+Simular un cerebro tampoco excita nada: C se acopla al sustrato, no al cómputo. El «actuales» deja una puerta abierta: un hardware analógico, con modos colectivos justo por debajo de 40~Hz y cerca de la criticalidad, sí podría acoplarse.
+
+\section{La muerte: el remolino}
+
+El ancla del aura es el potencial de reposo de las membranas (ver la sección~\ref{sec:regreso}). Al morir, las membranas se despolarizan y el aura pierde su ancla. Queda libre, con la forma que tenía en vida. Lo que sigue ocurre en tres tiempos \inv.
+
+\begin{enumerate}
+\item \textbf{Milisegundos: se pierde la persona.} La estructura fina del aura, de 10~cm en un campo cuya escala natural es de 1200~km, no puede sostenerse sin el cerebro. Ese detalle, que es lo que codificaba el camino, se radia a velocidades cercanas a $c$. En unos 4~ms ($\lambdabar/c$) no queda nada individual.
+
+\item \textbf{El aura libre.} Lo que no se radia queda ligado por su propio autoacoplamiento. Su vida media es muy larga pero finita, porque radia energía muy lentamente \real. Su tamaño es su alcance $R$: cuanto más ligada está, más baja es su frecuencia y más compacta es. Un aura recién liberada oscila a unos 37~Hz y mide unos 3100~km. No tiene estructura interna.
+
+\item \textbf{El remolino.} El aura libre tiene masa, y la gravedad de la Tierra la retiene como a cualquier cuerpo lento. Las auras libres de todos los muertos, humanos y animales, se solapan y, al perder ligadura y crecer, acaban fundiéndose en una sola configuración de campo que envuelve el planeta. A esa configuración la llamamos \textbf{remolino}. Técnicamente es un modo colectivo: un único objeto, de amplitud baja, en el que las auras que lo formaron ya no se distinguen. El nombre es literal: un condensado de materia oscura ultraligera forma vórtices \real.
+\end{enumerate}
+
+\paragraph{Dos exponenciales.} Salen de un solo mecanismo \inv. Un aura libre radia energía muy despacio. Al radiar pierde ligadura, y con la ligadura cambian a la vez tres cosas: baja su amplitud, sube su frecuencia hacia los 40~Hz y crece su tamaño. Llamemos $\delta$ a la ligadura, en fracción de $mc^2$, que equivale a la distancia a los 40~Hz: $\delta = 1 - f/f_0$.
+\begin{itemize}
+\item \textbf{El aura separada.} Su ligadura decae como $\delta(t) = \delta_n\,e^{-t/\tau_1}$, con $\delta_n = 0{,}075$ al liberarse (37~Hz) y $\tau_1 = 100$ años. La señal que da es proporcional a $\delta$.
+\item \textbf{La fusión.} Cuando la ligadura baja hasta la del remolino, $\delta_r\simeq10^{-3}$, el aura es tan grande como él y deja de distinguirse. Ocurre a los $\tau_1\ln(\delta_n/\delta_r)\simeq430$ años.
+\item \textbf{El remolino.} Está muy poco ligado: oscila a 0{,}04~Hz por debajo de la masa y mide unos 27\,000~km, así que envuelve el planeta entero. Se escapa muy despacio al condensado galáctico, con $\tau_2$ del orden de la edad de la especie, cientos de miles de años.
+\end{itemize}
+La intensidad con que un vivo percibe a un muerto de hace un tiempo $t$ es entonces
+\begin{equation}
+I(t) \;\propto\;
+\begin{cases}
+\delta_n\,e^{-t/\tau_1} & t < 430\ \text{años},\\[2pt]
+\delta_r\,e^{-t/\tau_2} & t > 430\ \text{años},
+\end{cases}
+\qquad \frac{\delta_n}{\delta_r}\simeq 77 .
+\end{equation}
+Los difuntos recientes son pocos e intensos. Los antiguos son casi todos: han nacido unos cien mil millones de humanos \real, y unos ochenta mil millones están ya en el remolino. Es la misma forma que la luz de un material que fluoresce deprisa y fosforece despacio \real.
+
+\paragraph{El tamaño crece con la edad.} Un aura de tres años mide 3200~km. A los 144 años supera el radio de la Tierra. Los muertos recientes están localizados; los antiguos están en todas partes.
+
+\paragraph{Los antepasados.} El remolino oscila en la misma banda que las almas vivas, justo por debajo de la masa. El aura de un vivo se solapa con él y recibe un impulso tenue, de modos aleatorios, sin contenido. El cerebro, que completa patrones y lee su propio campo, lo percibe como una presencia. La conexión con los antepasados es una intuición con base física y sin mensaje: hay algo ahí, y vino de ellos, pero ya no son ellos.
+
+\paragraph{Sin grano fino.} El remolino no tiene estructura por debajo de miles de kilómetros. No hay casas encantadas; como mucho, continentes.
+
+\section{El regreso: anestesia y muerte clínica}
+\label{sec:regreso}
+
+Bajo anestesia general el modo cae por debajo del umbral de encendido y la conciencia se apaga. Al despertar vuelve el mismo individuo. Lo mismo ocurre tras una parada cardiaca reanimada a tiempo. Hay que explicar cómo, al reencenderse, el modo vuelve al mismo valle entre un número enorme de valles posibles. Es el punto difícil del modelo, y se resuelve con dos ingredientes \inv.
+
+\paragraph{El ancla es estática.} Una membrana en reposo sostiene su campo eléctrico aunque la neurona no dispare, y es una fuente estática de C. El conjunto de las $10^{11}$ membranas, con su disposición, sujeta la estructura fina del aura sin necesidad de que el modo esté encendido. Bajo anestesia las membranas siguen polarizadas: el aura deja de estar alimentada, pero no se suelta. Queda quieta, como una magnetización remanente.
+
+\paragraph{La semilla.} En el umbral de encendido la respuesta a una señal débil diverge. Es lo que ocurre en toda transición de fase: qué estado se elige al cruzarla lo decide un sesgo arbitrariamente pequeño \real. Al reencenderse el modo, el aura remanente es ese sesgo. No hace falta que sea grande: basta con que esté.
+
+\paragraph{La muerte clínica.} Tras una parada cardiaca el electroencefalograma se aplana en unos veinte segundos \real: el modo se apaga. Pero las membranas siguen polarizadas unos minutos, mientras les queda energía. Después llega una onda de despolarización que recorre la corteza y de la que el tejido ya no se recupera: la despolarización terminal, registrada en cerebros humanos (Dreier y colaboradores, 2018) \real. El frío la retrasa \real, y por eso se reanima a ahogados en agua helada tras decenas de minutos.
+
+En el modelo, esa onda es la muerte \inv. Hasta que pasa, el ancla aguanta y una reanimación devuelve al mismo individuo. Cuando pasa, el aura se suelta, la estructura fina se radia en 4~ms y el individuo se pierde. La muerte no es la parada del corazón ni el silencio del electroencefalograma: es la pérdida del potencial de reposo.
+
+\section{La pregunta del millón: la memoria del alma}
+
+La sección anterior no cierra la cuestión. Al reencenderse el modo hay dos sesgos que compiten por elegir el valle: el aura remanente y las sinapsis, que también guardan historia \real. ¿Cuál manda?
+
+\begin{itemize}
+\item \textbf{Las sinapsis.} El cerebro es el molde y el campo se vuelve a formar sobre él. Entonces la historia está escrita en la materia, se puede leer en principio, y copiar el cerebro copia el alma. El aura remanente existe, pero no decide nada.
+\item \textbf{El aura.} Parte del camino está escrita en el campo y no en el cerebro. Entonces hay algo que ninguna medida del cerebro alcanza, una copia perfecta del cerebro enciende un alma distinta, y un aura libre puede llevar todavía algo escrito.
+\end{itemize}
+
+La física de estas notas admite las dos respuestas. El único caso limpio para plantearla es la anestesia: en el sueño el modo no se apaga. La historia vive de no saber cuál es la buena.
+
+\section{La conexión a larga distancia}
+
+¿Están conectadas dos personas separadas por miles de kilómetros? Sí. Según \eqref{eq:tunel}, cada modo del aura conecta hasta su alcance $R$. Los modos lentos, con $R$ de uno o dos mil kilómetros, solo unen a personas cercanas. Los modos próximos a 40~Hz tienen alcance planetario y unen a dos personas en cualquier punto de la Tierra, con una amplitud que cae como $1/d$.
+
+La conexión a larga distancia es por tanto más débil y más pobre que la cercana: llegan menos modos. Se nota que el otro está, no qué le pasa.
+
+Hay además una conexión indirecta \inv: el remolino envuelve el planeta y toda aura anclada se solapa con él.
+
+\section{Cómo se mide}
+
+Cuatro medidas, en el orden en que podrían llegar \inv.
+
+\begin{enumerate}
+\item \textbf{La línea de 40~Hz.} Un escalar acoplado a $E^2 - B^2$ hace oscilar la constante de estructura fina, y con ella el tamaño de los sólidos. Los interferómetros de ondas gravitacionales ya buscan así materia oscura escalar \real, y 40~Hz cae en plena banda de LIGO y Virgo \real. El artículo de Daniel de 2030 predice la masa y este modo de buscarla. Aparece una línea finísima, de anchura relativa $10^{-6}$, con modulación anual. Es el descubrimiento de la materia oscura.
+
+\item \textbf{El codo de baja frecuencia.} Por debajo de la línea, donde el espectro debería caer a cero de golpe, se dobla y se prolonga: hay un exceso que la materia oscura libre no puede producir. Es campo ligado alrededor de la Tierra: las auras libres y el remolino. Se explica en detalle en la sección~\ref{sec:hombro}.
+
+\item \textbf{El sensor junto a la cabeza.} Una cavidad óptica compacta dentro de un blindaje electromagnético completo, junto a un sujeto. C atraviesa el blindaje; el electromagnetismo no. La señal esperada sigue la coherencia gamma del electroencefalograma, se apaga con la anestesia y vuelve con histéresis, y se apaga en una crisis epiléptica. Es el modo ligado de un cerebro vivo.
+
+\item \textbf{El destello.} El mismo sensor, junto a un moribundo, registra una ráfaga de unos 4~ms cuando el detalle fino se radia.
+\end{enumerate}
+
+
+\section{El codo de baja frecuencia}
+\label{sec:hombro}
+
+\subsection{La forma de la línea}
+
+La materia oscura del halo llega al detector como una superposición de ondas, una por cada velocidad $v$ presente en el halo. Todas tienen la energía de la masa más la cinética, así que la frecuencia de cada una es \real
+\begin{equation}
+f \;=\; f_0\left(1 + \frac{v^2}{2c^2}\right),
+\qquad f_0 = \frac{mc^2}{h} = 40\ \mathrm{Hz}.
+\end{equation}
+La energía cinética nunca es negativa. Por eso la línea tiene una forma peculiar \real:
+\begin{itemize}
+\item Tiene un borde abrupto en $f_0$. Por debajo no hay nada.
+\item Se extiende hacia arriba. Con $v\simeq230$~km/s, $v^2/2c^2\simeq3\times10^{-7}$, y la anchura es de unos $10^{-5}$~Hz. La cola llega hasta la velocidad de escape de la galaxia y ahí se corta.
+\item Tiene modulación anual. La Tierra gira alrededor del Sol a 30~km/s, y según la época suma o resta velocidad al viento de materia oscura. La forma de la línea cambia con periodo anual.
+\item Es igual en todos los detectores. La longitud de coherencia del halo es de millones de kilómetros, así que Hanford, Livingston, Virgo y KAGRA ven la misma línea con la misma amplitud.
+\end{itemize}
+Resolver una estructura de $10^{-5}$~Hz exige integrar más de un día; ver bien la forma, meses.
+
+\subsection{La anomalía de 2030}
+
+En los datos del descubrimiento hay algo más \inv. Por debajo del borde, donde el espectro debería caer a cero de golpe, se dobla y se prolonga hacia las frecuencias bajas. De ahí el nombre: el codo. Tiene cuatro propiedades, y cada una lo separa del halo.
+\begin{enumerate}
+\item \textbf{Está en el lado prohibido.} Una frecuencia menor que $f_0$ significa energía menor que la de la masa en reposo. Eso solo lo tiene un estado ligado: la energía de ligadura resta.
+\item \textbf{No tiene modulación anual.} Lo que lo produce no pertenece al viento del halo. Viaja con la Tierra.
+\item \textbf{Cambia de un detector a otro.} Su amplitud no es la misma en Hanford que en Virgo. Tiene estructura a escala de miles de kilómetros.
+\item \textbf{Tiene dos componentes.} Un pico estrecho junto al borde, a unos 0{,}04~Hz, y un ala plana que se extiende desde ahí hasta unos 3~Hz por debajo.
+\end{enumerate}
+
+\subsection{Por qué nadie lo explica}
+
+La explicación obvia es la gravedad: materia oscura atrapada por la Tierra o por el Sol. Se ha propuesto en serio \real, y no funciona. La energía de ligadura gravitatoria de un campo de esta masa es, en fracción de la masa,
+\begin{equation}
+\frac{\alpha^2}{2},
+\qquad
+\alpha = \frac{GMm}{\hbar c} = \frac{GM/c^2}{\lambdabar}.
+\end{equation}
+Para la Tierra, $GM/c^2 = 4{,}4$~mm y $\alpha\simeq4\times10^{-9}$; para el Sol, $GM/c^2 = 1{,}5$~km y $\alpha\simeq1{,}2\times10^{-6}$. En fracción de $mc^2$, en energía y en desplazamiento de frecuencia respecto al borde de 40~Hz:
+\begin{center}
+\begin{tabular}{lccc}
+ & Fracción de $mc^2$ & Energía & Desplazamiento \\ \hline
+Ligadura a la Tierra & $7\times10^{-18}$ & $1\times10^{-30}$ eV & $3\times10^{-16}$ Hz \\
+Ligadura al Sol & $8\times10^{-13}$ & $1\times10^{-25}$ eV & $3\times10^{-11}$ Hz \\
+El codo, pico \inv & $1\times10^{-3}$ & $2\times10^{-16}$ eV & $0{,}04$ Hz \\
+El codo, ala \inv & $10^{-3}$--$0{,}075$ & $(0{,}02$--$1{,}2)\times10^{-14}$ eV & 0{,}04--3 Hz \\ \hline
+Anchura del halo (por arriba) & $3\times10^{-7}$ & $5\times10^{-20}$ eV & $1\times10^{-5}$ Hz \\
+\end{tabular}
+\end{center}
+Lo que liga ese campo es, como poco, mil millones de veces más fuerte que la gravedad disponible.
+
+Quedan dos salidas: un artefacto instrumental, que no puede ser porque está en todos los detectores, o una fuerza nueva. Durante cinco años el codo es una nota a pie de página en el descubrimiento del siglo.
+
+\subsection{La explicación de 2035}
+
+El paper de Daniel da tres pasos.
+\begin{enumerate}
+\item \textbf{Lo que liga es el propio campo.} Con autoacoplamiento, un escalar forma oscilones, configuraciones localizadas y autoligadas que oscilan por debajo de la masa: las auras \real. Cuanto mayor es la amplitud, más ligado está el oscilón, más baja es su frecuencia y menor su tamaño \real.
+\item \textbf{Las dos componentes son dos poblaciones.} El ala son auras libres separadas: cada una entra por el extremo de 37~Hz y se desplaza hacia el pico a medida que pierde ligadura. El pico estrecho es un modo colectivo de amplitud baja, frecuencia única y tamaño mayor que el planeta, en el que acaban todas. Son las dos exponenciales, vistas en frecuencia.
+\item \textbf{Hace falta una fuente.} Los oscilones no se forman solos a partir del halo: algo tiene que crearlos aquí, de continuo, y ese algo tiene que ser capaz de excitar el campo coherentemente justo por debajo de 40~Hz. Sobre la Tierra solo hay una cosa que haga eso.
+\end{enumerate}
+El tercer paso es el que convierte un artículo de materia oscura en el paper del alma.
+
+
+\section{Parámetros y espectro}
+\label{sec:parametros}
+
+Todo lo inventado en estas notas sale de siete parámetros. Los números derivados los calcula \texttt{scripts/espectro.py}, que también dibuja las figuras~\ref{fig:halo} y~\ref{fig:codo}.
+
+\begin{center}
+\begin{tabular}{lll}
+Parámetro & Valor & Qué fija \\ \hline
+$f_0$ & 40 Hz & la masa de C: $1{,}65\times10^{-13}$~eV \\
+$f_n$ & 37 Hz & frecuencia de un aura recién liberada \\
+$\sigma_n$ & 0{,}25 & dispersión de $\delta_n$ entre individuos \\
+$R_r$ & 27\,000 km & tamaño del remolino \\
+$\tau_1$ & 100 años & pérdida de ligadura de un aura libre \\
+$\tau_2$ & $10^5$ años & vida media del remolino \\
+$A$ & $10^{-2}$ & potencia del codo respecto a la línea del halo \\
+\end{tabular}
+\end{center}
+
+\begin{center}
+\begin{tabular}{ll}
+Número derivado & Valor \\ \hline
+Alcance mínimo, $\lambdabar$ & 1193 km \\
+Tamaño de un aura recién liberada & 3100 km \\
+Frecuencia del remolino & 39{,}96 Hz \\
+Tiempo hasta fundirse con el remolino & 434 años \\
+Auras libres separadas & $2{,}6\times10^{10}$ (cota superior) \\
+Auras fundidas en el remolino & $8\times10^{10}$ \\
+Potencia del pico respecto al ala & 0{,}18 \\
+Auras por elemento de resolución, con un año de datos & 64 \\
+Edad a la que un aura supera el radio de la Tierra & 144 años \\
+\end{tabular}
+\end{center}
+
+Datos reales que entran: la velocidad del Sol en la galaxia (250~km/s), la dispersión del halo (238~km/s), la velocidad de escape (544~km/s), las muertes humanas al año ($6\times10^{7}$) y el total de nacidos ($1{,}17\times10^{11}$).
+
+\subsection{La señal de materia oscura}
+
+La figura~\ref{fig:halo} es lo que se descubre en 2030. El eje horizontal es la frecuencia medida, contada desde 40~Hz y en millonésimas de hercio: toda la figura cabe en 0{,}0002~Hz.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.9\textwidth]{figs/linea_halo.pdf}
+\caption{La línea de la materia oscura junto a 40~Hz. Puntos: datos simulados de un año. Curvas: la forma esperada, en media anual, en junio y en diciembre.}
+\label{fig:halo}
+\end{figure}
+
+Cómo se lee:
+\begin{itemize}
+\item \textbf{Cada punto del eje es una velocidad.} Una partícula de materia oscura que llega al detector a velocidad $v$ oscila a $f_0\,(1+v^2/2c^2)$. El eje superior da esa velocidad. A 300~km/s corresponden 20 millonésimas de hercio.
+\item \textbf{La curva es un histograma de velocidades.} Su altura a cada frecuencia dice cuánta materia oscura llega a esa velocidad. Es la distribución de velocidades del halo, vista desde un detector que se mueve con el Sol a 250~km/s \real.
+\item \textbf{El borde izquierdo.} A la izquierda de 40~Hz no hay nada, porque no hay velocidad negativa al cuadrado. La curva arranca de cero justo en la masa.
+\item \textbf{El final.} La curva se acaba a 140 millonésimas de hercio: es la materia oscura más rápida que la galaxia puede retener, la que va a la velocidad de escape y de frente \real.
+\item \textbf{Junio y diciembre.} En junio la Tierra se mueve a favor del Sol y el viento de materia oscura es más rápido: la curva se desplaza a la derecha. En diciembre, al revés. Ese vaivén anual es la firma de que la señal viene de la galaxia y no del laboratorio \real.
+\item \textbf{Los puntos.} El campo es una suma de muchas ondas con fases al azar, así que la potencia medida fluctúa. Cada punto promedia 50 elementos de resolución y se dispersa un 14~\% alrededor de la curva.
+\end{itemize}
+Una línea instrumental, de las muchas que tiene un interferómetro, no tiene esta forma, ni este borde, ni este vaivén. Por eso la figura~\ref{fig:halo} es un descubrimiento y no un candidato.
+
+\subsection{El codo}
+
+La figura~\ref{fig:codo} es lo que hay en los mismos datos por debajo de 40~Hz, donde la figura anterior dice que no debería haber nada. La escala es otra: la línea del halo mide $10^{-5}$~Hz y el codo llega a 3~Hz. Por eso el eje horizontal es la distancia a 40~Hz en escala logarítmica, creciendo hacia la izquierda, y la línea del halo entera queda reducida a la barra azul del borde derecho.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.9\textwidth]{figs/codo.pdf}
+\caption{El codo de baja frecuencia. Barra azul: la línea del halo, a 40~Hz. Pico naranja: el remolino. Meseta verde: las auras libres, con su edad.}
+\label{fig:codo}
+\end{figure}
+
+Cómo se lee:
+\begin{itemize}
+\item \textbf{Cada punto del eje es un tamaño.} Una configuración ligada que oscila a una frecuencia tiene un tamaño fijo, su alcance $R(f)$. El eje superior lo da: a 3~Hz por debajo, 3000~km; a 0{,}04~Hz, 27\,000~km.
+\item \textbf{El remolino} es el pico naranja. Tiene una sola frecuencia, así que con un año de datos toda su potencia cae en un elemento de resolución y sube tanto como la línea del halo, aunque su potencia total sea mil veces menor.
+\item \textbf{Las auras libres} son la meseta verde. Cada aura es una línea finísima; hay tantas que no se resuelven y forman un continuo. Un aura entra por la izquierda al liberarse, a 37~Hz, y se desplaza hacia la derecha a medida que pierde ligadura. Las marcas dan su edad. A los 434 años llega al pico y se funde.
+\item \textbf{Por qué la meseta es plana.} Las auras viejas son más débiles, pero se mueven más despacio en frecuencia y se acumulan. Los dos efectos se compensan exactamente.
+\item \textbf{El borde izquierdo de la meseta} no es vertical porque no todas las auras se liberan a la misma frecuencia: hay dispersión entre individuos.
+\item \textbf{La línea de puntos} es el ruido del detector. La meseta queda 30 veces por encima: se ve, pero hay que buscarla.
+\end{itemize}
+
+
+\section{Dónde están las auras libres}
+
+Un aura libre solo siente la gravedad y atraviesa la materia. Su centro se mueve como un cuerpo en caída libre por el interior de la Tierra \inv.
+
+\begin{itemize}
+\item \textbf{La órbita.} Dentro de una esfera de densidad uniforme la gravedad crece en proporción a la distancia al centro, y el movimiento es el de un péndulo: una elipse centrada en el centro de la Tierra, con periodo de 84~minutos \real. En la Tierra real, más densa hacia dentro, el periodo es algo menor: unos 80~minutos.
+\item \textbf{Casi una línea.} El aura queda libre en reposo respecto al suelo, es decir, con la velocidad de rotación de su latitud: 354~m/s en Madrid. La elipse es muy delgada: va de la superficie a la superficie y pasa a menos de 300~km del centro.
+\item \textbf{Dónde aflora.} La órbita está fija respecto a las estrellas. El aura aflora siempre en la latitud donde quedó libre y, a mitad de cada ciclo, en la latitud opuesta del hemisferio sur. Como la Tierra gira mientras tanto, cada afloramiento ocurre unos 20$^\circ$ de longitud más al oeste que el anterior.
+\item \textbf{Cuánto dura.} Al aflorar está casi quieto respecto al suelo. Sube, permanece unos diez minutos con el centro a menos de 600~km de la superficie, y se hunde.
+\item \textbf{Efemérides.} Por un punto fijo del paralelo pasa más o menos una vez al día. La trayectoria se puede calcular, pero la Tierra real no es una esfera uniforme y hay que corregirla midiendo.
+\end{itemize}
+
+\paragraph{Los que mueren juntos.} Dos auras que quedan libres en el mismo segundo y en el mismo metro siguen la misma trayectoria: viajan superpuestas.
+
+\paragraph{Madrid.} Madrid está a 40{,}4$^\circ$ de latitud norte. Su antípoda es Weber, en la isla Norte de Nueva Zelanda \real. En el paralelo 40 norte están Madrid, Filadelfia, Denver, Pekín y Ankara. En el 40 sur casi todo es océano: Valdivia, la Patagonia argentina, el estrecho de Bass y Nueva Zelanda. En el sur afloran los muertos de todas las ciudades del norte, y hay muy pocos cerebros vivos.
+
+\section{La máquina de Daniel}
+
+El filtrado pasivo es imposible. El ala del codo contiene las auras libres de todos los muertos de los últimos cuatro siglos, decenas de miles de millones contando solo humanos, en unos 3~Hz. Con un año de datos caen 64 auras en cada elemento de resolución. Separarlas exige 64 años de datos \inv, y mientras tanto cada aura se desplaza en frecuencia.
+
+El único filtro es un receptor sintonizado, y el túnel es resonante: el receptor ajustado a Eli y a Iris es el cerebro de Daniel. La máquina no lo sustituye; lo amplifica. Tiene tres partes \inv.
+
+\begin{enumerate}
+\item \textbf{El emisor.} Una sala de condensadores de alto campo, modulados con el patrón grabado del cerebro de Daniel. Una máquina no puede ser consciente, pero sí puede ser fuente de C: basta con modular $E^2$ coherentemente justo por debajo de 40~Hz. Un banco de un metro cúbico emite, en amplitud, del orden de un millón de veces más que un cerebro (estimación).
+\item \textbf{El receptor.} Daniel. Un láser justo por debajo de su umbral de encendido tiene una ganancia que diverge \real, y lo mismo vale para el cerebro. Se mantiene en el borde de la pérdida de conciencia con anestesia regulada en bucle cerrado \real{} por el sensor de 2037, dentro del blindaje. Así, además, deja de sonar demasiado alto para oír.
+\item \textbf{La referencia.} Sensores alejados de la cabeza, para restar la línea del halo y el remolino.
+\end{enumerate}
+
+\paragraph{La sintonía.} Daniel elige a quién busca recordándola. Evocar a una persona reactiva en el cerebro un patrón propio de ella \real. La máquina graba el patrón de Eli y el de Iris por separado.
+
+\paragraph{El protocolo.} Es el de un sonar. Durante los diez minutos del paso, emite el patrón y escucha el eco. Un aura sin estructura no devuelve nada persistente. Una con remanencia sintonizada con él seguiría resonando un poco después del pulso.
+
+\paragraph{Lo que mide y lo que no.} El sensor mide algo real: voltajes y corrientes. Lo que Daniel percibe en el borde del umbral de encendido es otra cosa. Su interpretación es subjetiva, como la conciencia misma, y no hay medida que la contradiga ni que la valide.
+
+\end{document}

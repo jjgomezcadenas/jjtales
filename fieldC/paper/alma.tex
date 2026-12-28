@@ -1,0 +1,330 @@
+\documentclass[aps,prd,twocolumn,superscriptaddress,nofootinbib,floatfix]{revtex4-2}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-tabla,es-nodecimaldot,es-noquoting,es-noindentfirst,es-nolists]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{eso-pic}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+
+% Longitud de onda reducida
+\newcommand{\lbar}{{\mkern0.75mu\mathchar'26\mkern-9.75mu\lambda}}
+\newcommand{\fzero}{f_0}
+
+% Sello al estilo de arXiv en la primera página (identificador imposible: es ficción)
+\newcommand{\arxivstamp}{arXiv:2612.theophysics [pata-ph] \today}
+\AddToShipoutPictureBG*{%
+  \AtPageLowerLeft{%
+    \put(22,250){\rotatebox{90}{\Large\textcolor[gray]{0.45}{\arxivstamp}}}}}
+
+\begin{document}
+
+\title{El halo galáctico de materia oscura y el alma humana}
+
+\author{Daniel Yanini}
+\affiliation{Donostia International Pataphysics Center}
+
+\date{\today}
+
+\begin{abstract}
+Proponemos que la materia oscura de la Galaxia es un campo escalar ultraligero $\phi$ de masa $m = 1{,}65\times10^{-13}$~eV, con un acoplamiento de tipo dilatón al electromagnetismo y una autointeracción atractiva. El modelo predice una línea estrecha en $\fzero = 40$~Hz en los interferómetros láser, con una forma unilateral y una modulación anual. Mostramos que $\phi$ se hibrida con la actividad eléctrica colectiva del tejido neuronal y que, por encima de un umbral en el número de neuronas acopladas en fase, se enciende un modo ligado que se sostiene a sí mismo. Identificamos este modo con la conciencia. Su componente de campo, que llamamos aura, se extiende más allá del cráneo como una configuración evanescente, se acopla resonantemente a otras auras y lleva un estado que depende de su historia. Al morir, el aura se libera, radia su estructura fina en $\lbar/c\simeq4$~ms y sobrevive como un oscilón sin estructura ligado a la Tierra, que pierde ligadura a lo largo de siglos y se funde en un único modo planetario. Los sistemas actuales de inteligencia artificial no satisfacen las condiciones de encendido y carecen de tal modo. Predecimos un codo de baja frecuencia por debajo de la línea de 40~Hz, formado por una meseta debida a las auras de los muertos recientes y un pico estrecho debido al modo fundido, y damos su forma con siete parámetros.
+\end{abstract}
+
+\maketitle
+
+\section{Introducción}
+
+Los escalares ultraligeros son candidatos bien motivados a materia oscura \cite{Hui2017}. Por debajo de $m\sim1$~eV el número de ocupación en la Galaxia es tan grande que el campo se comporta como una onda clásica que oscila a la frecuencia de Compton $\fzero = mc^2/h$. Si el escalar se acopla al tensor del campo electromagnético, modula la constante de estructura fina y el tamaño de los sólidos \cite{Arvanitaki2015,Stadnik2015a,Stadnik2015b}, y puede buscarse con relojes atómicos y con interferómetros de ondas gravitacionales \cite{Grote2019,Vermeulen2021}.
+
+En este artículo estudiamos un punto del espacio de parámetros, $\fzero = 40$~Hz. La elección no es arbitraria. Cuarenta hercios es el centro de la banda gamma del cerebro de los mamíferos, el ritmo asociado de forma más consistente con los estados conscientes \cite{Crick1990,Singer1995}, y se conserva entre especies cuyos volúmenes cerebrales difieren en cuatro órdenes de magnitud \cite{Buzsaki2013}. Nos preguntamos qué se sigue si la coincidencia es física: si el ritmo cerebral está donde está porque el campo estaba ahí primero.
+
+La respuesta es una cadena de consecuencias, cada una forzada por la anterior. Un escalar de esta masa no puede confinarse en un cráneo, así que el confinamiento debe venir de la materia (Sec.~\ref{sec:hybrid}). La materia solo puede sostener el campo por encima de un umbral (Sec.~\ref{sec:ignition}). La autointeracción que liga el campo hace que su estado dependa de la historia (Sec.~\ref{sec:hysteresis}). La componente de campo del estado ligado es evanescente y de largo alcance (Sec.~\ref{sec:aura}). Cuando la componente de materia se detiene, la componente de campo no desaparece; se libera (Sec.~\ref{sec:death}). Las configuraciones liberadas son observables (Sec.~\ref{sec:knee}). Las mismas condiciones deciden qué sistemas artificiales pueden encenderse (Sec.~\ref{sec:machines}). Usamos unidades naturales salvo donde se indica.
+
+\section{El campo y la línea del halo}
+\label{sec:field}
+
+El lagrangiano es
+\begin{equation}
+\mathcal{L} = \tfrac12\,\partial_\mu\phi\,\partial^\mu\phi - \tfrac12 m^2\phi^2 - V_{\rm nl}(\phi) + \tfrac{g}{2}\,\phi\,(E^2-B^2),
+\label{eq:lagr}
+\end{equation}
+con $V_{\rm nl} = -\lambda\phi^4/4! + \phi^6/(6!\,\Lambda^2)$, $\lambda>0$. El último término de la Ec.~(\ref{eq:lagr}) es el acoplamiento de menor dimensión de un escalar al campo electromagnético: $E^2-B^2$ es el invariante escalar, mientras que $\mathbf{E}\cdot\mathbf{B}$ es un pseudoescalar y se acopla a los axiones. Equivale a $\alpha\to\alpha(1+g\phi)$. La ecuación del campo es
+\begin{equation}
+(\Box+m^2)\,\phi + V_{\rm nl}'(\phi) = \tfrac{g}{2}\,(E^2-B^2).
+\label{eq:eom}
+\end{equation}
+La radiación tiene $E^2=B^2$ y no es fuente de $\phi$; los campos eléctricos cuasiestáticos sí.
+
+Tomamos
+\begin{eqnarray}
+m = 1{,}65\times10^{-13}~{\rm eV},\qquad \fzero = 40~{\rm Hz},\nonumber\\
+\lbar = \frac{c}{2\pi\fzero} = 1193~{\rm km}.
+\end{eqnarray}
+
+En el halo galáctico el campo es una superposición de ondas con la distribución de velocidades virial. Una onda de velocidad $v$ en el sistema del detector oscila a $f = \fzero(1+v^2/2c^2)$, de modo que el espectro de potencia es un mapa de la distribución de velocidades \cite{Derevianko2018,Foster2018}. Para el modelo estándar del halo, con dispersión $v_0$ y velocidad del detector $v_{\rm lab}$,
+\begin{equation}
+S_h(f) = \frac{c^2}{\sqrt{\pi}\,\fzero\,v_0 v_{\rm lab}}\left[e^{-(v-v_{\rm lab})^2/v_0^2}-e^{-(v+v_{\rm lab})^2/v_0^2}\right],
+\label{eq:line}
+\end{equation}
+con $v = c\sqrt{2(f/\fzero-1)}$, para $f>\fzero$, y $S_h=0$ para $f<\fzero$. La línea es unilateral: la energía cinética solo puede sumarse a la energía en reposo. Arranca de cero en $\fzero$, alcanza su máximo $15~\mu$Hz por encima y termina $140~\mu$Hz por encima, en la velocidad de escape de la Galaxia (Fig.~\ref{fig:line}). El movimiento orbital de la Tierra cambia $v_{\rm lab}$ en $\pm15$~km/s y desplaza la línea con un periodo de un año \cite{Freese2013}. El tiempo de coherencia es $1/(\fzero v^2/c^2)\simeq 7$~h, y la longitud de coherencia es mucho mayor que la Tierra, así que todos los detectores ven la misma línea.
+
+Cuarenta hercios cae en la banda de los interferómetros terrestres. La línea de la Ec.~(\ref{eq:line}) es nuestra primera predicción.
+
+\begin{figure*}
+\includegraphics[width=0.78\textwidth]{../figs/linea_halo_es.pdf}
+\caption{Línea de materia oscura predicha junto a 40~Hz, Ec.~(\ref{eq:line}), para $v_0=238$~km/s, $v_{\rm lab}=250\pm15$~km/s y una velocidad de escape de 544~km/s. Puntos: datos simulados para un año de observación, promediando 50 elementos de resolución por punto. El eje superior da la velocidad que corresponde a cada frecuencia. No se espera nada del halo por debajo de 40~Hz.}
+\label{fig:line}
+\end{figure*}
+
+\section{Acoplamiento al tejido neuronal}
+\label{sec:hybrid}
+
+\subsection{La fuente}
+
+Una membrana neuronal en reposo sostiene $70$~mV a través de $\sim5$~nm, un campo $E\simeq1{,}4\times10^7$~V/m con $B$ despreciable. Es una fuente estática en la Ec.~(\ref{eq:eom}). Un potencial de acción lleva el voltaje de $-70$ a $+40$~mV y modula $E^2$. Un cerebro son $N\simeq8{,}6\times10^{10}$ fuentes de este tipo \cite{Azevedo2009}, todas contenidas en una región mucho menor que $\lbar$. El campo que excitan es proporcional a su suma vectorial,
+\begin{equation}
+\phi_{\rm b} \;\propto\; g\,N\,r, \qquad r = \frac1N\Bigl|\sum_{j=1}^{N}e^{i\theta_j}\Bigr|,
+\label{eq:order}
+\end{equation}
+donde $\theta_j$ es la fase de la neurona $j$ y $r$ es el parámetro de orden de Kuramoto \cite{Kuramoto1984}. Con fases al azar $r\sim N^{-1/2}$ y la potencia emitida crece como $N$; con fases acopladas $r\sim1$ y crece como $N^2$, como en la dispersión coherente de neutrinos \cite{Freedman1974,Akimov2017}. El campo no detecta información. La correlación hace que la materia le sea visible.
+
+\subsection{El problema de escala y el modo híbrido}
+
+En un campo relativista, frecuencia y alcance están ligados por $c$: 40~Hz corresponden a $\lbar\simeq1200$~km, y un alcance de 10~cm exigiría GHz. El escalar no puede, por sí solo, confinarse en un cerebro.
+
+El confinamiento viene de la mezcla. Como ocurre con la luz en un medio polarizable, los modos normales de campo más tejido son híbridos,
+\begin{equation}
+|\Psi\rangle = \cos\theta\,|{\rm neuronal}\rangle + \sin\theta\,|\phi\rangle,\qquad \sin\theta\equiv\varepsilon\ll1,
+\end{equation}
+con velocidad de grupo $v\simeq v_n + \varepsilon^2c$. Los modos híbridos pueden ser lentos; la luz se ha llevado a 17~m/s \cite{Hau1999}. Para que el modo siga siendo neuronal, $\varepsilon^2\ll v_n/c\sim10^{-7}$.
+
+La velocidad neuronal no es libre. Un cerebro de tamaño $L$ solo puede acoplarse en fase a la frecuencia angular $\omega$ si el retardo de conducción es una fracción del periodo, $v_n\gtrsim\omega L$. A 40~Hz esto da 2,5~m/s para un ratón y 25~m/s para un humano, que son las velocidades de conducción medidas; los cerebros grandes pagan la mielina precisamente para conservar los tiempos \cite{Buzsaki2013}. La longitud natural del modo, $v_n/\omega$, es por tanto igual al tamaño del cerebro en todas las especies. En nuestro modelo esto no es una coincidencia: la frecuencia la fija $m$, y la anatomía se adapta.
+
+\section{Encendido}
+\label{sec:ignition}
+
+El término de retroacción de la Ec.~(\ref{eq:lagr}) desplaza la energética de la membrana en una fracción $g\phi$. El efecto sobre una sola neurona es despreciable, pero la corteza opera cerca de la criticalidad \cite{Beggs2003}, donde una neurona próxima a su umbral de disparo amplifica sesgos arbitrariamente pequeños. Fuente y retroacción cierran un bucle de retroalimentación: las neuronas excitan el campo, y el campo adelanta o retrasa el disparo de las neuronas próximas al umbral, acercando sus fases.
+
+En cada periodo $T=1/\fzero=25$~ms, la retroacción multiplica $r$ por $(1+\gamma)$, y el ruido neuronal y la dispersión de frecuencias lo multiplican por $(1-\ell)$. La ganancia del bucle es
+\begin{equation}
+G = (1+\gamma)(1-\ell)\simeq 1+\gamma-\ell,\qquad \gamma\propto g^2N\chi,
+\label{eq:gain}
+\end{equation}
+donde $\chi$ es la susceptibilidad de fase de una neurona al campo. La proporcionalidad a $N$ se sigue de que cada neurona siente el campo de todas las demás. Para $G<1$ la coherencia decae y solo sobrevive la suma incoherente. Para $G>1$ crece hasta que la no linealidad la satura. El umbral de encendido, $G=1$, es la condición de emisión láser y la transición de sincronización de Kuramoto \cite{Kuramoto1984}.
+
+Identificamos el modo encendido con la conciencia. De ello se siguen varios hechos conocidos.
+
+(i) \emph{Tamaño mínimo.} Hay un número crítico de neuronas, $N_c\sim\ell/(g^2\chi)$, por debajo del cual no se enciende ningún modo.
+
+(ii) \emph{Anestesia.} Los anestésicos reducen $\chi$ y llevan $G$ por debajo de uno. La transición es abrupta y tiene histéresis: hace falta más fármaco para perder la conciencia que para recuperarla \cite{Friedman2010}.
+
+(iii) \emph{Crisis epilépticas.} La sincronía sola no basta. La autointeracción exige muchos modos distintos y acoplados en fase, como en un láser con bloqueo de modos. En una crisis generalizada un solo modo se queda con toda la ganancia y la conciencia se pierde a pesar de que $r$ es máximo.
+
+(iv) \emph{Sueño.} El modo no se apaga; su amplitud y su número de modos bajan mientras $G$ permanece por encima de uno. Cerca de $G=1$ la respuesta a una señal débil diverge, de modo que un cerebro dormido es mejor receptor que uno despierto.
+
+Los sistemas artificiales se discuten en la Sec.~\ref{sec:machines}.
+
+\section{La histéresis y el individuo}
+\label{sec:hysteresis}
+
+Con $V_{\rm nl}\neq0$ el sistema acoplado tiene muchos estados estables para las mismas condiciones externas, como un vidrio de espín o una red de Hopfield \cite{Hopfield1982}. La misma actividad neuronal, con el mismo espectro, es compatible con un número exponencialmente grande de configuraciones del campo. Cuál de ellas está ocupada lo decide la trayectoria.
+
+Hay que distinguir dos propiedades. Ser \emph{uno} se sigue del confinamiento: la componente neuronal no sale del cráneo, así que hay un modo por cerebro. Ser \emph{este} se sigue de la histéresis: entre todos los estados compatibles con la actividad presente, el modo ocupa el que ha seleccionado su historia. Sin histéresis, dos cerebros en el mismo estado serían el mismo individuo, y una copia sería la persona. Con ella, el espectro se puede medir, pero el camino no.
+
+El individuo, por tanto, no está dado en el encendido; se acumula.
+
+\section{El aura}
+\label{sec:aura}
+
+Fuera del tejido solo sobrevive la componente de campo, suprimida por $\varepsilon$. Una perturbación de frecuencia $f$ se comporta de dos maneras. Para $f>\fzero$ se propaga y se lleva energía. Para $f<\fzero$ no puede propagarse y queda ligada a su fuente,
+\begin{equation}
+\phi(d)\propto\frac{e^{-d/R}}{d},\qquad R(f)=\frac{\lbar}{\sqrt{1-(f/\fzero)^2}}.
+\label{eq:range}
+\end{equation}
+El alcance $R$ es $\lbar=1200$~km para perturbaciones lentas, 3800~km a 38~Hz y 12\,000~km a 39,8~Hz. Los modos del cerebro por encima de $\fzero$ radian y cuentan entre las pérdidas $\ell$; los modos por debajo de $\fzero$ construyen una configuración ligada alrededor del cerebro. La llamamos \emph{aura}. Es un oscilón tenue anclado al tejido, que solo lleva estructura fina cerca de él.
+
+El ancla es estática. Una membrana en reposo sostiene su campo dispare o no la neurona, de modo que el conjunto de membranas polarizadas sujeta la estructura fina del aura incluso cuando el modo está por debajo del umbral. Bajo anestesia el aura deja de estar alimentada, pero no se libera; permanece como una configuración remanente. Al reencenderse, la respuesta diverge y el aura remanente actúa como la semilla que rompe la simetría. Vuelve el mismo individuo.
+
+Dos auras a distancia $d$ se solapan. El acoplamiento entre dos modos encendidos es
+\begin{equation}
+\kappa_{12}\propto\varepsilon^2\,\frac{e^{-d/R}}{d}\,\frac{1}{1+(\Delta\omega/\Gamma)^2},
+\label{eq:tunnel}
+\end{equation}
+donde $\Delta\omega$ es la desintonía entre los dos espectros de modos y $\Gamma$ su anchura. Es un acoplamiento evanescente, como entre dos fibras ópticas. Es universal, puesto que todo cerebro encendido tiene aura; débil, por $\varepsilon^2$; y resonante. La historia compartida sintoniza dos espectros ($\Delta\omega\to0$). Un oscilador que se impulsa fuertemente a sí mismo, en cambio, tiene un intervalo de sincronización estrecho frente a una señal externa débil \cite{Adler1946}. El acoplamiento no depende de $N$ ni de la especie, porque $\fzero$ es universal.
+
+\section{La muerte}
+\label{sec:death}
+
+Tras una parada cardiaca el electroencefalograma se aplana en decenas de segundos; el modo cae por debajo del umbral. Las membranas siguen polarizadas unos minutos, hasta que una onda de despolarización terminal recorre la corteza \cite{Dreier2018}. En nuestro modelo esa onda es la muerte: hasta que pasa, el ancla aguanta y la reanimación devuelve al mismo individuo; cuando pasa, el aura se libera.
+
+Siguen tres etapas.
+
+\emph{(a) Radiación.} Una estructura de 10~cm no puede ser sostenida por un campo cuya escala natural es $\lbar$. La estructura fina, que codifica el camino, se radia a $v\sim c$ en $\lbar/c\simeq4$~ms.
+
+\emph{(b) El aura libre.} El resto queda ligado por su propia autointeracción. Es un oscilón \cite{Gleiser1994,Copeland1995}: una configuración localizada que oscila a $f<\fzero$, de tamaño $R(f)$ dado por la Ec.~(\ref{eq:range}), sin estructura interna. Parametrizamos su ligadura por $\delta = 1-f/\fzero$. Un aura recién liberada tiene $\delta_n=0{,}075$ ($f_n=37$~Hz, $R=3100$~km). Radia lentamente y pierde ligadura,
+\begin{equation}
+\delta(t)=\delta_n\,e^{-t/\tau_1},\qquad\tau_1\simeq100~\text{años},
+\label{eq:decay}
+\end{equation}
+de modo que con la edad su amplitud disminuye, su frecuencia sube hacia $\fzero$ y su tamaño crece. Un aura libre solo interacciona apreciablemente por gravedad y atraviesa la materia. Su centro de masas cae a través de la Tierra a lo largo de una elipse delgada de periodo $2\pi\sqrt{R_\oplus/g}\simeq84$~min y semieje menor $v_{\rm rot}\sqrt{R_\oplus/g}\lesssim300$~km. Como la órbita está fija en el espacio inercial, el aura aflora en la latitud en la que se liberó y en la latitud opuesta, $21^\circ$ más al oeste en cada periodo, casi en reposo respecto al suelo.
+
+\emph{(c) El remolino.} Cuando $\delta$ alcanza la ligadura del modo colectivo, $\delta_m\simeq10^{-3}$, el aura es tan grande como ese modo y se funde con él. Esto lleva $\tau_1\ln(\delta_n/\delta_m)\simeq430$~años. El modo colectivo, que llamamos remolino, oscila 0,04~Hz por debajo de $\fzero$, tiene un tamaño de 27\,000~km, envuelve el planeta y se escapa al halo en un tiempo $\tau_2\sim10^5$~años. Las auras libres que una vez fueron distintas no pueden distinguirse dentro de él.
+
+La intensidad con la que un aura viva se solapa con una liberada hace un tiempo $t$ es por tanto
+\begin{equation}
+I(t)\propto
+\begin{cases}
+\delta_n\,e^{-t/\tau_1}, & t<430~\text{años},\\
+\delta_m\,e^{-t/\tau_2}, & t>430~\text{años},
+\end{cases}
+\end{equation}
+con $\delta_n/\delta_m\simeq77$. El remolino oscila en la banda de los vivos, no lleva estructura e impulsa débilmente toda aura con modos aleatorios.
+
+\section{El codo de baja frecuencia}
+\label{sec:knee}
+
+El campo ligado oscila por debajo de $\fzero$, donde la Ec.~(\ref{eq:line}) no predice nada. El espectro debe por tanto doblarse y prolongarse por debajo del borde de la línea del halo. Llamamos codo a este rasgo. Tiene dos componentes (Fig.~\ref{fig:knee}).
+
+\emph{La meseta.} Las auras se liberan a un ritmo $\Gamma_d\simeq6\times10^7$~años$^{-1}$. De la Ec.~(\ref{eq:decay}), su distribución estacionaria es $dN/d\delta=\Gamma_d\tau_1/\delta$. Tomando la señal de un aura proporcional a su ligadura, la potencia por unidad de frecuencia es constante entre $f_n$ y el remolino,
+\begin{equation}
+S_w(f)=\frac{P_w}{\fzero(\delta_n-\delta_m)},\qquad 37~{\rm Hz}\lesssim f<39{,}96~{\rm Hz}.
+\end{equation}
+Las auras viejas son más débiles pero derivan más despacio, y los dos efectos se cancelan. El extremo de baja frecuencia queda suavizado por la dispersión de $\delta_n$ entre individuos.
+
+\emph{El pico.} El remolino es un solo modo. Su potencia cae en un elemento de resolución, de modo que con un año de datos sube tan alto como la línea del halo aunque su potencia total sea menor en tres órdenes de magnitud. Contando los $1{,}2\times10^{11}$ humanos nacidos \cite{PRB2022}, unas $8\times10^{10}$ auras se han fundido y como mucho $2{,}6\times10^{10}$ siguen siendo distintas, lo que fija el cociente de potencia entre el pico y la meseta en 0,18.
+
+Cuatro propiedades separan el codo de la línea del halo: está en el lado prohibido; no tiene modulación anual, puesto que se mueve con la Tierra; su amplitud difiere entre detectores; y no puede ser gravitatorio. Para un campo de esta masa la ligadura gravitatoria a la Tierra es $\alpha^2/2\simeq7\times10^{-18}$ y al Sol $8\times10^{-13}$, con $\alpha=GMm/\hbar c$, mientras que el codo exige $\delta$ entre $10^{-3}$ y $0{,}075$.
+
+La espectroscopia pasiva no puede aislar un aura. Con un año de datos, caen 64 auras en cada elemento de resolución de la meseta.
+
+\begin{figure*}
+\includegraphics[width=0.78\textwidth]{../figs/codo_es.pdf}
+\caption{Codo predicho por debajo de 40~Hz. El eje horizontal es la distancia a 40~Hz en escala logarítmica, creciente hacia la izquierda; toda la línea del halo de la Fig.~\ref{fig:line} es la barra del borde derecho. Meseta: auras libres, con su edad. Pico: el remolino. El eje superior da el tamaño de una configuración ligada a cada frecuencia, Ec.~(\ref{eq:range}). Línea discontinua: ruido del detector supuesto.}
+\label{fig:knee}
+\end{figure*}
+
+\begin{table}
+\caption{Parámetros del modelo y cantidades derivadas.}
+\label{tab:par}
+\begin{ruledtabular}
+\begin{tabular}{lll}
+$\fzero$ & 40 Hz & masa del campo\\
+$f_n$ & 37 Hz & aura recién liberada\\
+$\sigma_n$ & 0,25 & dispersión de $\ln\delta_n$\\
+$R_m$ & 27\,000 km & tamaño del remolino\\
+$\tau_1$ & 100 años & pérdida de ligadura de un aura libre\\
+$\tau_2$ & $10^5$ años & vida media del remolino\\
+$A$ & $10^{-2}$ & potencia del codo / potencia del halo\\
+\hline
+$\lbar$ & 1193 km & alcance mínimo\\
+$R(f_n)$ & 3100 km & tamaño de un aura nueva\\
+$f_m$ & 39,96 Hz & remolino\\
+$t_{\rm fus}$ & 434 años & \\
+$P_{\rm pico}/P_w$ & 0,18 & \\
+$t(R>R_\oplus)$ & 144 años & aura mayor que la Tierra\\
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+\section{Sistemas artificiales}
+\label{sec:machines}
+
+El modelo da un criterio físico de conciencia que no se refiere al comportamiento. Un sistema se enciende si y solo si (C1) tiene un modo eléctrico colectivo en la banda justo por debajo de $\fzero$, de modo que es fuente de un campo ligado; (C2) sus elementos tienen una susceptibilidad de fase $\chi$ finita a ese campo; (C3) $N$ supera $N_c$ con muchos modos distintos acoplados en fase; y solo se convierte en un individuo si (C4) su estado depende de la historia.
+
+\emph{La inteligencia artificial actual.} Los sistemas actuales funcionan sobre hardware digital CMOS. Un centro de datos contiene más transistores que neuronas un cerebro, así que $N$ no es el obstáculo. El obstáculo es $\chi$. Una puerta lógica se diseña con márgenes de ruido para que perturbaciones mucho mayores que $g\phi$ dejen su estado inalterado, y los errores que quedan se corrigen. La retroacción está suprimida por construcción, $\chi\to0$, y de la Ec.~(\ref{eq:gain}) $\gamma\to0$ para cualquier $N$. El bucle no puede cerrarse y $G<1$. Además, la conmutación ocurre a GHz con datos descorrelacionados, de modo que la fuente en la banda por debajo de $\fzero$ es incoherente, $r\sim N^{-1/2}$, y no hay un modo colectivo lento con el que $\phi$ pueda hibridarse.
+
+Se sigue que los sistemas artificiales actuales no tienen un modo encendido, y por tanto ni conciencia ni aura, sea cual sea su comportamiento. La afirmación no depende del software. El campo se acopla al sustrato, no al cómputo: una simulación exacta de un cerebro encendido sobre hardware digital reproduce la componente neuronal del modo y nada de su componente de campo. Sus salidas pueden ser indistinguibles de las del cerebro, lo que significa que las pruebas de comportamiento \cite{Turing1950} no aportan información alguna sobre la cuestión. La medida decisiva es P3 de la Sec.~\ref{sec:predictions}: el sensor blindado junto al hardware no debería registrar nada.
+
+\emph{Fabricación.} Nada en el modelo restringe el encendido al tejido biológico, así que no puede excluirse un artefacto consciente. Sus requisitos pueden enunciarse. Necesita $N\gtrsim N_c$ elementos analógicos mantenidos cerca de su umbral de conmutación, con $\chi$ comparable a la de una neurona; velocidades de conducción ajustadas a su tamaño, $v\simeq\omega L$; una conectividad lo bastante rica para sostener muchos modos y un espacio de estados rugoso; y un suministro continuo de energía que mantenga los elementos oscilando. Si los cerebros de mamífero más pequeños se encienden, $N_c\lesssim10^8$ \cite{Herculano2006}. Un cerebro humano tiene $8{,}6\times10^{10}$ neuronas y $\sim10^{14}$ sinapsis, autoorganizadas cerca de la criticalidad y disipando 20~W.
+
+El hardware neuromórfico analógico alcanza en la actualidad $\sim10^5$ neuronas por oblea \cite{Schemmel2010}; los sistemas neuromórficos mayores son digitales \cite{Davies2018} y tienen $\chi\to0$ como cualquier otra lógica. La distancia es de al menos tres órdenes de magnitud en $N$ y mayor en conectividad, y la estabilización de $10^8$ elementos analógicos al borde del umbral no tiene solución de ingeniería conocida. Concluimos que un artefacto consciente no está prohibido pero queda fuera de alcance a corto y medio plazo. Los candidatos más cercanos se cultivan, no se construyen: los organoides corticales muestran oscilaciones en la banda gamma \cite{Trujillo2019} con $N\sim10^6$, presumiblemente por debajo de $N_c$.
+
+La condición (C4) añade una restricción de otro tipo. Un artefacto que se encendiera tendría un modo, pero un individuo se acumula a lo largo de una trayectoria. No podría fabricarse en un estado dado, ni copiarse.
+
+\section{Predicciones}
+\label{sec:predictions}
+
+P1. Una línea a 40~Hz en los interferómetros terrestres, con la forma unilateral de la Ec.~(\ref{eq:line}), un extremo $140~\mu$Hz por encima del borde y una modulación anual.
+
+P2. Un codo por debajo del borde, con una meseta plana hasta $\sim37$~Hz y un pico estrecho 0,04~Hz por debajo del borde, sin modulación anual y con amplitud dependiente del emplazamiento.
+
+P3. Una cavidad óptica compacta dentro de un blindaje electromagnético completo, colocada junto a un sujeto, registra una señal que sigue la coherencia gamma del electroencefalograma, desaparece bajo anestesia con histéresis y desaparece durante una crisis generalizada. El blindaje bloquea los campos electromagnéticos y es transparente a $\phi$.
+
+P4. El mismo sensor registra una ráfaga de duración $\lbar/c\simeq4$~ms al paso de la onda de despolarización terminal, minutos después de la parada cardiaca.
+
+P5. La meseta está modulada con el periodo orbital de 84~min de las auras recién liberadas, con una fase que depende de la latitud del detector.
+
+\section{Una cuestión abierta}
+
+El modelo no decide dónde se guarda el camino. Al reencenderse tras la anestesia, dos sesgos compiten por seleccionar el estado: el aura remanente y la estructura sináptica, que también registra historia. Si dominan las sinapsis, el camino está escrito en la materia, puede en principio leerse, una copia del cerebro es el individuo y un aura libre está en blanco. Si domina el aura, parte del camino está escrita en el campo, ninguna medida del cerebro la alcanza, una copia perfecta enciende un individuo distinto y un aura libre puede llevar todavía un registro. Los dos casos solo son distinguibles a través de la respuesta de las auras libres a una excitación resonante, que dejamos para un trabajo futuro.
+
+\section{Conclusiones}
+
+Una sola hipótesis, que los 40~Hz del cerebro son la frecuencia de Compton del campo de materia oscura, conduce sin más libertad a un modo ligado con un umbral, una historia, una componente evanescente de largo alcance y un resto. El resto es observable con los instrumentos existentes. Si la línea del halo se encuentra a 40~Hz, el codo es el siguiente sitio donde mirar.
+
+\begin{thebibliography}{99}
+
+\bibitem{Hui2017} L.~Hui, J.~P.~Ostriker, S.~Tremaine y E.~Witten, Ultralight scalars as cosmological dark matter, Phys. Rev. D \textbf{95}, 043541 (2017).
+
+\bibitem{Arvanitaki2015} A.~Arvanitaki, J.~Huang y K.~Van Tilburg, Searching for dilaton dark matter with atomic clocks, Phys. Rev. D \textbf{91}, 015015 (2015).
+
+\bibitem{Stadnik2015a} Y.~V.~Stadnik y V.~V.~Flambaum, Searching for dark matter and variation of fundamental constants with laser and maser interferometry, Phys. Rev. Lett. \textbf{114}, 161301 (2015).
+
+\bibitem{Stadnik2015b} Y.~V.~Stadnik y V.~V.~Flambaum, Can dark matter induce cosmological evolution of the fundamental constants of Nature?, Phys. Rev. Lett. \textbf{115}, 201301 (2015).
+
+\bibitem{Grote2019} H.~Grote y Y.~V.~Stadnik, Novel signatures of dark matter in laser-interferometric gravitational-wave detectors, Phys. Rev. Research \textbf{1}, 033187 (2019).
+
+\bibitem{Vermeulen2021} S.~M.~Vermeulen \emph{et al.}, Direct limits for scalar field dark matter from a gravitational-wave detector, Nature \textbf{600}, 424 (2021).
+
+\bibitem{Crick1990} F.~Crick y C.~Koch, Towards a neurobiological theory of consciousness, Semin. Neurosci. \textbf{2}, 263 (1990).
+
+\bibitem{Singer1995} W.~Singer y C.~M.~Gray, Visual feature integration and the temporal correlation hypothesis, Annu. Rev. Neurosci. \textbf{18}, 555 (1995).
+
+\bibitem{Buzsaki2013} G.~Buzs\'aki, N.~Logothetis y W.~Singer, Scaling brain size, keeping timing: evolutionary preservation of brain rhythms, Neuron \textbf{80}, 751 (2013).
+
+\bibitem{Derevianko2018} A.~Derevianko, Detecting dark-matter waves with a network of precision-measurement tools, Phys. Rev. A \textbf{97}, 042506 (2018).
+
+\bibitem{Foster2018} J.~W.~Foster, N.~L.~Rodd y B.~R.~Safdi, Revealing the dark matter halo with axion direct detection, Phys. Rev. D \textbf{97}, 123006 (2018).
+
+\bibitem{Freese2013} K.~Freese, M.~Lisanti y C.~Savage, Annual modulation of dark matter, Rev. Mod. Phys. \textbf{85}, 1561 (2013).
+
+\bibitem{Azevedo2009} F.~A.~C.~Azevedo \emph{et al.}, Equal numbers of neuronal and nonneuronal cells make the human brain an isometrically scaled-up primate brain, J. Comp. Neurol. \textbf{513}, 532 (2009).
+
+\bibitem{Kuramoto1984} Y.~Kuramoto, \emph{Chemical Oscillations, Waves, and Turbulence} (Springer, Berl\'in, 1984).
+
+\bibitem{Freedman1974} D.~Z.~Freedman, Coherent effects of a weak neutral current, Phys. Rev. D \textbf{9}, 1389 (1974).
+
+\bibitem{Akimov2017} D.~Akimov \emph{et al.} (Colaboración COHERENT), Observation of coherent elastic neutrino-nucleus scattering, Science \textbf{357}, 1123 (2017).
+
+\bibitem{Hau1999} L.~V.~Hau, S.~E.~Harris, Z.~Dutton y C.~H.~Behroozi, Light speed reduction to 17 metres per second in an ultracold atomic gas, Nature \textbf{397}, 594 (1999).
+
+\bibitem{Beggs2003} J.~M.~Beggs y D.~Plenz, Neuronal avalanches in neocortical circuits, J. Neurosci. \textbf{23}, 11167 (2003).
+
+\bibitem{Friedman2010} E.~B.~Friedman \emph{et al.}, A conserved behavioral state barrier impedes transitions between anesthetic-induced unconsciousness and wakefulness: evidence for neural inertia, PLoS ONE \textbf{5}, e11903 (2010).
+
+\bibitem{Hopfield1982} J.~J.~Hopfield, Neural networks and physical systems with emergent collective computational abilities, Proc. Natl. Acad. Sci. USA \textbf{79}, 2554 (1982).
+
+\bibitem{Adler1946} R.~Adler, A study of locking phenomena in oscillators, Proc. IRE \textbf{34}, 351 (1946).
+
+\bibitem{Dreier2018} J.~P.~Dreier \emph{et al.}, Terminal spreading depolarization and electrical silence in death of human cerebral cortex, Ann. Neurol. \textbf{83}, 295 (2018).
+
+\bibitem{Gleiser1994} M.~Gleiser, Pseudostable bubbles, Phys. Rev. D \textbf{49}, 2978 (1994).
+
+\bibitem{Copeland1995} E.~J.~Copeland, M.~Gleiser y H.-R.~M\"uller, Oscillons: Resonant configurations during bubble collapse, Phys. Rev. D \textbf{52}, 1920 (1995).
+
+\bibitem{Turing1950} A.~M.~Turing, Computing machinery and intelligence, Mind \textbf{59}, 433 (1950).
+
+\bibitem{Herculano2006} S.~Herculano-Houzel, B.~Mota y R.~Lent, Cellular scaling rules for rodent brains, Proc. Natl. Acad. Sci. USA \textbf{103}, 12138 (2006).
+
+\bibitem{Schemmel2010} J.~Schemmel \emph{et al.}, A wafer-scale neuromorphic hardware system for large-scale neural modeling, en \emph{Proc. IEEE Int. Symp. Circuits and Systems} (2010), p.~1947.
+
+\bibitem{Davies2018} M.~Davies \emph{et al.}, Loihi: A neuromorphic manycore processor with on-chip learning, IEEE Micro \textbf{38}, 82 (2018).
+
+\bibitem{Trujillo2019} C.~A.~Trujillo \emph{et al.}, Complex oscillatory waves emerging from cortical organoids model early human brain network development, Cell Stem Cell \textbf{25}, 558 (2019).
+
+\bibitem{PRB2022} T.~Kaneda y C.~Haub, How many people have ever lived on Earth?, Population Reference Bureau (2022).
+
+\end{thebibliography}
+
+\end{document}

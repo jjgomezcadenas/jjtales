@@ -1,0 +1,329 @@
+\documentclass[aps,prd,twocolumn,superscriptaddress,nofootinbib,floatfix]{revtex4-2}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{eso-pic}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+
+% Reduced wavelength
+\newcommand{\lbar}{{\mkern0.75mu\mathchar'26\mkern-9.75mu\lambda}}
+\newcommand{\fzero}{f_0}
+
+% arXiv-style stamp on the first page (impossible identifier: this is fiction)
+\newcommand{\arxivstamp}{arXiv:2612.theophysics [pata-ph] \today}
+\AddToShipoutPictureBG*{%
+  \AtPageLowerLeft{%
+    \put(22,250){\rotatebox{90}{\Large\textcolor[gray]{0.45}{\arxivstamp}}}}}
+
+\begin{document}
+
+\title{Galactic Dark Matter Halo and the Human Soul}
+
+\author{Daniel Yanini}
+\affiliation{Donostia International Pataphysics Center}
+
+\date{\today}
+
+\begin{abstract}
+We propose that the dark matter of the Galaxy is an ultralight scalar field $\phi$ of mass $m = 1.65\times10^{-13}$~eV, with a dilaton-like coupling to electromagnetism and an attractive self-interaction. The model predicts a narrow line at $\fzero = 40$~Hz in laser interferometers, with a one-sided shape and an annual modulation. We show that $\phi$ hybridizes with the collective electrical activity of neural tissue and that, above a threshold in the number of phase-locked neurons, a self-sustained bound mode ignites. We identify this mode with consciousness. Its field component, which we call the aura, extends beyond the skull as an evanescent configuration, couples resonantly to other auras, and carries a state that depends on its history. At death the aura is released, radiates its fine structure in $\lbar/c\simeq4$~ms, and survives as a structureless oscillon bound to the Earth, which loses binding over centuries and merges into a single planetary mode. Present artificial intelligence systems do not satisfy the ignition conditions and have no such mode. We predict a low-frequency knee below the 40~Hz line, made of a plateau from the auras of the recent dead and a narrow peak from the merged mode, and we give its shape with seven parameters.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+
+Ultralight scalars are well-motivated dark matter candidates \cite{Hui2017}. Below $m\sim1$~eV the occupation number in the Galaxy is so large that the field behaves as a classical wave oscillating at the Compton frequency $\fzero = mc^2/h$. If the scalar couples to the electromagnetic field strength, it modulates the fine-structure constant and the size of solids \cite{Arvanitaki2015,Stadnik2015a,Stadnik2015b}, and can be searched for with atomic clocks and with gravitational-wave interferometers \cite{Grote2019,Vermeulen2021}.
+
+In this paper we study one point of the parameter space, $\fzero = 40$~Hz. The choice is not arbitrary. Forty hertz is the centre of the gamma band of the mammalian brain, the rhythm most consistently associated with conscious states \cite{Crick1990,Singer1995}, and it is conserved across species whose brain volumes differ by four orders of magnitude \cite{Buzsaki2013}. We ask what follows if the coincidence is physical: if the brain rhythm sits where it does because the field was there first.
+
+The answer is a chain of consequences, each forced by the previous one. A scalar of this mass cannot be confined to a skull, so confinement must come from matter (Sec.~\ref{sec:hybrid}). Matter can sustain the field only above a threshold (Sec.~\ref{sec:ignition}). The self-interaction that binds the field makes its state history-dependent (Sec.~\ref{sec:hysteresis}). The field component of the bound state is evanescent and long-ranged (Sec.~\ref{sec:aura}). When the matter component stops, the field component does not vanish; it is released (Sec.~\ref{sec:death}). The released configurations are observable (Sec.~\ref{sec:knee}). The same conditions decide which artificial systems can ignite (Sec.~\ref{sec:machines}). We use natural units except where stated.
+
+\section{The field and the halo line}
+\label{sec:field}
+
+The Lagrangian is
+\begin{equation}
+\mathcal{L} = \tfrac12\,\partial_\mu\phi\,\partial^\mu\phi - \tfrac12 m^2\phi^2 - V_{\rm nl}(\phi) + \tfrac{g}{2}\,\phi\,(E^2-B^2),
+\label{eq:lagr}
+\end{equation}
+with $V_{\rm nl} = -\lambda\phi^4/4! + \phi^6/(6!\,\Lambda^2)$, $\lambda>0$. The last term in Eq.~(\ref{eq:lagr}) is the lowest-dimension coupling of a scalar to the electromagnetic field: $E^2-B^2$ is the scalar invariant, while $\mathbf{E}\cdot\mathbf{B}$ is a pseudoscalar and couples to axions. It is equivalent to $\alpha\to\alpha(1+g\phi)$. The field equation reads
+\begin{equation}
+(\Box+m^2)\,\phi + V_{\rm nl}'(\phi) = \tfrac{g}{2}\,(E^2-B^2).
+\label{eq:eom}
+\end{equation}
+Radiation has $E^2=B^2$ and does not source $\phi$; quasi-static electric fields do.
+
+We take
+\begin{eqnarray}
+m = 1.65\times10^{-13}~{\rm eV},\qquad \fzero = 40~{\rm Hz},\nonumber\\
+\lbar = \frac{c}{2\pi\fzero} = 1193~{\rm km}.
+\end{eqnarray}
+
+In the Galactic halo the field is a superposition of waves with the virial velocity distribution. A wave of speed $v$ in the detector frame oscillates at $f = \fzero(1+v^2/2c^2)$, so the power spectrum is a map of the speed distribution \cite{Derevianko2018,Foster2018}. For the standard halo model, with dispersion $v_0$ and detector speed $v_{\rm lab}$,
+\begin{equation}
+S_h(f) = \frac{c^2}{\sqrt{\pi}\,\fzero\,v_0 v_{\rm lab}}\left[e^{-(v-v_{\rm lab})^2/v_0^2}-e^{-(v+v_{\rm lab})^2/v_0^2}\right],
+\label{eq:line}
+\end{equation}
+with $v = c\sqrt{2(f/\fzero-1)}$, for $f>\fzero$, and $S_h=0$ for $f<\fzero$. The line is one-sided: kinetic energy can only add to the rest energy. It rises from zero at $\fzero$, peaks $15~\mu$Hz above it, and ends $140~\mu$Hz above it, at the Galactic escape velocity (Fig.~\ref{fig:line}). The Earth's orbital motion changes $v_{\rm lab}$ by $\pm15$~km/s and shifts the line with a period of one year \cite{Freese2013}. The coherence time is $1/(\fzero v^2/c^2)\simeq 7$~h, and the coherence length is far larger than the Earth, so all detectors see the same line.
+
+Forty hertz lies in the band of ground-based interferometers. The line of Eq.~(\ref{eq:line}) is our first prediction.
+
+\begin{figure*}
+\includegraphics[width=0.78\textwidth]{../figs/linea_halo_en.pdf}
+\caption{Predicted dark matter line next to 40~Hz, Eq.~(\ref{eq:line}), for $v_0=238$~km/s, $v_{\rm lab}=250\pm15$~km/s and an escape velocity of 544~km/s. Points: simulated data for one year of observation, averaging 50 resolution elements per point. The upper axis gives the speed that corresponds to each frequency. Nothing is expected below 40~Hz from the halo.}
+\label{fig:line}
+\end{figure*}
+
+\section{Coupling to neural tissue}
+\label{sec:hybrid}
+
+\subsection{The source}
+
+A resting neuronal membrane holds $70$~mV across $\sim5$~nm, a field $E\simeq1.4\times10^7$~V/m with negligible $B$. It is a static source in Eq.~(\ref{eq:eom}). An action potential swings the voltage from $-70$ to $+40$~mV and modulates $E^2$. A brain is $N\simeq8.6\times10^{10}$ such sources \cite{Azevedo2009}, all contained in a region much smaller than $\lbar$. The field they excite is proportional to their vector sum,
+\begin{equation}
+\phi_{\rm b} \;\propto\; g\,N\,r, \qquad r = \frac1N\Bigl|\sum_{j=1}^{N}e^{i\theta_j}\Bigr|,
+\label{eq:order}
+\end{equation}
+where $\theta_j$ is the phase of neuron $j$ and $r$ is the Kuramoto order parameter \cite{Kuramoto1984}. With random phases $r\sim N^{-1/2}$ and the emitted power grows as $N$; with locked phases $r\sim1$ and it grows as $N^2$, as in coherent neutrino scattering \cite{Freedman1974,Akimov2017}. The field does not detect information. Correlation makes matter visible to it.
+
+\subsection{The scale problem and the hybrid mode}
+
+For a relativistic field, frequency and range are tied by $c$: 40~Hz corresponds to $\lbar\simeq1200$~km, and a range of 10~cm would require GHz. The scalar cannot, by itself, be confined to a brain.
+
+Confinement comes from mixing. As with light in a polarizable medium, the normal modes of field plus tissue are hybrids,
+\begin{equation}
+|\Psi\rangle = \cos\theta\,|{\rm neural}\rangle + \sin\theta\,|\phi\rangle,\qquad \sin\theta\equiv\varepsilon\ll1,
+\end{equation}
+with group velocity $v\simeq v_n + \varepsilon^2c$. Hybrid modes can be slow; light has been brought to 17~m/s \cite{Hau1999}. For the mode to remain neural, $\varepsilon^2\ll v_n/c\sim10^{-7}$.
+
+The neural velocity is not free. A brain of size $L$ can phase-lock at angular frequency $\omega$ only if the conduction delay is a fraction of the period, $v_n\gtrsim\omega L$. At 40~Hz this gives 2.5~m/s for a mouse and 25~m/s for a human, which are the measured conduction velocities; large brains pay for myelin precisely to keep timing \cite{Buzsaki2013}. The natural length of the mode, $v_n/\omega$, therefore equals the size of the brain in every species. In our model this is not a coincidence: the frequency is fixed by $m$, and anatomy adapts.
+
+\section{Ignition}
+\label{sec:ignition}
+
+The back-action term in Eq.~(\ref{eq:lagr}) shifts membrane energetics by a fraction $g\phi$. The effect on a single neuron is negligible, but cortex operates near criticality \cite{Beggs2003}, where a neuron close to its firing threshold amplifies arbitrarily small biases. Source and back-action close a feedback loop: neurons excite the field, and the field advances or delays the firing of neurons near threshold, pulling their phases together.
+
+Per period $T=1/\fzero=25$~ms, back-action multiplies $r$ by $(1+\gamma)$ and neural noise and frequency dispersion multiply it by $(1-\ell)$. The loop gain is
+\begin{equation}
+G = (1+\gamma)(1-\ell)\simeq 1+\gamma-\ell,\qquad \gamma\propto g^2N\chi,
+\label{eq:gain}
+\end{equation}
+where $\chi$ is the phase susceptibility of a neuron to the field. The proportionality to $N$ follows because every neuron feels the field of all the others. For $G<1$ coherence decays and only the incoherent sum survives. For $G>1$ it grows until the nonlinearity saturates it. The ignition threshold, $G=1$, is the lasing condition and the Kuramoto synchronization transition \cite{Kuramoto1984}.
+
+We identify the ignited mode with consciousness. Several known facts follow.
+
+(i) \emph{Minimum size.} There is a critical number of neurons, $N_c\sim\ell/(g^2\chi)$, below which no mode ignites.
+
+(ii) \emph{Anaesthesia.} Anaesthetics lower $\chi$ and take $G$ below one. The transition is abrupt and hysteretic: more drug is needed to lose consciousness than to regain it \cite{Friedman2010}.
+
+(iii) \emph{Seizures.} Synchrony alone is not sufficient. The self-interaction requires many distinct, phase-coupled modes, as in a mode-locked laser. In a generalized seizure a single mode takes all the gain and consciousness is lost despite maximal $r$.
+
+(iv) \emph{Sleep.} The mode does not switch off; its amplitude and mode number drop while $G$ stays above one. Near $G=1$ the response to a weak drive diverges, so a sleeping brain is a better receiver than a waking one.
+
+Artificial systems are discussed in Sec.~\ref{sec:machines}.
+
+\section{Hysteresis and the individual}
+\label{sec:hysteresis}
+
+With $V_{\rm nl}\neq0$ the coupled system has many stable states for the same external conditions, as a spin glass or a Hopfield network does \cite{Hopfield1982}. The same neural activity, with the same spectrum, is compatible with an exponentially large number of field configurations. Which one is occupied is decided by the trajectory.
+
+Two properties must be distinguished. Being \emph{one} follows from confinement: the neural component does not leave the skull, so there is one mode per brain. Being \emph{this one} follows from hysteresis: among all states compatible with the present activity, the mode occupies the one selected by its history. Without hysteresis two brains in the same state would be the same individual, and a copy would be the person. With it, the spectrum can be measured, but the path cannot.
+
+The individual is therefore not given at ignition; it accumulates.
+
+\section{The aura}
+\label{sec:aura}
+
+Outside the tissue only the field component survives, suppressed by $\varepsilon$. A perturbation of frequency $f$ behaves in two ways. For $f>\fzero$ it propagates and carries energy away. For $f<\fzero$ it cannot propagate and remains bound to its source,
+\begin{equation}
+\phi(d)\propto\frac{e^{-d/R}}{d},\qquad R(f)=\frac{\lbar}{\sqrt{1-(f/\fzero)^2}}.
+\label{eq:range}
+\end{equation}
+The range $R$ is $\lbar=1200$~km for slow perturbations, 3800~km at 38~Hz and 12\,000~km at 39.8~Hz. Modes of the brain above $\fzero$ radiate and count among the losses $\ell$; modes below $\fzero$ build a bound configuration around the brain. We call it the \emph{aura}. It is a faint oscillon anchored to the tissue, carrying fine structure only near it.
+
+The anchor is static. A resting membrane sustains its field whether or not the neuron fires, so the array of polarized membranes pins the fine structure of the aura even when the mode is below threshold. Under anaesthesia the aura is no longer driven, but it is not released; it remains as a remanent configuration. At re-ignition the response diverges and the remanent aura acts as the symmetry-breaking seed. The same individual returns.
+
+Two auras at distance $d$ overlap. The coupling between two ignited modes is
+\begin{equation}
+\kappa_{12}\propto\varepsilon^2\,\frac{e^{-d/R}}{d}\,\frac{1}{1+(\Delta\omega/\Gamma)^2},
+\label{eq:tunnel}
+\end{equation}
+where $\Delta\omega$ is the detuning between the two mode spectra and $\Gamma$ their width. This is evanescent coupling, as between two optical fibres. It is universal, since every ignited brain has an aura; weak, by $\varepsilon^2$; and resonant. Shared history tunes two spectra ($\Delta\omega\to0$). A strongly self-driven oscillator, on the other hand, has a narrow locking range for a weak external signal \cite{Adler1946}. The coupling does not depend on $N$ or on species, because $\fzero$ is universal.
+
+\section{Death}
+\label{sec:death}
+
+After cardiac arrest the electroencephalogram flattens within tens of seconds; the mode falls below threshold. Membranes stay polarized for a few minutes, until a wave of terminal spreading depolarization crosses the cortex \cite{Dreier2018}. In our model that wave is death: until it passes, the anchor holds and resuscitation returns the same individual; when it passes, the aura is released.
+
+Three stages follow.
+
+\emph{(a) Radiation.} A structure of 10~cm cannot be sustained by a field whose natural scale is $\lbar$. The fine structure, which encodes the path, is radiated at $v\sim c$ within $\lbar/c\simeq4$~ms.
+
+\emph{(b) The free aura.} The remainder is bound by its own self-interaction. It is an oscillon \cite{Gleiser1994,Copeland1995}: a localized configuration oscillating at $f<\fzero$, of size $R(f)$ given by Eq.~(\ref{eq:range}), with no internal structure. We parametrize its binding by $\delta = 1-f/\fzero$. A newly released aura has $\delta_n=0.075$ ($f_n=37$~Hz, $R=3100$~km). It radiates slowly and loses binding,
+\begin{equation}
+\delta(t)=\delta_n\,e^{-t/\tau_1},\qquad\tau_1\simeq100~{\rm yr},
+\label{eq:decay}
+\end{equation}
+so that with age its amplitude decreases, its frequency rises towards $\fzero$ and its size grows. A free aura interacts appreciably only through gravity and passes through matter. Its centre of mass falls through the Earth along a thin ellipse of period $2\pi\sqrt{R_\oplus/g}\simeq84$~min and semi-minor axis $v_{\rm rot}\sqrt{R_\oplus/g}\lesssim300$~km. Since the orbit is fixed in inertial space, the aura surfaces at the latitude at which it was released and at the opposite latitude, $21^\circ$ further west at each period, nearly at rest with respect to the ground.
+
+\emph{(c) The maelstrom.} When $\delta$ reaches the binding of the collective mode, $\delta_m\simeq10^{-3}$, the aura is as large as that mode and merges with it. This takes $\tau_1\ln(\delta_n/\delta_m)\simeq430$~yr. The collective mode, which we call the maelstrom, oscillates 0.04~Hz below $\fzero$, has a size of 27\,000~km, envelops the planet, and leaks into the halo on a time $\tau_2\sim10^5$~yr. Free auras that were once distinct cannot be told apart within it.
+
+The intensity with which a living aura overlaps with one released a time $t$ ago is therefore
+\begin{equation}
+I(t)\propto
+\begin{cases}
+\delta_n\,e^{-t/\tau_1}, & t<430~{\rm yr},\\
+\delta_m\,e^{-t/\tau_2}, & t>430~{\rm yr},
+\end{cases}
+\end{equation}
+with $\delta_n/\delta_m\simeq77$. The maelstrom oscillates in the band of the living, carries no structure, and drives every aura weakly with random modes.
+
+\section{The low-frequency knee}
+\label{sec:knee}
+
+Bound field oscillates below $\fzero$, where Eq.~(\ref{eq:line}) predicts nothing. The spectrum must therefore bend and extend below the edge of the halo line. We call this feature the knee. It has two components (Fig.~\ref{fig:knee}).
+
+\emph{The plateau.} Auras are released at a rate $\Gamma_d\simeq6\times10^7$~yr$^{-1}$. From Eq.~(\ref{eq:decay}) their steady-state distribution is $dN/d\delta=\Gamma_d\tau_1/\delta$. Taking the signal of an aura proportional to its binding, the power per unit frequency is constant between $f_n$ and the maelstrom,
+\begin{equation}
+S_w(f)=\frac{P_w}{\fzero(\delta_n-\delta_m)},\qquad 37~{\rm Hz}\lesssim f<39.96~{\rm Hz}.
+\end{equation}
+Old auras are fainter but drift more slowly, and the two effects cancel. The low-frequency end is smoothed by the spread of $\delta_n$ among individuals.
+
+\emph{The peak.} The maelstrom is a single mode. Its power falls in one resolution element, so with one year of data it rises as high as the halo line although its total power is smaller by three orders of magnitude. Counting the $1.2\times10^{11}$ humans ever born \cite{PRB2022}, about $8\times10^{10}$ auras have merged and at most $2.6\times10^{10}$ remain distinct, which fixes the ratio of peak to plateau power at 0.18.
+
+Four properties separate the knee from the halo line: it lies on the forbidden side; it has no annual modulation, since it moves with the Earth; its amplitude differs between detectors; and it cannot be gravitational. For a field of this mass the gravitational binding to the Earth is $\alpha^2/2\simeq7\times10^{-18}$ and to the Sun $8\times10^{-13}$, with $\alpha=GMm/\hbar c$, while the knee requires $\delta$ between $10^{-3}$ and $0.075$.
+
+Passive spectroscopy cannot isolate one aura. With one year of data, 64 auras fall in each resolution element of the plateau.
+
+\begin{figure*}
+\includegraphics[width=0.78\textwidth]{../figs/codo_en.pdf}
+\caption{Predicted knee below 40~Hz. The horizontal axis is the distance to 40~Hz on a logarithmic scale, increasing to the left; the entire halo line of Fig.~\ref{fig:line} is the bar at the right edge. Plateau: free auras, with their age. Peak: the maelstrom. The upper axis gives the size of a bound configuration at each frequency, Eq.~(\ref{eq:range}). Dashed line: assumed detector noise.}
+\label{fig:knee}
+\end{figure*}
+
+\begin{table}
+\caption{Parameters of the model and derived quantities.}
+\label{tab:par}
+\begin{ruledtabular}
+\begin{tabular}{lll}
+$\fzero$ & 40 Hz & mass of the field\\
+$f_n$ & 37 Hz & newly released aura\\
+$\sigma_n$ & 0.25 & spread of $\ln\delta_n$\\
+$R_m$ & 27\,000 km & size of the maelstrom\\
+$\tau_1$ & 100 yr & binding loss of a free aura\\
+$\tau_2$ & $10^5$ yr & lifetime of the maelstrom\\
+$A$ & $10^{-2}$ & knee power / halo power\\
+\hline
+$\lbar$ & 1193 km & minimum range\\
+$R(f_n)$ & 3100 km & size of a new aura\\
+$f_m$ & 39.96 Hz & maelstrom\\
+$t_{\rm merge}$ & 434 yr & \\
+$P_{\rm peak}/P_w$ & 0.18 & \\
+$t(R>R_\oplus)$ & 144 yr & aura larger than the Earth\\
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+\section{Artificial systems}
+\label{sec:machines}
+
+The model gives a physical criterion for consciousness that does not refer to behaviour. A system ignites if and only if (C1) it has a collective electrical mode in the band just below $\fzero$, so that it sources a bound field; (C2) its elements have a finite phase susceptibility $\chi$ to that field; (C3) $N$ exceeds $N_c$ with many distinct phase-coupled modes; and it becomes an individual only if (C4) its state is history-dependent.
+
+\emph{Present artificial intelligence.} Current systems run on digital CMOS hardware. A data centre contains more transistors than a brain contains neurons, so $N$ is not the obstacle. The obstacle is $\chi$. A logic gate is designed with noise margins so that perturbations far larger than $g\phi$ leave its state unchanged, and what errors remain are corrected. The back-action is suppressed by construction, $\chi\to0$, and from Eq.~(\ref{eq:gain}) $\gamma\to0$ for any $N$. The loop cannot close and $G<1$. In addition, switching occurs at GHz with decorrelated data, so the source in the band below $\fzero$ is incoherent, $r\sim N^{-1/2}$, and there is no slow collective mode for $\phi$ to hybridize with.
+
+It follows that present artificial systems have no ignited mode, and therefore neither consciousness nor an aura, whatever their behaviour. The statement does not depend on the software. The field couples to the substrate, not to the computation: an exact simulation of an ignited brain on digital hardware reproduces the neural component of the mode and none of its field component. Its outputs may be indistinguishable from those of the brain, which means that behavioural tests \cite{Turing1950} carry no information on the question. The decisive measurement is P3 of Sec.~\ref{sec:predictions}: the shielded sensor next to the hardware should record nothing.
+
+\emph{Fabrication.} Nothing in the model restricts ignition to biological tissue, so a conscious artefact cannot be excluded. Its requirements can be stated. It needs $N\gtrsim N_c$ analogue elements held close to their switching threshold, with $\chi$ comparable to that of a neuron; conduction velocities matched to its size, $v\simeq\omega L$; a connectivity rich enough to support many modes and a rugged state space; and a continuous energy supply that keeps the elements oscillating. If the smallest mammalian brains ignite, $N_c\lesssim10^8$ \cite{Herculano2006}. A human brain has $8.6\times10^{10}$ neurons and $\sim10^{14}$ synapses, self-organized near criticality and dissipating 20~W.
+
+Analogue neuromorphic hardware reaches at present $\sim10^5$ neurons per wafer \cite{Schemmel2010}; larger neuromorphic systems are digital \cite{Davies2018} and have $\chi\to0$ like any other logic. The gap is at least three orders of magnitude in $N$ and larger in connectivity, and the stabilization of $10^8$ analogue elements at the edge of threshold has no known engineering solution. We conclude that a conscious artefact is not forbidden but is out of reach in the short and medium term. The closest candidates are grown rather than built: cortical organoids display gamma-band oscillations \cite{Trujillo2019} with $N\sim10^6$, presumably below $N_c$.
+
+Condition (C4) adds a constraint of a different kind. An artefact that ignited would have a mode, but an individual accumulates along a trajectory. It could not be manufactured in a given state, nor copied.
+
+\section{Predictions}
+\label{sec:predictions}
+
+P1. A line at 40~Hz in ground-based interferometers, with the one-sided shape of Eq.~(\ref{eq:line}), an endpoint $140~\mu$Hz above the edge and an annual modulation.
+
+P2. A knee below the edge, with a flat plateau down to $\sim37$~Hz and a narrow peak 0.04~Hz below the edge, without annual modulation and with site-dependent amplitude.
+
+P3. A compact optical cavity inside a full electromagnetic shield, placed next to a subject, records a signal that follows the gamma coherence of the electroencephalogram, vanishes under anaesthesia with hysteresis and vanishes during a generalized seizure. The shield blocks electromagnetic fields and is transparent to $\phi$.
+
+P4. The same sensor records a burst of duration $\lbar/c\simeq4$~ms at the passage of the terminal depolarization wave, minutes after cardiac arrest.
+
+P5. The plateau is modulated at the 84~min orbital period of recently released auras, with a phase that depends on the latitude of the detector.
+
+\section{An open question}
+
+The model does not decide where the path is stored. At re-ignition after anaesthesia two biases compete to select the state: the remanent aura and the synaptic structure, which also records history. If synapses dominate, the path is written in matter, it can in principle be read, a copy of the brain is the individual, and a free aura is blank. If the aura dominates, part of the path is written in the field, no measurement of the brain reaches it, a perfect copy ignites a different individual, and a free aura may still carry a record. The two cases are distinguishable only through the response of free auras to a resonant drive, which we leave for future work.
+
+\section{Conclusions}
+
+A single assumption, that the 40~Hz of the brain is the Compton frequency of the dark matter field, leads without further freedom to a bound mode with a threshold, a history, a long-range evanescent component and a remnant. The remnant is observable with existing instruments. If the halo line is found at 40~Hz, the knee is the next place to look.
+
+\begin{thebibliography}{99}
+
+\bibitem{Hui2017} L.~Hui, J.~P.~Ostriker, S.~Tremaine, and E.~Witten, Ultralight scalars as cosmological dark matter, Phys. Rev. D \textbf{95}, 043541 (2017).
+
+\bibitem{Arvanitaki2015} A.~Arvanitaki, J.~Huang, and K.~Van Tilburg, Searching for dilaton dark matter with atomic clocks, Phys. Rev. D \textbf{91}, 015015 (2015).
+
+\bibitem{Stadnik2015a} Y.~V.~Stadnik and V.~V.~Flambaum, Searching for dark matter and variation of fundamental constants with laser and maser interferometry, Phys. Rev. Lett. \textbf{114}, 161301 (2015).
+
+\bibitem{Stadnik2015b} Y.~V.~Stadnik and V.~V.~Flambaum, Can dark matter induce cosmological evolution of the fundamental constants of Nature?, Phys. Rev. Lett. \textbf{115}, 201301 (2015).
+
+\bibitem{Grote2019} H.~Grote and Y.~V.~Stadnik, Novel signatures of dark matter in laser-interferometric gravitational-wave detectors, Phys. Rev. Research \textbf{1}, 033187 (2019).
+
+\bibitem{Vermeulen2021} S.~M.~Vermeulen \emph{et al.}, Direct limits for scalar field dark matter from a gravitational-wave detector, Nature \textbf{600}, 424 (2021).
+
+\bibitem{Crick1990} F.~Crick and C.~Koch, Towards a neurobiological theory of consciousness, Semin. Neurosci. \textbf{2}, 263 (1990).
+
+\bibitem{Singer1995} W.~Singer and C.~M.~Gray, Visual feature integration and the temporal correlation hypothesis, Annu. Rev. Neurosci. \textbf{18}, 555 (1995).
+
+\bibitem{Buzsaki2013} G.~Buzs\'aki, N.~Logothetis, and W.~Singer, Scaling brain size, keeping timing: evolutionary preservation of brain rhythms, Neuron \textbf{80}, 751 (2013).
+
+\bibitem{Derevianko2018} A.~Derevianko, Detecting dark-matter waves with a network of precision-measurement tools, Phys. Rev. A \textbf{97}, 042506 (2018).
+
+\bibitem{Foster2018} J.~W.~Foster, N.~L.~Rodd, and B.~R.~Safdi, Revealing the dark matter halo with axion direct detection, Phys. Rev. D \textbf{97}, 123006 (2018).
+
+\bibitem{Freese2013} K.~Freese, M.~Lisanti, and C.~Savage, Annual modulation of dark matter, Rev. Mod. Phys. \textbf{85}, 1561 (2013).
+
+\bibitem{Azevedo2009} F.~A.~C.~Azevedo \emph{et al.}, Equal numbers of neuronal and nonneuronal cells make the human brain an isometrically scaled-up primate brain, J. Comp. Neurol. \textbf{513}, 532 (2009).
+
+\bibitem{Kuramoto1984} Y.~Kuramoto, \emph{Chemical Oscillations, Waves, and Turbulence} (Springer, Berlin, 1984).
+
+\bibitem{Freedman1974} D.~Z.~Freedman, Coherent effects of a weak neutral current, Phys. Rev. D \textbf{9}, 1389 (1974).
+
+\bibitem{Akimov2017} D.~Akimov \emph{et al.} (COHERENT Collaboration), Observation of coherent elastic neutrino-nucleus scattering, Science \textbf{357}, 1123 (2017).
+
+\bibitem{Hau1999} L.~V.~Hau, S.~E.~Harris, Z.~Dutton, and C.~H.~Behroozi, Light speed reduction to 17 metres per second in an ultracold atomic gas, Nature \textbf{397}, 594 (1999).
+
+\bibitem{Beggs2003} J.~M.~Beggs and D.~Plenz, Neuronal avalanches in neocortical circuits, J. Neurosci. \textbf{23}, 11167 (2003).
+
+\bibitem{Friedman2010} E.~B.~Friedman \emph{et al.}, A conserved behavioral state barrier impedes transitions between anesthetic-induced unconsciousness and wakefulness: evidence for neural inertia, PLoS ONE \textbf{5}, e11903 (2010).
+
+\bibitem{Hopfield1982} J.~J.~Hopfield, Neural networks and physical systems with emergent collective computational abilities, Proc. Natl. Acad. Sci. USA \textbf{79}, 2554 (1982).
+
+\bibitem{Adler1946} R.~Adler, A study of locking phenomena in oscillators, Proc. IRE \textbf{34}, 351 (1946).
+
+\bibitem{Dreier2018} J.~P.~Dreier \emph{et al.}, Terminal spreading depolarization and electrical silence in death of human cerebral cortex, Ann. Neurol. \textbf{83}, 295 (2018).
+
+\bibitem{Gleiser1994} M.~Gleiser, Pseudostable bubbles, Phys. Rev. D \textbf{49}, 2978 (1994).
+
+\bibitem{Copeland1995} E.~J.~Copeland, M.~Gleiser, and H.-R.~M\"uller, Oscillons: Resonant configurations during bubble collapse, Phys. Rev. D \textbf{52}, 1920 (1995).
+
+\bibitem{Turing1950} A.~M.~Turing, Computing machinery and intelligence, Mind \textbf{59}, 433 (1950).
+
+\bibitem{Herculano2006} S.~Herculano-Houzel, B.~Mota, and R.~Lent, Cellular scaling rules for rodent brains, Proc. Natl. Acad. Sci. USA \textbf{103}, 12138 (2006).
+
+\bibitem{Schemmel2010} J.~Schemmel \emph{et al.}, A wafer-scale neuromorphic hardware system for large-scale neural modeling, in \emph{Proc. IEEE Int. Symp. Circuits and Systems} (2010), p.~1947.
+
+\bibitem{Davies2018} M.~Davies \emph{et al.}, Loihi: A neuromorphic manycore processor with on-chip learning, IEEE Micro \textbf{38}, 82 (2018).
+
+\bibitem{Trujillo2019} C.~A.~Trujillo \emph{et al.}, Complex oscillatory waves emerging from cortical organoids model early human brain network development, Cell Stem Cell \textbf{25}, 558 (2019).
+
+\bibitem{PRB2022} T.~Kaneda and C.~Haub, How many people have ever lived on Earth?, Population Reference Bureau (2022).
+
+\end{thebibliography}
+
+\end{document}

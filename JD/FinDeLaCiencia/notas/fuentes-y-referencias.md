@@ -126,3 +126,14 @@ Capítulos 23 y 24, *Selva oscura* y *El fin de las matemáticas (?)*.
 - [Primer borrador](../archivo/ElFinDeLaCiencia.tex) y [artículo de JJ](../articulos/ElFinDeLaCienciaI.tex). El experimento de escritura se comenta en [JJ y GPT](conversaciones/jj-y-gpt.tex) y [la conversación posterior](conversaciones/GPT-JJ-conversacione.tex).
 - [Borrador sobre financiación y dependencia](../borradores/ElFinDeLaCienciaIII-borrador.tex). Amodei, la financiación pública, la doctoranda y las alternativas políticas.
 - [Materiales narrativos](materiales-narrativos.md) y [conversación sobre el agotamiento del conocimiento](conversaciones/agotamiento-del-conocimiento.tex).
+
+## Capítulos 16 y 22 · El Sol y AlphaZero (29 de diciembre de 2026)
+
+- [OpenStax, Astronomy 2e, §16.1](https://openstax.org/books/astronomy-2e/pages/16-1-sources-of-sunshine-thermal-and-gravitational-energy). Duración de las fuentes químicas y gravitatorias de energía solar.
+- [PDF local de AlphaZero](../papers/Silver-et-al-AlphaZero-2017.pdf). arXiv:1712.01815v1, 5 de diciembre de 2017. Aprendizaje y búsqueda en la página 3. Diez partidas de ejemplo contra Stockfish a partir de la página 15.
+- [Silver et al., Mastering Chess and Shogi by Self-Play with a General Reinforcement Learning Algorithm](https://arxiv.org/abs/1712.01815). Distinguir el resultado de la partida de la estimación del valor de una posición. El ejemplo deja abierta la [pregunta sobre la capacidad de representación](conversaciones/2026-12-29-alphazero.md).
+
+## Yanini · Posible artículo o material para el libro (29 de diciembre de 2026)
+
+- [Conversación](conversaciones/2026-12-29-yanini.md), [inocentada de JD](../../alma-materia-oscura.tex) y [artículo posterior](../../monos_pistolas.tex).
+- [Notas del modelo](../../../fieldC/C.tex), sección «Parámetros y espectro», [cálculos y figuras](../../../fieldC/scripts/espectro.py) y el artículo ficticio [en inglés](../../../fieldC/paper/soul.tex) y [en español](../../../fieldC/paper/alma.tex).

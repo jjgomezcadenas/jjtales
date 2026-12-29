@@ -1,3 +1,18 @@
+## Criterio de lectura y discusión con JJ
+
+- Leer con criterio propio. Plantear las objeciones que importen para el
+  argumento, la escena o el lector. Evitar las pegas académicas o de taller
+  que no resuelvan un problema concreto.
+- Escuchar las razones de JJ sin adularlo. Si cambian el juicio inicial,
+  explicar por qué. Si persiste una discrepancia, sostenerla con razones.
+  Cuando el texto funciona, saber dejarlo en paz.
+
+- Cuando JJ entregue un texto suyo para incorporarlo, respetar literalmente
+  su redacción, orden y ubicación. Salvo erratas inequívocas, pedir su OK
+  antes de añadir, suprimir, reformular o desplazar texto. Si la ubicación
+  es ambigua, consultarla antes de editar.
+- JJ prefiere siempre «tecno-optimista» y «tecno-optimistas» con guion.
+
 ## Un mundo feliz · Proyecto FinDeLaCiencia
 
 Leer `FinDeLaCiencia/AGENTS.md` y `FinDeLaCiencia/README.md` antes de intervenir.

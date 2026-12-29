@@ -123,6 +123,10 @@ a comprender el mundo? La parábola explora esas preguntas.
   y efectos en sus estudiantes.
 - [Materiales narrativos](notas/materiales-narrativos.md). Escenas, alternativas de ficción y propuestas para el cierre.
 - [Agotamiento del conocimiento](notas/conversaciones/agotamiento-del-conocimiento.tex). Conversación íntegra entre JJ y GPT.
+- [Escribir es comprender](notas/conversaciones/2026-12-29-escribir-es-comprender.md) · 29 de diciembre de 2026. Capítulo 22. Escritura, debate y autoría.
+- [Cómo se fabricó la inocentada de Yanini](notas/conversaciones/2026-12-29-yanini.md) · 29 de diciembre de 2026. Posible artículo independiente o material para el libro.
+- [Silver y colaboradores, AlphaZero (2017)](papers/Silver-et-al-AlphaZero-2017.pdf). Posible capítulo o apéndice sobre el ajedrez, anotado en el capítulo 22 del plan privado. Incluye diez partidas contra Stockfish.
+- [AlphaZero y los desconocidos desconocidos](notas/conversaciones/2026-12-29-alphazero.md) · 29 de diciembre de 2026. Capítulos 16 y 22. ¿Qué puede representar un modelo si le faltan los conceptos en el lenguaje de entrenamiento?
 - [Claude Conjectures](notas/conversaciones/2026-12-22-claude-conjectures.md) · 22 de diciembre de 2026. Quién propone las preguntas, quién paga y qué regiones del espacio de fases quedan sin explorar.
 - [Voyager](notas/conversaciones/2026-12-22-voyager.md) · 22 de diciembre de 2026. La ventaja de llegar antes y la paradoja del poder del ciudadano frente al oligopolio.
 - [Las matemáticas después de la IA](notas/conversaciones/2026-12-22-matematicas.md) · 22 de diciembre de 2026. Capítulos 23 y 24, *Selva oscura* y *El fin de las matemáticas (?)*.

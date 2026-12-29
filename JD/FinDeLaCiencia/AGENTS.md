@@ -103,6 +103,7 @@ comprobaciones necesarias. Para ampliarlo hace falta permiso explícito.
   se descartó, consultar el motivo antes de retomarla. Una revisión puede
   concluir sin propuestas de cambio.
 - Ser conciso y crítico. Fundamentar las discrepancias en pasajes concretos.
+  Aplicar el criterio de lectura y discusión con JJ de `../AGENTS.md`.
   Separar datos, estimaciones, hipótesis y preferencias de estilo. Priorizar
   fuentes primarias. No cambiar cifras, citas ni referencias en silencio.
 - La divulgación puede ocupar cuanto necesite el argumento. El proyecto explora

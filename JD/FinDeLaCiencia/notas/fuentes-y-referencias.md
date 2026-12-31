@@ -122,7 +122,7 @@ Capítulos 23 y 24, *Selva oscura* y *El fin de las matemáticas (?)*.
 
 ## Textos de trabajo
 
-- [La IA y el retrato de Dorian Gray](../../IAEspejoDG.tex). La responsabilidad humana en *El dilema Turing*.
+- [La IA y el retrato de Dorian Gray](../../2026/IAEspejoDG.tex). La responsabilidad humana en *El dilema Turing*.
 - [Primer borrador](../archivo/ElFinDeLaCiencia.tex) y [artículo de JJ](../articulos/ElFinDeLaCienciaI.tex). El experimento de escritura se comenta en [JJ y GPT](conversaciones/jj-y-gpt.tex) y [la conversación posterior](conversaciones/GPT-JJ-conversacione.tex).
 - [Borrador sobre financiación y dependencia](../borradores/ElFinDeLaCienciaIII-borrador.tex). Amodei, la financiación pública, la doctoranda y las alternativas políticas.
 - [Materiales narrativos](materiales-narrativos.md) y [conversación sobre el agotamiento del conocimiento](conversaciones/agotamiento-del-conocimiento.tex).
@@ -135,5 +135,5 @@ Capítulos 23 y 24, *Selva oscura* y *El fin de las matemáticas (?)*.
 
 ## Yanini · Posible artículo o material para el libro (29 de diciembre de 2026)
 
-- [Conversación](conversaciones/2026-12-29-yanini.md), [inocentada de JD](../../alma-materia-oscura.tex) y [artículo posterior](../../monos_pistolas.tex).
+- [Conversación](conversaciones/2026-12-29-yanini.md), [inocentada de JD](../../2026/alma-materia-oscura.tex) y [artículo posterior](../../2026/monos_pistolas.tex).
 - [Notas del modelo](../../../fieldC/C.tex), sección «Parámetros y espectro», [cálculos y figuras](../../../fieldC/scripts/espectro.py) y el artículo ficticio [en inglés](../../../fieldC/paper/soul.tex) y [en español](../../../fieldC/paper/alma.tex).

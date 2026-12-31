@@ -12,7 +12,7 @@ solo requieren LaTeX y PDF. No hacer commit ni push sin orden expresa de JJ.
 - No precipitarse tras una pregunta u observación. Primero responder con los resultados y la evidencia; después formular una propuesta concreta y esperar el «OK» del autor antes de ejecutarla.
 - Una pregunta o sugerencia no autoriza por sí sola un cambio de alcance ni una modificación del corpus o de los scripts.
 
-Ensayos del autor (Juan José Gómez Cadenas) sobre IA y ciencia para *Jot Down*: `IAilusion.tex`, `IAEspejoDG.tex`, `neutrinos_teoremas.tex`. Leer los anteriores de la serie antes de revisar uno nuevo, para detectar autorrepeticiones.
+Ensayos del autor (Juan José Gómez Cadenas) sobre IA y ciencia para *Jot Down*: `2026/IAilusion.tex`, `2026/IAEspejoDG.tex`, `archivo/neutrinos_teoremas.tex`. Leer los anteriores de la serie antes de revisar uno nuevo, para detectar autorrepeticiones.
 
 ## Regla de oro: el texto es suyo
 

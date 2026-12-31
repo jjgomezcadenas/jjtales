@@ -2,7 +2,7 @@
 
 Copias de las versiones anteriores de los ensayos, además de su historia en git.
 
-## Paraíso perdido (versión vigente: `../ParaisoPerdido.tex`)
+## Paraíso perdido (versión vigente: `../2026/ParaisoPerdido.tex`)
 
 | Archivo | Commit | Fecha | Qué era |
 |---|---|---|---|
@@ -13,7 +13,7 @@ Copias de las versiones anteriores de los ensayos, además de su historia en git
 | `ParaisoPerdido_v4.tex` | 11ae312 | 2026-11-08 12:07 | nota de Pangram, impostores, «Además» |
 | `ParaisoPerdido_v5.tex` | d9b2584 | 2026-11-08 12:43 | retoques del autor: leve, armar/fabricar, nota de AlphaZero |
 
-## Dios no sabe simular el Universo (versión vigente: `../Universo2.tex`)
+## Dios no sabe simular el Universo (versión vigente: `../2026/Universo2.tex`)
 
 | Archivo | Commit | Fecha | Qué era |
 |---|---|---|---|

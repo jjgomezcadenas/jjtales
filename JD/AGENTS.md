@@ -13,6 +13,19 @@
   es ambigua, consultarla antes de editar.
 - JJ prefiere siempre «tecno-optimista» y «tecno-optimistas» con guion.
 
+## Organización de JD
+
+- Consultar el índice en `README.md`. Guardar cada artículo independiente en
+  la carpeta de su año, con el mismo nombre base para LaTeX, PDF y Word.
+  Mantener al día los enlaces del índice y abrir una carpeta al cambiar de año.
+- Guardar lecturas y textos ajenos en `referencias/`, y notas preparatorias,
+  originales y versiones anteriores en `archivo/`. Respetar la organización
+  propia de `Entrevistas/`, `FinDeLaCiencia/` y `Pangram/`.
+- Al comprobar la compilación, usar un directorio temporal para los auxiliares.
+  Al terminar la sesión, retirar solo los auxiliares LaTeX de los documentos
+  trabajados (.aux, .log, .out, .synctex.gz, .fls, .fdb_latexmk, .toc).
+  Conservar las fuentes, los PDF, los Word y los materiales originales.
+
 ## Un mundo feliz · Proyecto FinDeLaCiencia
 
 Leer `FinDeLaCiencia/AGENTS.md` y `FinDeLaCiencia/README.md` antes de intervenir.

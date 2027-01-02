@@ -23,6 +23,12 @@
 % Cada sección es un lugar y una fecha: \escena{Lugar, Mes, Año}
 \newcommand{\escena}[1]{\section*{#1}}
 
+% Cambio de escena dentro de la misma sección
+\newcommand{\corte}{%
+  \par\addvspace{.7\baselineskip}%
+  \noindent\makebox[\linewidth]{*\,*\,*}\par
+  \nopagebreak[4]\addvspace{.7\baselineskip}\nopagebreak[4]}
+
 % Cita de apertura: \cita{texto}{fuente}
 \newcommand{\cita}[2]{%
   \begin{flushright}
@@ -76,7 +82,7 @@ Se ahogan en atronador rugido.}{}
 
 Supe que era él antes de pulsar el botón aceptando la llamada de un número que no figuraba entre mis contactos. Normalmente habría dejado que el contestador automático se ocupara, más aún dado lo intempestivo de la hora, casi la una de la madrugada. O quizás fue ese detalle, precisamente, el que informó a mi subconsciente de que la persona que me llamaba conocía bien mis hábitos nocturnos.
 
----¿Javier?, soy Daniel. Perdona por llamar tan tarde.
+---¿Javier? Soy Daniel. Perdona por llamar tan tarde.
 
 Hacía tres años que no escuchaba esa voz, pero igualmente podrían haber sido trescientos. Sonaba remota, apagada, la voz de uno de aquellos espíritus que Daniel sabía invocar con gracia insuperable en las sesiones de espiritismo que tanto le divertía organizar doce años atrás, en su casa de Boston.
 
@@ -166,7 +172,7 @@ Daniel me guiñó un ojo.
 
 Celia y Cris eran una pareja de físicos teóricos, compañeros de Daniel. Su forma de vestir y el Porsche que aparcaron delante del apartamento daban cuenta de un estatus que hacían todo lo posible por disimular. Pamela, tan atractiva como me había anunciado mi amigo, trabajaba en el mismo instituto de enseñanza media de Eli. Era alta, tenía unos preciosos ojos verdes, hablaba por los codos y comía con apetito sobrehumano. 
 
-Durante la cena, Daniel y Eli fueron llevando la conversación hacia el tema del espiritismo, con el cuidado de quien pastorea un rebaño de ovejas hacia el establo. Celia y Cris parecían interesados, pero un poco a la defensiva. Pamela, en cambio, se tragó el anzuelo con la misma facilidad con que se zampó la tortilla de patatas que les habíamos preparado de aperitivo. Su entusiasmo, cuando Daniel propuso una sesión de güija, era tan grande que la parejita escéptica no se atrevió a protestar. A ninguno de ellos se le ocurrió pensar que yo era sacerdote, a pesar de que les había comentado que hacía mi tesis doctoral en teología en la Divinity School.  Supongo que asumieron que un cura católico no llevaba vaqueros, ni era capaz de voltear una tortilla, ni, mucho menos, de aprobar una sesión de espiritismo. 
+Durante la cena, Daniel y Eli fueron llevando la conversación hacia el tema del espiritismo, con el cuidado de quien pastorea un rebaño de ovejas hacia el establo. Celia y Cris parecían interesados, pero un poco a la defensiva. Pamela, en cambio, se tragó el anzuelo con la misma facilidad con que se zampó la tortilla de patatas que les habíamos preparado de aperitivo. Su entusiasmo, cuando Daniel propuso una sesión de güija, era tan grande que la parejita escéptica no se atrevió a protestar. A ninguno de ellos se le ocurrió pensar que yo era sacerdote, a pesar de que les había comentado que era \textit{junior fellow} de la Divinity School. Supongo que asumieron que un cura católico no llevaba vaqueros, ni era capaz de voltear una tortilla, ni, mucho menos, de aprobar una sesión de espiritismo. 
 
 Yo, por mi parte, no las tenía todas conmigo. Me constaba que Daniel y Eli tenían tanta fe en los espíritus como en los unicornios o los elfos y estaba convencido de que preparaban algún truco. A lo largo de la cena me di cuenta de que, como sacerdote ---como cristiano---, daba por sentada la existencia del alma, pero nunca había reflexionado mucho sobre lo que ocurría en el momento de la muerte. Dani me había acorralado unas cuantas veces con preguntas para las que no tenía respuesta, incluyendo la posibilidad de que la creencia en el alma implicara conceder la posibilidad de que existieran los espíritus.
 
@@ -182,7 +188,7 @@ Observé los rostros que me rodeaban. Eli representaba a la perfección el papel
 
 <<\emph{¿Mi meéz lehatíl safék benojejutí?}>> 
 
-La voz, cavernosa, rotunda, parecía surgir de la garganta de Eli, cuya cabeza había caído de lado. Tenía los ojos abiertos y casi en blanco, la boca entreabierta, parecía haberse desvanecido y sus labios no se movieron.  Pamela, valerosamente, se apresuró a enderezarla. Celia dejó escapar un pequeño grito de susto. Cris hizo ademán de levantarse de la mesa, pero se contuvo a tiempo, quizás para no mostrar que estaba tan asustado como su novia. 
+La voz, cavernosa, rotunda, parecía surgir de la garganta de Eli, cuya cabeza había caído de lado. Tenía los ojos abiertos y casi en blanco, la boca entreabierta, parecía haberse desvanecido y sus labios no se movieron. Pamela, valerosamente, se apresuró a enderezarla. Celia dejó escapar un pequeño grito de susto. Cris hizo ademán de levantarse de la mesa, pero se contuvo a tiempo, quizás para no mostrar que estaba tan asustado como su novia. 
 
 ---¿Qué ha dicho? ---preguntó Pamela.
 
@@ -207,6 +213,144 @@ El espíritu resultó ser Lázaro de Betania. A instancia de Pamela nos relató 
 La respuesta del difunto fue bastante larga y me vi en la obligación de resumirla.
 
 ---Dice que le gustó mucho. Lo que llevó bastante mal fue tener que morirse dos veces. 
+
+\escena{Dubái, diciembre, 2040}
+
+Decidí aprovechar el viaje a Nueva Zelanda para hacerle una breve visita a Toni. Por un lado, la escala en Dubái me venía estupendamente para partir en dos el larguísimo trayecto a las antípodas, por otro, quería aprovechar la oportunidad de pasar aunque fuera un día con mi hermano pequeño, al que veía mucho menos de lo que deseaba. Pero también, comprendí, necesitaba ver a Toni antes que a Daniel. Mi hermano había pasado dos años viviendo con mi amigo y su familia y en algunos aspectos lo conocía más que yo. Después de todo y pese a nuestra amistad, yo nunca había dejado de ser un visitante, alguien con quien compartir una tarde, una velada, un fin de semana. Cierto, Daniel y yo habíamos agotado en nuestras conversaciones todos los temas humanos y divinos ---la frase era de Eli--- y no menos cierto, el cariño que sentía por él y su familia solo podía compararse al que sentía por la mía. Pero mi vida cotidiana en los años de Boston giraba en torno a mi trabajo de investigación en cosmología al principio y a mis clases y obligaciones académicas más tarde, cuando fui nombrado profesor adjunto en la Divinity School. En cambio, sin que nadie nos lo propusiéramos, la vida de Toni había girado durante dos años casi exclusivamente en torno a Eli e Iris.
+
+Mi hermano pequeño tiene diez años menos que yo. Cuando se fue a vivir con Dani y Eli en Boston, acababa de cumplir los dieciocho y era un bala perdida. Mientras daba cabezadas, interrumpidas por las frecuentes turbulencias, en el avión que me llevaba a Dubái, mi mente se llenaba de las imágenes, ya remotas, de nuestra casa familiar, siempre llena de gente, siempre ruidosa y ---al menos en mis recuerdos--- siempre alegre. 
+
+Es decir, hasta que nació él. 
+
+Somos cinco hermanos. Mi hermana mayor, Irene, es quince años mayor que yo, que soy el penúltimo. Entre ambos están los mellizos, Pablo y Jesús, que me llevan nueve años. Durante toda mi infancia yo era el bebé de la casa, mimado por mi madre y mi hermana y excesivamente protegido por mis dos hermanos, que me sacaban unos cuantos cursos en el colegio en el que todos estudiábamos y se ocupaban de desanimar a los potenciales abusones que se habrían cebado con gusto en el alfeñique enclenque y miope que era yo. La nuestra era una familia feliz que no sabía que lo era. Mis padres eran ambos profesores de enseñanza media y la casa estaba siempre llena de libros anotados y pilas de exámenes por corregir. En mis recuerdos, Irene siempre estaba estudiando, mi madre ayudándola o tomándole la lección a mis hermanos, mi padre aporreando su máquina de escribir con la que se empeñaba en escribir novelas que ningún editor aceptaba y que a todos nos parecía un objeto mágico, como un ánfora etrusca o un ábaco chino. Nuestra vida cotidiana se movía siempre en el borde del caos, con gente entrando y saliendo a todas horas de la casa, con clases de inglés y solfeo, con interminables horas de natación que fueron poniendo músculo poco a poco en mi endeble anatomía, con el ruido de fondo de un piano algo desafinado y el repiqueteo de la máquina de escribir, con viajes amontonados en una furgoneta camper ---seis humanos, un husky que fue el primer amor de mi hermana y nuestro periquito transexual, al que creíamos hembra hasta que el veterinario nos sacó del engaño---, con tardes de cine en las que mis hermanos se robaban entre sí las palomitas y Luis, el novio de mi hermana, le robaba un beso cuando mis padres no miraban. 
+
+Irene arrasó en la facultad de medicina y pasó el examen MIR con el número uno de su promoción. Por la época en que mi madre se quedó embarazada de Toni, se había mudado a vivir con Luis y estaba acabando una tesis doctoral en la que ambos diseñaban ---Luis acababa de terminar un doctorado en bioingeniería y cibernética--- un aparato capaz de medir las ondas alfa cerebrales con inusitada precisión. Pablo y Jesús estudiaban matemáticas en la Escuela Normal Superior de París. Quizás el embarazo de mi madre fue debido al vacío repentino que la marcha de mis hermanos dejó en la casa, o quizás fue un simple descuido como insistía mi viejo. Pero el caso es que ni él ni mi madre se plantearon ni por un instante interrumpir el embarazo, aunque ella pasaba ya de los cuarenta y los médicos le advirtieron de que había un riesgo considerable de que el parto se complicara. 
+
+Como así fue. Mi madre tenía una malformación en el útero que se había ido complicando con los sucesivos partos. Irene estaba perfectamente al tanto de ello e insistió hasta el agotamiento en que el riesgo era demasiado grande. Fue en vano y muchos años más tarde, leyendo las desventuras de Casandra, tuve oportunidad de ponerme en la piel y la desesperación de mi hermana, que tuvo el triste privilegio de acertar en todo. Mi madre sufrió una hemorragia interna que acabó con su vida y casi con la del bebé. Mi padre, cuyo asidero a la realidad era su familia, se encontró de golpe perdido en una selva oscura de la que nunca volvió a salir del todo. Mi hermana se mudó con Luis a la casa familiar, la máquina de escribir de mi padre se calló para siempre y Toni y yo reemplazamos a los hijos que nunca tuvo. 
+
+Supongo que la tragedia nos marcó a ambos. Sé a ciencia cierta que mi vocación religiosa se despertó durante las noches que pasé en la habitación de mi madre ---casi siempre acurrucado en el regazo de Irene--- mientras esta agonizaba. Recuerdo haber escuchado una conversación en la cocina, entre mi tía Lola y mi hermana, ambas cuchicheando sin saber que el niño que las escuchaba tras la puerta tenía tan buen oído como mala vista. Lola insistía en la barbaridad que era obligarme a que fuera testigo de la agonía de mi madre. Irene le contestaba que privarme de sus últimos momentos era una barbaridad aún mayor y le aseguraba que ella estaría siempre a mi lado para consolarme. Yo supe que mi hermana tenía razón. Supe que mi madre pensaba en mí y en el bebé, que se debatía entre la vida y la muerte en la incubadora. La noche en que murió me desperté en brazos de mi hermana Irene, que dormía agotada. Me acerqué a la cama en la que yacía mi madre, tomé su mano. Tenía los ojos abiertos, los clavó en los míos. No podía hablar, pero parecía decirme que no me preocupara, que estaba conmigo, que estaría siempre conmigo. Vi cómo la luz en sus iris del color del mar se extinguía, sentí cómo su mano se relajaba y su rostro se detenía. Pero no lloré. Seguía allí, su espíritu estaba todavía en la habitación, envolviéndome, consolándome, aunque la vasija que había sido ella se hubiera vaciado. 
+
+He leído mucho sobre las llamadas experiencias cercanas a la muerte y también he tenido ocasión de debatir mucho del tema con mi hermana y con Daniel. Para ambos, esas experiencias no son otra cosa que la respuesta de un cerebro a punto de extinguirse, sometido a un estrés tremendo. Pero la experiencia que yo sentí aquella noche en el hospital no era la de un cerebro terminal, ni fue ninguna alucinación. Estaba perfectamente consciente, tranquilo incluso y no me cabía ninguna duda de que el espíritu de mi madre había sobrevivido a su cuerpo.
+
+Pero lo cierto es que me guardé aquella experiencia y aquella convicción para mí. No porque me diera ningún apuro defender la existencia del alma ---nadie duda de lo que ha visto--- sino porque me parecía una experiencia demasiado íntima, un secreto entre mi madre y yo que no atañía a nadie más. Tampoco sentí la llamada de Cristo, ni en ese momento, ni en los diez años siguientes. Mi despertar a la fe ocurrió de la manera más inesperada posible, mientras cursaba el segundo curso de la licenciatura de ciencias físicas. Por la época ya era perfectamente consciente de ser distinto al resto de la gente de mi edad. La diferencia más obvia era el interés por el sexo ---que obsesionaba a todo el que me rodeaba hasta el punto de que parecía ser el único motor de muchos de mis compañeros--- y a mí me tenía sin cuidado. Y no era porque no fuera capaz de sentir cariño por los demás, al contrario, me sabía proclive a una empatía extrema y un poco insensata que me llevaba a angustiarme por los problemas o a alegrarme del éxito de cualquiera, como si me hubiera pasado a mí. 
+
+En algunos casos, como el de Raquel, la empatía se desbordaba hasta el punto de que la parte más analítica de mi mente me informaba que debía estar total y absolutamente enamorado de ella. Pero había dos datos que no cuadraban. El primero es que no sentía celos de Julio, su novio, con el que estaba encariñado por la sencilla razón de que la hacía feliz. El segundo es que mi amor no se traducía en sentir ninguna necesidad de contacto físico. Esa falta de interés aplicaba a los dos sexos y me hacía sentirme un poco avergonzado de mí mismo. De hecho, recién llegados a la facultad había intentado curarme de lo que me parecía una especie de parálisis sentimental con la misma Raquel, quien no había tenido problema alguno en meterme en su cama. La experiencia no fue desagradable, pero sí algo cansina. Raquel, cuya personalidad era luminosa como un cielo de abril, sudaba mucho, su aliento era un poco fuerte, la sensación de su cuerpo contra el mío era mucho más mezquina y laboriosa que el placer de conversar con ella, el orgasmo, cuando finalmente llegó, me pareció una especie de banderilla que abatía de un golpe al toro del deseo ---supongo que la imagen del miura derribado era uno de los traumas de infancia que le debía a las corridas de toros a las que me llevó mi tío Pedro--- dejando solo un cadáver sin vida sobre la arena ensangrentada. 
+
+Raquel entendió perfectamente lo que yo no supe explicarle y la experiencia no volvió a repetirse, ni con ella, ni con ninguna otra. Supongo que Julio no estaba al tanto de aquel escarceo ---que en todo caso ocurrió antes de que él apareciera en la vida de mi amiga---, porque me trataba con el cariño que un hermano mayor trata al benjamín algo apocado. Durante todo el curso nos hicimos los tres inseparables. Al llegar el verano, los dos consiguieron un trabajo en un hotel en Italia y me preguntaron si me interesaba apuntarme a un puesto vacante de <<animador>>, cuya labor principal era acompañar a personas mayores. Acepté sin pensármelo dos veces, el sueldo era excelente y a mí me hacía falta escaparme de casa, donde el ambiente era un poco asfixiante. Mi viejo se había ido alcoholizando poco a poco, cada día bebía un poco más y hablaba menos, e Irene había intentado quedarse embarazada sin éxito y compensaba aquella frustración trabajando de sol a sol en el hospital, donde se había convertido en una de las neurocientíficas más importantes del país. En cuanto a Toni, pensé que podía llevarlo conmigo y ofrecerle unas vacaciones más divertidas que el veraneo en casa de los abuelos. 
+
+Así fue y aquel verano marcó dos principios en mi vida. El primero fue ocupar el papel del padre que Toni necesitaba y del que el nuestro había desertado. El segundo fue conocer a Julián. 
+
+En lo que se refiere al rol de padre, a todos los efectos mi hermano era un huérfano que había crecido en compañía de un hombre arruinado que apenas reparaba en su existencia y una madrastra ---mi hermana--- que nunca le perdonó del todo la muerte de mi madre. Tampoco yo, durante los primeros años le había hecho demasiado caso, en parte porque tenía mis propios problemas que gestionar. Pero aquel verano nos hicimos uña y carne. El hotel que me empleaba estaba en una bonita ciudad costera, Pesaro, que Toni y yo exploramos de cabo a rabo durante los fines de semana o en los escasos ratos que me dejaba libre el trabajo ---a menudo aprovechábamos la pausa del mediodía para irnos a dar un chapuzón--- o nos levantábamos temprano para pasear por la playa. A sus diez años, mi hermano era un zagal lleno de recursos, con una sonrisa capaz de desarmar a cualquiera y una facilidad pasmosa para los idiomas. Empezó a chapurrear italiano a la semana de llegar y me acompañaba a todos los lados, representando su papel de niño encantador con la habilidad de un actor consumado. Los ancianos a los que yo dedicaba la mayor parte de la jornada lo adoraban y Toni los engatusaba con maestría y les atracaba sin escrúpulos. Además de la ración diaria de helados y chucherías y la calderilla que les sacaba, no eran pocas las veces que aparecía con entradas para el cine, o para algún circo ambulante. Mi hermano era, en cierto modo, tan empático como yo mismo y su afección por los ancianos a los que desvalijaba era totalmente genuina, pero al mismo tiempo no encontraba razón alguna para no traducir ese cariño en billetes para la noria o los tiovivos en la enorme feria que acampaba en las afueras de la ciudad.
+
+En cuanto a mí, sentía que la tristeza inane que me había acompañado siempre desde la muerte de mi madre se desvanecía a su lado. Aunque nunca la conoció, tenía gestos idénticos a los de ella, cierta manera de poner los ojos en blanco cuando le llevabas la contraria, de morderse los labios cuando pensaba, de fingir un puchero antes de echarse a reír con una alegría que me la traía de vuelta. Dormíamos en literas, en una habitación de servicio del hotel y él se empeñaba en quedarse siempre con la de arriba para vencer el miedo que sentía de caerse, pero casi todas las mañanas, al despertarme, lo encontraba a mi lado. Y en esos momentos, mientras dormía acurrucado contra mí, sentía una felicidad que no había experimentado desde que tenía su edad y mi madre me visitaba cada noche para leer un rato conmigo antes de dormir. 
+
+El hotel era propiedad de una empresa con fuertes conexiones con un grupo religioso católico, <<Comunidades Libres>>, una <<secta>> ---a Julián le gustaba usar ese término--- que invertía los beneficios de ese negocio y otros muchos en obras sociales, incluyendo residencias para ancianos con pocos medios, apoyo a niños discapacitados y centros benéficos.
+
+A Julián lo conocí en uno de esos centros. Raquel pertenecía a la rama española de la secta ---de hecho esa era la razón por la que la habían contratado y nos contrataron también a Julio y a mí--- y dedicaba un sábado al mes a atender al rebaño de vagabundos, borrachos, drogadictos y enfermos mentales de todo tipo que recogían en uno de los centros gestionados por el grupo, con el curioso nombre de <<il cotolengo>>. Julio la acompañó un par de veces y luego declaró que la miseria humana con la que tenía que vérselas era demasiado para él. Yo me ofrecí a reemplazarle y me tropecé con la sorpresa de que ocuparme de aquellos desahuciados tenía un sentido que ni mis estudios, ni ninguna otra experiencia que había vivido hasta entonces me había revelado.
+
+No es que me resultara fácil, o particularmente agradable pasarme el día cambiando pañales, limpiando vómitos, pelando patatas en la cocina o siguiéndole la corriente a alguno de aquellos pobres infelices. Pero había algo sublime en el acto de abandonar el propio yo y abrazar el yo destrozado de aquellos necesitados. Y aún más, yo creía ver en cada uno de ellos el mismo hálito que habitaba en mi madre, la misma luz brillando a través de las capas de miseria que se amontonaban en sus mentes atribuladas. 
+
+Julián era el responsable del centro y no tardó en reparar en mi presencia y en explicarme lo que me ocurría.
+
+---Ves a Cristo en cada uno de ellos.
+
+\corte
+
+No tardé en entender que Julián no solo era el responsable del centro de acogida, sino el director del movimiento católico de Comunidades Libres. Mi encuentro con él cambió completamente mi vida.
+
+Hasta entonces yo me sabía diferente a la gente que me rodeaba y sobre todo a los chicos de mi edad, pero sin acabar de reconocérmelo a mí mismo, me avergonzaba de esa diferencia. Vivía mi indiferencia hacia el sexo como una especie de maldición y consideraba que el exceso de empatía era una debilidad de mi carácter. Julián me hizo ver que lo que yo consideraba defectos eran dones, que, si yo quería, podían ponerse al servicio de los demás. 
+
+---Piensa en el Redentor, hijo. Tampoco él tenía tiempo para los placeres de la carne. Su misión era otra. Si el Hijo de Dios hecho hombre pudo dedicar su vida a los demás, ¿no deberíamos intentar imitarle?
+
+A lo largo del verano, cada conversación con Julián tenía en mí el efecto de una nueva dosis en un heroinómano. Salía de aquellos encuentros en un estado de exaltación similar al del drogadicto en el pico de un subidón, convencido de que la única vida posible para mí era la de una entrega total a mis semejantes. Al cabo de unas cuantas horas, sin embargo, me asaltaban las dudas y me veía incapaz de la devoción a la que aspiraba. El nadir llegaba cuando tenía que reconocerme a mí mismo que no quería renunciar a mis estudios, admitir que mi curiosidad por entender la naturaleza me importaba tanto, quizás más, que la posibilidad de ayudar a mis hermanos. En el siguiente encuentro le explicaba mis dudas a Julián y este a su vez volvía a sorprenderme y avivaba el fuego de mi vocación.
+
+---El cristianismo tiene que estar basado en la razón, Javier. El universo es un bien creado por Dios y si la ciencia nos ayuda a entenderlo mejor, bendita sea la ciencia. 
+
+---¿Pero cómo servir a Dios y a César, Julián? 
+
+---¿Dónde está la contradicción? Ahí tienes a Georges Lemaître, un gran científico y un devoto sacerdote católico.
+
+Yo no estaba muy seguro de la devoción de Lemaître, pero ya había leído lo suficiente como para saber que había propuesto una de las ideas más revolucionarias del siglo XX, nada menos que la noción de que el Universo se había creado en un instante inicial, el {\em Big Bang}. 
+
+---¿Te das cuenta, muchacho? Es un cura el que propone que el Universo tiene un principio. Y si hay principio, hay creación. Y si hay creación, hay un creador. 
+
+Al terminar el verano, yo había tomado dos decisiones. Continuar con la carrera de físicas e ingresar en el seminario. Julián movió sus hilos para facilitar mi ingreso y garantizar que mis estudios fueran compatibles con la formación eclesiástica. También me había insistido en que considerara aquel episodio como una prueba, que me revelaría mi verdadera vocación.
+
+---El Señor te dirá lo que tienes que hacer. Hay muchas formas de servirle y no todas pasan por los hábitos. 
+
+Entre bache y bache, mientras el Airbus atestado de pasajeros recorría el cielo entre Madrid y Dubái, yo le daba vueltas a la revelación que Julián me había prometido y que nunca llegó del todo. No había oído nunca una voz que me guiara o al menos me diera alguna pista sobre lo que debía hacer. En lugar de eso, me había acomodado rápidamente a una rutina que me ocupaba las veinticuatro horas del día y me satisfacía sin darme certezas. Me levantaba a las seis de la mañana, rezaba laudes en la capilla, generalmente en solitario, desayunaba y a las siete estaba cogiendo el autobús para la Universidad Autónoma, donde mis clases empezaban a las ocho de la mañana y solían terminar hacia la una o las dos de la tarde. Dedicaba una hora a nadar en la piscina del campus, me comía un bocadillo en el autobús de vuelta y a las cuatro estaba de nuevo en el seminario, donde estudiaba hasta la hora de vísperas, seguida de la misa y la cena, sobre las ocho. Después de un rato de tertulia con mis compañeros volvía a estudiar hasta la hora de rezar completas y acostarme, sobre las once de la noche. Los fines de semana tenía que dedicárselos a estudiar las asignaturas propias del seminario —metafísica, Sagradas Escrituras, teología dogmática y moral, entre otras— que el rector había decidido que eran imprescindibles y en consecuencia apenas tenía tiempo libre. Iba a comer con mi familia los domingos, después de misa, y me quedaba con ellos un par de horas antes de apresurarme de vuelta a mis estudios.
+
+La única entre mis numerosas obligaciones que me había autoimpuesto, la hora diaria de natación, era también la única que no me saltaba nunca. La excusa que me ponía a mí mismo era que necesitaba el ejercicio para compensar mi vida sedentaria, pero lo cierto era que durante aquellos sesenta minutos de soledad, largo tras largo, conseguía una paz de espíritu que ninguno de los ejercicios y rezos del seminario me proporcionaba. No había nada racional en aquella paz, de hecho mi mente estaba ocupada contando brazadas, exactamente treinta y cinco cada cincuenta metros y, sin embargo, aquel entrenamiento diario reforzaba mi fe más que cualquier rosario, más que cualquier lectura, debate o confesión. De alguna manera, la certeza de la existencia de un yo inmortal, de un alma que habitaba mi cuerpo, percolaba como el café con que me espabilaba cada mañana a través de un filtro que no precisaba del concurso de la razón.
+
+Los cursos tercero y cuarto del grado pasaron como un sueño, hasta el punto de que a veces tenía la sensación de que mi yo, la persona a la que el resto del mundo llamaba Javier, solo se condensaba durante los largos de la piscina. El resto del día me sentía casi una mente mecánica, absorta en comprender las leyes de la física que se me iban desvelando, o en dominar la maquinaria matemática necesaria para ello, o en memorizar pasajes de las Escrituras que resonaban en mi alma menos que la teoría de la relatividad o los campos cuánticos, o en repetir rezos que tenían en mí un efecto balsámico y poco más. Alguno de mis profesores me tenía atravesado, supongo que porque mi tibieza frente a las materias que enseñaban era más que obvia y no había forma de disimularla en las tutorías que tenía que tomar al no poder ir a clase. Pero a la vez era imposible pillarme en un renuncio, estudiaba con ahínco las materias y era tan aplicado y formal que todos acabaron por comprenderme, o, en algunos casos, dejarme por imposible. 
+
+A cambio, mi profesor de filosofía y metafísica, Nacho Durán ---gran amigo de Julián--- me tenía en gran aprecio. A Nacho le interesaba tanto la física moderna como a mí el intentar armonizar la filosofía cristiana con el método científico. 
+
+---El universo no es problema, Nacho. Lo difícil es la mente humana. 
+
+---Explícate, chaval ---retrucaba Nacho.
+
+El universo no era problema, decía yo, porque Dios solo había tenido que intervenir una vez, creando la singularidad que había dado lugar al Big Bang. 
+
+---¿Y te parece poco? ---se asombraba él.
+
+—¡Me parece maravilloso! —exclamaba yo—. No solo creó el Universo, creó el único universo que podía albergar vida e inteligencia en algún momento, eligiendo las constantes de la física con precisión de relojero. ¡Un medio por ciento de error en la fuerza nuclear y las estrellas apenas habrían fabricado carbono! ¡Y sin carbono no hay vida que valga! ¡Y sin vida no estaríamos aquí!
+
+—Se esmeró entonces —sonreía Nacho.
+
+---Ya lo creo ---asentía yo entusiasmado---. Por eso me hacen tanta gracia los ateos que recurren a la ciencia para refutar la existencia de un creador, a pesar de la evidencia de que Él dijo <<hágase la luz>> y la luz se hizo y...
+
+Y enseguida tenía que corregirme y explicarle que Dios no había creado la luz, sino el inflatón, aunque la luz se había hecho exactamente como decía la Biblia trescientos mil años más tarde y las huellas de esa creación eran la radiación cósmica de microondas, es decir, insistía, la palabra de Dios está ahí, escrita en el cielo y no hay más que leerla.
+
+---¿Qué te inquieta entonces? ---preguntaba Nacho, de paso que me tendía una cerveza. Nuestras conversaciones solían ser en su casa, los domingos por la tarde. A menudo me quedaba a cenar con él y no eran pocas las veces que nos daban las del alba. 
+
+---El alma, Nacho. Me inquieta el alma. ¿Es una propiedad más de la materia? Para mis profesores todo puede reducirse a las leyes de la ciencia, a electrones y núcleos atómicos que forman moléculas, que forman proteínas, que forman neuronas, que forman redes neuronales, de las que emerge eso que tú y yo llamamos espíritu. 
+
+---¿Y a ti te parece convincente? 
+
+---En absoluto. Y no soy el primero que piensa en ello, como te imaginas.
+
+Nacho me echaba una de sus sonrisas inocentes, como si en lugar de ser catedrático de filosofía y metafísica fuera el profesor del taller de trabajos manuales que teníamos una vez al mes y siempre me estaba riñendo por mi torpeza con cualquier herramienta más compleja que un bolígrafo. 
+
+---Explícate.
+
+---Las leyes de la física no pueden explicar lo que yo siento al ver el rojo. Ni el amor que siento por mis hermanos. Ni la emoción al escuchar a Bach, ni la poesía de Rilke, ni...
+
+---Para, para. Lo pillo. ¿Y qué dicen los escépticos?
+
+---Dicen que todo eso son fenómenos emergentes.
+
+---Difícil de contradecir, ¿no?
+
+---¡En absoluto! Dicen <<sistemas emergentes>> como quien invoca a los ángeles y los arcángeles. Suena bonito, pero son frases vacías.
+
+---¡No seas blasfemo, chaval! Deja a los arcángeles tranquilos.
+
+Yo me disculpaba y continuaba mi argumento. No había, le explicaba, ningún fenómeno físico identificado que explicara la conciencia. Por todo lo que sabíamos el cerebro podía ser una calculadora, similar a las redes neuronales que estaban empezando a ponerse de moda, capaz de resolver problemas e incluso de razonar, sin sentir nada. Los sentimientos venían de otra parte, del cuerpo, de los sentidos, de la necesidad de mantenernos vivos, pero sentiencia no implicaba conciencia y mucho menos autoconciencia. Una mente capaz de verse a sí misma en el mundo, de saberse consciente y saber que se sabe consciente y saber que sabe que sabe...
+
+---Para, que te vas a ahogar. Ya lo pillo.
+
+---Hace falta otro milagro, Nacho. El alma es el segundo Big Bang. 
+
+---¿No te parece un poco descarado? ---argumentaba él---. ¿Y un poco pillado por los pelos que el Creador escogiera cierta raza de monos lampiños para operar en ellos ese milagro?
+
+---¡Muy descarado! ---exclamaba yo triunfante---. Tanto como afirmar que Dios mandó a su Hijo a redimir a los hombres, irrumpiendo en la historia como un mi...
+
+---¿Ibas a decir como un miura, blasfemo?
+
+---Tú me entiendes.
+
+---Te entiendo y puede que razón no te falte. Si Dios pudo entrar en la historia para redimirnos, si pudo crear el Universo, tiene sentido que creara el alma humana.
+
+---No es que tenga sentido, Nacho. Es que es la única explicación posible. Es la consecuencia lógica de la fe.
+
+\corte
+
+ Esto lo pone en 26, fecha en la que se va a Boston como post-doc y a TOni en 16. Toni, "abandonado" por su hermano, es un estudiante díscolo y problemático, sus "estafas" van a más y está en el borde de convertirse en un pequeño delincuente. Después de una fechoría menor tiene que pasar dos años en un reformatorio. A los 18, obtiene "Libertad provisional" a cambio de ser tutelado y Javier decide llevarlo a Boston a vivir con él. OK?
+
+
+
+
 
 
 \end{document}
